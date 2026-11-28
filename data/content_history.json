@@ -4111,5 +4111,21 @@
     "title": "Micron Faces New AI Memory Threat as Huawei Develops HBM Chip",
     "body": "AI memory at risk? Micron's HBM dominates today Huawei promises higher bandwidth Speed floods neural nets Models lose accuracy fast Excess memory causes interference Fast writes erase old weights AI may forget instantly",
     "text": "Micron Faces New AI Memory Threat as Huawei Develops HBM Chip AI memory at risk? Micron's HBM dominates today Huawei promises higher bandwidth Speed floods neural nets Models lose accuracy fast Excess memory causes interference Fast writes erase old weights AI may forget instantly"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "84fac26c27df2d443a4a8e096c7a75c779d5c424bb4840507953e113272dc57c",
+    "title": "Can you trust AI with complex money questions? Read three chatbots’ answers, rated by experts",
+    "body": "Chatbot vs. tax puzzle? Three AIs, one question. Answers sound sure, but differ. Experts grade each answer's accuracy. Slickest reply ends up wrong. Models predict, not verify facts. Confidence ≠ financial reliability. Trust experts over chatbot certainty.",
+    "text": "Can you trust AI with complex money questions? Read three chatbots’ answers, rated by experts Chatbot vs. tax puzzle? Three AIs, one question. Answers sound sure, but differ. Experts grade each answer's accuracy. Slickest reply ends up wrong. Models predict, not verify facts. Confidence ≠ financial reliability. Trust experts over chatbot certainty."
   }
 ]

@@ -16598,5 +16598,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-11-28T22:42:21.738051+00:00",
+    "status": "pending",
+    "topic": "Can you trust AI with complex money questions? Read three chatbots’ answers, rated by experts",
+    "title": "Can you trust AI with complex money questions? Read three chatbots’ answers, rated by experts",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "21725973bad2d88c717f6213a0dadcc7381d644c761742f2b43c5f2697aadde2",
+      "d6d80615583bc2d11fdc9823514b4976768348959b4da94f684c6baed0dc7f80",
+      "8b6a36af1752cf06261d5a996e51b8fb5e14c6ab264a9b2dbce83ea2a41e363a",
+      "de7da00e15b11f6f5c6b946cfa64a8213da7a2e3d73119ba8cacf91bea5a803f",
+      "d1fae8d6e54bfe7a0a460ae65a815cc4852c6506e9d06aeaf651a6b35ea9ffb3",
+      "1157bc549019daf94a47ce8877ecf8a7dfa7f529927868627fab6c575187baac",
+      "3702f14bb4a3a357cbd5b91b308b537549360edf9961c7c96dfedf69f5fb3803",
+      "d094f3c802dfa0dc44d1e5f79f017dd774ec5bac26ee44a6874650ce88313271"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Can you trust AI with complex money questions? Read three chatbots’ answers, rated by experts",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdnQtYkpacVhCb3pUamhQZVpaZ3I3VVFCWGk4UkxPTEc2eE5TT2kyYW9JckZYdXM3czFhWlNySm1GekJpR3pWMGpJbTRWMks3cThWcFBKQ29tUWdxMWhiUjBta2VDMWRGVUdvNndRR1VzRWZYNXo5Ry1BbGVIRjNTQ0RhUS0xUnNnWXk3TWpfMTZUeExtYi1iUWNlUldOZHdOZ0RBR1duTlBZZkdmRlVPbTgxM3d1QTBaMXhOVUJxVEFmQQ?oc=5",
+      "published_at": "2026-11-28T11:00:00+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-11-28T22:40:03.537195+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "84fac26c27df2d443a4a8e096c7a75c779d5c424bb4840507953e113272dc57c",
+    "body": "Chatbot vs. tax puzzle? Three AIs, one question. Answers sound sure, but differ. Experts grade each answer's accuracy. Slickest reply ends up wrong. Models predict, not verify facts. Confidence ≠ financial reliability. Trust experts over chatbot certainty.",
+    "text": "Can you trust AI with complex money questions? Read three chatbots’ answers, rated by experts Chatbot vs. tax puzzle? Three AIs, one question. Answers sound sure, but differ. Experts grade each answer's accuracy. Slickest reply ends up wrong. Models predict, not verify facts. Confidence ≠ financial reliability. Trust experts over chatbot certainty."
   }
 ]
