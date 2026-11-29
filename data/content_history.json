@@ -4127,5 +4127,21 @@
     "title": "Can you trust AI with complex money questions? Read three chatbots’ answers, rated by experts",
     "body": "Chatbot vs. tax puzzle? Three AIs, one question. Answers sound sure, but differ. Experts grade each answer's accuracy. Slickest reply ends up wrong. Models predict, not verify facts. Confidence ≠ financial reliability. Trust experts over chatbot certainty.",
     "text": "Can you trust AI with complex money questions? Read three chatbots’ answers, rated by experts Chatbot vs. tax puzzle? Three AIs, one question. Answers sound sure, but differ. Experts grade each answer's accuracy. Slickest reply ends up wrong. Models predict, not verify facts. Confidence ≠ financial reliability. Trust experts over chatbot certainty."
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "972c2e9eb8a41b39ed4a6e4fef5a343ceca432875ebb25c01d1f8f3091315ba9",
+    "title": "Beyond the software stage of artificial intelligence (AI) analyzing data in monitors, the era of \"Ph..",
+    "body": "AI isn’t just data crunching It reads your personal choices Simple suggestions steer your purchases Even wrong advice feels right Your brain treats AI like friend Confidence triggers trust signals Research shows trust in confident errors AI influences you beyond numbers",
+    "text": "Beyond the software stage of artificial intelligence (AI) analyzing data in monitors, the era of \"Ph.. AI isn’t just data crunching It reads your personal choices Simple suggestions steer your purchases Even wrong advice feels right Your brain treats AI like friend Confidence triggers trust signals Research shows trust in confident errors AI influences you beyond numbers"
   }
 ]
