@@ -16798,5 +16798,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-11-29T08:37:52.028122+00:00",
+    "status": "pending",
+    "topic": "Artificial intelligence (AI) is changing the power landscape. Generative AI and mega data centers co..",
+    "title": "Artificial intelligence (AI) is changing the power landscape. Generative AI and mega data centers co..",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "8055642601ae33122154fc6898ca26968458ac3dd583d75e2032e9a9371edb5c",
+      "700f29b1e93716d869cd43d497e210bdf10a710b988ee91510f96a06f19023a1",
+      "d034f00ad297d2dbf7fcbdaabe98c7c017e04c7f53ddd6f80f3191ce6efd6a12",
+      "46eb1ed1b784f8b4f9d4e5266753c6652a5b5bcafa7ee6ccaa45ff673f3d0fb4",
+      "ae7e7a34734fa6858951bfae6cfd5132253f1fc69e20011d442f7f593bd2ae91",
+      "d05ed6c011edfa242fc6c71a4025f8ad991e4e5055a9e6d6d278f34c3765552b",
+      "8533b197a046dcd5416a423d2d9492d8fdee37f190e75891dc02d2971ee12cce",
+      "2b9e96e814f09e15fcc24df20aa62b05d1356a0d9eb1acd66349ba00c1611145"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Artificial intelligence (AI) is changing the power landscape. Generative AI and mega data centers co..",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1udmJkaEdKTk56NkZYUURQcHA4RGFvdW9SQ2kzeXMwaG1hbUd1OXNhVW5xbnJXbE9SVWlYTFRJbU1DeFFDUTBLdWpuZW8zVS1ROW1lWkpPTFo?oc=5",
+      "published_at": "2026-11-29T08:17:54+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-11-29T08:35:24.422164+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "06a8fc6f0792b24983802a969af60c8225063baad8e667ccf003d882b7bd715e",
+    "body": "Lights dim as Alexa speaks Meter shows sudden power dip Servers fire up AI models Data centers gulp huge electricity Grids race to meet demand Companies build private power plants AI’s carbon footprint suddenly spikes Next flicker? Thank the AI",
+    "text": "Artificial intelligence (AI) is changing the power landscape. Generative AI and mega data centers co.. Lights dim as Alexa speaks Meter shows sudden power dip Servers fire up AI models Data centers gulp huge electricity Grids race to meet demand Companies build private power plants AI’s carbon footprint suddenly spikes Next flicker? Thank the AI"
   }
 ]

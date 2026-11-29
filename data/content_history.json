@@ -4143,5 +4143,21 @@
     "title": "Beyond the software stage of artificial intelligence (AI) analyzing data in monitors, the era of \"Ph..",
     "body": "AI isn’t just data crunching It reads your personal choices Simple suggestions steer your purchases Even wrong advice feels right Your brain treats AI like friend Confidence triggers trust signals Research shows trust in confident errors AI influences you beyond numbers",
     "text": "Beyond the software stage of artificial intelligence (AI) analyzing data in monitors, the era of \"Ph.. AI isn’t just data crunching It reads your personal choices Simple suggestions steer your purchases Even wrong advice feels right Your brain treats AI like friend Confidence triggers trust signals Research shows trust in confident errors AI influences you beyond numbers"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "06a8fc6f0792b24983802a969af60c8225063baad8e667ccf003d882b7bd715e",
+    "title": "Artificial intelligence (AI) is changing the power landscape. Generative AI and mega data centers co..",
+    "body": "Lights dim as Alexa speaks Meter shows sudden power dip Servers fire up AI models Data centers gulp huge electricity Grids race to meet demand Companies build private power plants AI’s carbon footprint suddenly spikes Next flicker? Thank the AI",
+    "text": "Artificial intelligence (AI) is changing the power landscape. Generative AI and mega data centers co.. Lights dim as Alexa speaks Meter shows sudden power dip Servers fire up AI models Data centers gulp huge electricity Grids race to meet demand Companies build private power plants AI’s carbon footprint suddenly spikes Next flicker? Thank the AI"
   }
 ]
