@@ -16801,7 +16801,7 @@
   },
   {
     "created_at": "2026-11-29T08:37:52.028122+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Artificial intelligence (AI) is changing the power landscape. Generative AI and mega data centers co..",
     "title": "Artificial intelligence (AI) is changing the power landscape. Generative AI and mega data centers co..",
     "video_path": "output/mr_nextep_short.mp4",
@@ -16883,6 +16883,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "06a8fc6f0792b24983802a969af60c8225063baad8e667ccf003d882b7bd715e",
     "body": "Lights dim as Alexa speaks Meter shows sudden power dip Servers fire up AI models Data centers gulp huge electricity Grids race to meet demand Companies build private power plants AI’s carbon footprint suddenly spikes Next flicker? Thank the AI",
-    "text": "Artificial intelligence (AI) is changing the power landscape. Generative AI and mega data centers co.. Lights dim as Alexa speaks Meter shows sudden power dip Servers fire up AI models Data centers gulp huge electricity Grids race to meet demand Companies build private power plants AI’s carbon footprint suddenly spikes Next flicker? Thank the AI"
+    "text": "Artificial intelligence (AI) is changing the power landscape. Generative AI and mega data centers co.. Lights dim as Alexa speaks Meter shows sudden power dip Servers fire up AI models Data centers gulp huge electricity Grids race to meet demand Companies build private power plants AI’s carbon footprint suddenly spikes Next flicker? Thank the AI",
+    "youtube_video_id": "p4p3eYc1mqk",
+    "url": "https://youtu.be/p4p3eYc1mqk",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
