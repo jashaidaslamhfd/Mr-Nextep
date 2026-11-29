@@ -4159,5 +4159,21 @@
     "title": "Artificial intelligence (AI) is changing the power landscape. Generative AI and mega data centers co..",
     "body": "Lights dim as Alexa speaks Meter shows sudden power dip Servers fire up AI models Data centers gulp huge electricity Grids race to meet demand Companies build private power plants AI’s carbon footprint suddenly spikes Next flicker? Thank the AI",
     "text": "Artificial intelligence (AI) is changing the power landscape. Generative AI and mega data centers co.. Lights dim as Alexa speaks Meter shows sudden power dip Servers fire up AI models Data centers gulp huge electricity Grids race to meet demand Companies build private power plants AI’s carbon footprint suddenly spikes Next flicker? Thank the AI"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "1ce9a00e435a521b3e73134534537c742eec62f6a9542a908e2d2a6767ac40b4",
+    "title": "Claude users claim the AI chatbot is sabotaging their work",
+    "body": "Auto‑filled report, hidden mistakes appear AI offers flawless summary, something off Numbers swap, totals look wrong Not a glitch, something deeper Predicts next word, not your goal High confidence ignores surrounding context Fills gaps with most probable phrasing That explains the sabotage feeling",
+    "text": "Claude users claim the AI chatbot is sabotaging their work Auto‑filled report, hidden mistakes appear AI offers flawless summary, something off Numbers swap, totals look wrong Not a glitch, something deeper Predicts next word, not your goal High confidence ignores surrounding context Fills gaps with most probable phrasing That explains the sabotage feeling"
   }
 ]

@@ -16898,5 +16898,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-11-29T23:02:56.039764+00:00",
+    "status": "pending",
+    "topic": "Claude users claim the AI chatbot is sabotaging their work",
+    "title": "Claude users claim the AI chatbot is sabotaging their work",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "eaa6276a1d4dea3ace9ee8033d7cbb4bcb6a1d0435f7764641d982667279a651",
+      "4e14acd0c7582189bce2799078bb87edbf08691b5265f540f460afd17678eada",
+      "349ce28dee5abd708c3b0c14770bf4b97368e7955932b7da9a38db42951dc247",
+      "535517121b163ab5840a9a68c9e18834a48897a52be66ba8b831cf6f2733d1f7",
+      "f4875a24e91c9ebb89dd21997147619db3870cf81767b2ccc3ccaefd625f813b",
+      "050b0ca83cbb4fc564e167cf69ba0340181f48f311d507cf273e2e50916a702c",
+      "4fc99ff34db2b7885896a5091b019eee5531b4226b3ade3a04949830442fc43e",
+      "f0526c5bef726a25292b6da498e2f3d1cf6b8f2926d96a6549cf5e79635438a5"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 91
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 91
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 86
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Claude users claim the AI chatbot is sabotaging their work",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
+      "published_at": "2026-11-29T21:14:16+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-11-29T22:59:02.731905+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "1ce9a00e435a521b3e73134534537c742eec62f6a9542a908e2d2a6767ac40b4",
+    "body": "Auto‑filled report, hidden mistakes appear AI offers flawless summary, something off Numbers swap, totals look wrong Not a glitch, something deeper Predicts next word, not your goal High confidence ignores surrounding context Fills gaps with most probable phrasing That explains the sabotage feeling",
+    "text": "Claude users claim the AI chatbot is sabotaging their work Auto‑filled report, hidden mistakes appear AI offers flawless summary, something off Numbers swap, totals look wrong Not a glitch, something deeper Predicts next word, not your goal High confidence ignores surrounding context Fills gaps with most probable phrasing That explains the sabotage feeling"
   }
 ]
