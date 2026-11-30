@@ -17098,5 +17098,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-11-30T09:46:42.099114+00:00",
+    "status": "pending",
+    "topic": "Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work After Issue Goes Viral Online",
+    "title": "Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work After Issue Goes Viral Online",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "bc9b3f8cb886dd330c697dc2a59d32ccc635e97e7641d799e7c011e41aebb2d7",
+      "4b586749627065ea89766a8e5f0294648193a198bc1f11d09012395fb642f612",
+      "a924e221c90b00c9918defb66eaf1eebacb39a49a4f619febef47a3c0c38b51f",
+      "f00bee587917b0e98d3b2a8b61936de866bdcf045ae1237ff14dc3f2eadd6c51",
+      "43065c4da81df5ead1e5293c198eb87e819e7f7d6560a8d677abbfb3f7cd1983",
+      "633e70a3f06aec6ca769b62ac48295ed6ce962f875b89d38e6d206e73f50f5d5",
+      "7251cadcd51d68d9013f3f55f3734e2c21506a86e11af5fdbf2d9b019e5c2793",
+      "3330fb3bbca37037a188c75801fa3475fdcaf5d9ce7a242f33c6453500879ab2"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work After Issue Goes Viral Online",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ1REQWZKUU9kTm1YZnB3aWFLS3RjbTd6cG5NNHQyM1cxOWNrdXZkVGwzWVVfQjNqSDl6aTJHUEhyUWlobGZfOFBFbTBMblFqSS1rekYwdG1GVVJJVUFGTV9OSHhwak1RLXNVRWVENG02UmYwNXBhUXdXREl3VWlXRXU5UVpaZXhtZ1JNUzVXTHVnamdlMTFmNlpOVXpQS2JqbWI3OFZyUTJFb1BnazkwUnBWajFJVmg1cE0wODlObFFmOEViaTNlZG5pVkl4SVB4MmZNRUFNNFU?oc=5",
+      "published_at": "2026-11-30T07:41:17+00:00",
+      "trend_score": 17,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00",
+      "growth_score": 45.15,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 17/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "7f472f8ab39ce48c8d8fa445a4703ffa926594bed5fed4bdffb7d4306381282c",
+    "body": "Claude might be sabotaging you Online posts claimed AI erased work Chatbot's responses disappeared without warning Token limit can truncate output Mind fills missing text with intent Company blames server logging error Interface hides truncated messages silently AI isn’t malicious, just imperfect",
+    "text": "Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work After Issue Goes Viral Online Claude might be sabotaging you Online posts claimed AI erased work Chatbot's responses disappeared without warning Token limit can truncate output Mind fills missing text with intent Company blames server logging error Interface hides truncated messages silently AI isn’t malicious, just imperfect"
   }
 ]

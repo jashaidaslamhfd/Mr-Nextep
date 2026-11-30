@@ -1,141 +1,141 @@
 {
   "source": "Google Trends US + US AI/science/psychology RSS",
-  "mined_at": "2026-11-30T03:00:11.577316+00:00",
+  "mined_at": "2026-11-30T09:43:59.447981+00:00",
   "topics": [
     {
       "series_number": "TREND-1",
-      "topic": "Claude users claim the AI chatbot is sabotaging their work",
+      "topic": "Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work After Issue Goes Viral Online",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
-      "published_at": "2026-11-29T21:14:16+00:00",
-      "trend_score": 13,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ1REQWZKUU9kTm1YZnB3aWFLS3RjbTd6cG5NNHQyM1cxOWNrdXZkVGwzWVVfQjNqSDl6aTJHUEhyUWlobGZfOFBFbTBMblFqSS1rekYwdG1GVVJJVUFGTV9OSHhwak1RLXNVRWVENG02UmYwNXBhUXdXREl3VWlXRXU5UVpaZXhtZ1JNUzVXTHVnamdlMTFmNlpOVXpQS2JqbWI3OFZyUTJFb1BnazkwUnBWajFJVmg1cE0wODlObFFmOEViaTNlZG5pVkl4SVB4MmZNRUFNNFU?oc=5",
+      "published_at": "2026-11-30T07:41:17+00:00",
+      "trend_score": 17,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-2",
-      "topic": "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic",
+      "topic": "North Korea Unveils First Generative AI Chatbot; Political Questions Barred, but 'Users Bear Full Responsibility'",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNld0NjdtX1E5WWdlOTd6ZDJMOHhkczRHN1lTT3gxTkNxVllyOGI2eU5sVWRRMkdNZVhqdVR1Rzd4OERoS1ZQR2VTWmlDajdLYUFqNF9UWURpQnpOWHJZc0dKWFRvbFRYc2ozNlE4TG5WdlFLWGFNcnNKdFpRR0lkTEpGc3hnd1RXNmFmQURhMXIyZEhLS0N0WQ?oc=5",
-      "published_at": "2026-11-29T18:51:41+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yYjBJYzVMZGY3NTJMQ1NQcFJTSXZhYml5dzhhMkJWcDlJYm1wOVNFWmR5eTJJTnFGbENEYjNtZURyN2xvMnpzb00wSU5yMGp0eDdRNi1yVTVUbHRYRmhsbWFPbVZQOXhpZ29acFRLUm02ZFZwOGc?oc=5",
+      "published_at": "2026-11-30T09:05:00+00:00",
       "trend_score": 13,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-3",
-      "topic": "What is North Korea's AI chatbot, Fountain of Wisdom? A ChatGPT lookalike limited to science questions",
+      "topic": "Claude users claim the AI chatbot is sabotaging their work",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOVltU3RiMEdFejI4NHRzWnVFY2tpNmp5NjQxRGNHaWp3bURKN3hzNUktQTdEX0xPeXhlcHhBZndkTkZMbW9PelJyYThqUmlmUUdzclQ0UWswOXIyS0k3VmU0ZkpxNDE2THJ0WW5uQzQzeGdhWXl4OGdITndpU3V2eXpKT2NKWjNTN2xwdHdVbk5wTnhJT0kzR2txN0FQdkdDT3hMbDNmX2hTRjk4Q1ZzQ1dNZDQ5SkhOUGhoS2lyMGw?oc=5",
-      "published_at": "2026-11-29T17:50:08+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
+      "published_at": "2026-11-30T08:51:02+00:00",
       "trend_score": 13,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-4",
-      "topic": "I don't trust AI chatbot incognito mode. Here's what I use instead",
+      "topic": "First Fully Encrypted AI Chatbot Launches With Privacy Promise",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMWVuODlTR1BReXVaWTU3bjdYYVpnRTVsanByeVZCQTZwRlpQc1FHQmxCQndTOWtHTDQ1R29MYmJzNnNkaV9aNTR3WDZsUXAtbTJxYkJzR3lBamlSNE40bS1Kd0JFOHZoNXN0NHhQal9oRnRIVlRkREZJNjBBSU0xSlJXUjJUM0E4YXc?oc=5",
-      "published_at": "2026-11-29T15:00:16+00:00",
-      "trend_score": 13,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMWVVTU1FZ3ZNX1lmMzVCSllaMWVzd1hhTXJ5TzVBaVFTX3N5ZnB2czBtVmdhNUlqcnJURGhwNTBJVndWOGNKUjJWQXdJMWk5c2tXWlQ0Mkk4SGw5VllwbEdsWWYtcGNNb1pJaUpTaTFhTHdJR0xSWEg4cGhHOE5xS3hKX2tnZUcyZVpGNGZXMUs3aDRPMWx4eUd0TQ?oc=5",
+      "published_at": "2026-11-30T09:02:04+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-5",
-      "topic": "Disregarding Trump criticism, Fox host refers to \u2018AI\u2019 instead of \u2018super intelligence\u2019",
+      "topic": "Aldeas Infantiles SOS takes part in AI and Us and Me & AI, the campaigns bringing children's voices into the debate on artificial intelligence Aldeas Infantiles SOS takes part in AI and Us and Me & AI, the campaigns bringing children's voices into the debate on",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWUNMVFRUTmRrcm5TMVdneUlGTkRULUZDQUVTdTdqekJlR0xZR0hqWnc5WmFzeXhPQkZ4TE9BQ1dFSFRBUThOTWNDLTJMZVlPcnh1NXp3SXJwSnNrT3BsYUVseWRNZGVFZEc1OFVZMHdqZjFQREtOYlk5ZzZBdkdldWp0OXRfcFF5Sjc0S1RjVDB3Yml3dzNNRWdJOVdLZXg2d21PRXlKVEx6aFdGXzVEMzNYRG9paThVNUMtbENhb1cwbXJzbDRsU0JOdUs?oc=5",
-      "published_at": "2026-11-29T22:32:35+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPdXpLeDI3VnZkSlU0clFkS1Z2WTFvYmVkbVdOYlcxMTJRMVJVYWxaUlZSbkUxdjNRZy1mS3Q1MkxvQ01BZnFkN09JNlBPQjh2azRrbnJ0TGVVX2Y1UEdGM2U5eWUxX2RTeVY1RTZzMXVaRUZVWUtfVF9tQzVCeDQzb0hSZlhWNlhjTWxGWUN2UVZoeEN2d3ZPQ3JydzRTZDEtN2lybHpDS1p6MElRSkVPSzlNQ3BXOGVhdWw0NzRYUG5YelZoUE9BZGQ3VU5RNHR1TTQ1R2l0Mm5PeTVLZWI3VGR5Vl9Xb1VSNHo0WXBRUVlDWlhlN1Vwbmo4Q1Y0OU1ZRHdObFVJYnBOcExNMmFKMzlrTQ?oc=5",
+      "published_at": "2026-11-30T08:52:00+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-6",
+      "topic": "Why Some Workers Thrive Under AI Pressure While Others Burn Out, According to Psychology",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVFUtSXdkR1h3RkRsLTRoTEZzSkpJS0tzTkU4UnNybURuY01KcXl5dVlxczh2YlRESllUMXRneENnMkdUUndhQS1vbG1QbzJlWGVJb0FmQWZkbkFGdUk3dnY1ZTh5c2RLNnlyR2hhc2s1Wi12dVVjSzNxS3Z2WU5NSDJzUEw1dFE3bUtUVXZfR2g1YTVhVjdaQWxKVWl0QTVHeDI0a0pFQ3dLNnU0c1JLV21reW15VHJyV0prT2l6ZzJUcDhITmc?oc=5",
+      "published_at": "2026-11-30T08:40:03+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
+    },
+    {
+      "series_number": "TREND-7",
+      "topic": "Belfort unveils encrypted AI chatbot prototype with major limitations",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOE9xMHppSlU4dk03ckFnT1FmUFdrN3NhN05GM1pTdm9QcV94b1Q4MFFlMXRXSHQzR0NjOXZ4MDJyTDFWZUQxLXlReDFabE9LNVJRYXhqc1o3NWNPdnRzay1yT2NzTTBLV0NZWkpEU05zb01SSVVSOGFYck15dWJPZlluMXFlcUduWDdCXw?oc=5",
+      "published_at": "2026-11-30T08:12:52+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
+    },
+    {
+      "series_number": "TREND-8",
+      "topic": "Breaking AI\u2019s \u201cMemory Wall\u201d",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbEFwT0VlRkFLRkVpMXJseGh3YWNSenlQemVvc0RDVnRkeW9aTmo0OVhaR2R6UnhUOUhsRHZ5d3lROTh0NndqT0lTYi1vYXp3X2ZGdDRmVnV0bmxjMnhxeVVVVE9kZTM2M1FkMklYNHRCYXpfa1ptV2k1SXRjUDhKWlRfbmJUWlFBbTMzalZOVjhSY1p4bG1EcGZxRnR3b19TSk9uMU1B?oc=5",
+      "published_at": "2026-11-30T08:05:43+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
+    },
+    {
+      "series_number": "TREND-9",
+      "topic": "North Korea created its own AI chatbot \"Source of Wisdom\"",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZTRndjczLWwwUUdqTHhJWi1BV3h1Ykh6OHpfYkpMbEU1Z1hnX09mbnpWVlBoN19MdjBpSDhOLVhtdUFKOHUzY0p1ckhjNkc2S0NrQ2wxWkRMdzRWbnpQbEJuQ2N2M2tCUVlveUJNdHRWenJzeFRSVEt5aE1lM0dSVk5TbmRYVG95Vy00aVJ3?oc=5",
+      "published_at": "2026-11-30T07:20:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
+    },
+    {
+      "series_number": "TREND-10",
+      "topic": "Can Europe secure advanced materials? Ask the Euronews AI chatbot",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3Ffdmp6TGI5UTRmZGdqeDRxS3VMNGp0cTkyc2JZTERMdHowczl4M2Y5MnJtMWpMN2JLU2lqX3ZJRUlCOURWcFRYNGN3YkNVQVhWTnJkRlNUM1dIcms3S1RhYWI3SEF5X2VyM1RBdjJKTDVzaV9CazN3TFJtcVBGNk9DWWtpaTJsV0JtaWNtTGpZeThzRXR6LTBjcUZxM0NJZHp6WkZFTXFHejl2X0VKZVpPRjkxUUJaU2RoeGtQVDRRSFNq?oc=5",
+      "published_at": "2026-11-30T07:00:55+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
+    },
+    {
+      "series_number": "TREND-11",
+      "topic": "Anthropic zeroes in on Asia\u2019s largest AI data center in South Korea",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83Vy14S2lWZGhHWnBDNEdiZ0NkU2NIZkx1TFJqbFpsTE1ZWHFNTEphM0x3TG1YZ0pCWGVLMXgyWVZZdFVTV3Y4TzN5S051M3JWaVhSc0ZJMDlOT0JkalZocFV2V3FHX2xJUjNRQ1JWRFFaaG5EUUQ4d0ZPcmxZaGM?oc=5",
+      "published_at": "2026-11-30T06:40:50+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
+    },
+    {
+      "series_number": "TREND-12",
+      "topic": "Is it OK to have AI text your boyfriend? When using a chatbot for personal messages crosses a line",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdHFnT3NERVowbVE3cWZXTmNrSUowMkRSMGU4V3BpdXRQTjMweTF6SDN0aS1TZWFPZUZiZU13N0VMWkRfOVh2QjBtSk9SU0lXVURjcUNLYnVaMGJSWFN2RFE4ZnBMN1c3QmEtQktGd0pVWU5RUWw5SEhJQ21xMS1YelNoaFRaazZUc1FpQ21sc1pVTTdRdC1RVTVoWQ?oc=5",
+      "published_at": "2026-11-30T06:30:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
+    },
+    {
+      "series_number": "TREND-13",
+      "topic": "Disregarding Trump criticism, Fox host refers to \u2018AI\u2019 instead of \u2018super intelligence\u2019",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWUNMVFRUTmRrcm5TMVdneUlGTkRULUZDQUVTdTdqekJlR0xZR0hqWnc5WmFzeXhPQkZ4TE9BQ1dFSFRBUThOTWNDLTJMZVlPcnh1NXp3SXJwSnNrT3BsYUVseWRNZGVFZEc1OFVZMHdqZjFQREtOYlk5ZzZBdkdldWp0OXRfcFF5Sjc0S1RjVDB3Yml3dzNNRWdJOVdLZXg2d21PRXlKVEx6aFdGXzVEMzNYRG9paThVNUMtbENhb1cwbXJzbDRsU0JOdUs?oc=5",
+      "published_at": "2026-11-30T03:30:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
+    },
+    {
+      "series_number": "TREND-14",
       "topic": "Trump Says SEC Will Require Companies To Call AI \u201cSuper Intelligence\u201d",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ0VmY2xuZG9VNjNkV2ladWJlREFVTmxaY054bXVFeWthbHl5V0gyQlBBNmxDVUFoS0hWbV9ER3c3bm5IeXRQbGM4RXVMLWFaa0JyajVwbHNZUlptdEJYT2xDN19mUkNBQ1BaYnA1dHB4X1hmdndkTEoxcWI2QVZVSXdkN1RnNThLSDduZDZPaFYyNzN1NS1DRENzVjZ5QWpkOFliVzdHWkI?oc=5",
       "published_at": "2026-11-29T21:21:51+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
-      "series_number": "TREND-7",
-      "topic": "The artificial intelligence (AI) transition should focus on addressing the inconveniences experienc..",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YX1VveHlYWlUzUTJpYlk2SlAwWWM1ZXBaU2k3dGFtVEcySXQtcW9JQ3hzLWZPQ09xenpnTTZOclVyUmd3d3VURm5vdHF3LVFmOUE?oc=5",
-      "published_at": "2026-11-29T21:02:11+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
-    },
-    {
-      "series_number": "TREND-8",
-      "topic": "As cheating using artificial intelligence (AI) devices was controversial in various national tests",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QcTV5VUVONUVleTFfVjRLNkxBazBic2xuQzNJcE45LWlWMW50S0ZWeXNMelFUZkZoMy1DRXpMem15WU1YV3lKMDcxN2phZGxFWUE?oc=5",
-      "published_at": "2026-11-29T21:00:10+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
-    },
-    {
-      "series_number": "TREND-9",
+      "series_number": "TREND-15",
       "topic": "North Korea shows off AI chatbot that tells users not to ask political questions",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakMzbnNIZFNoekxyNHROOG5fZkxXdjVFR3dtVHY4RndLQk9NNHltaFg5S0FVSmxZSUo0RThTek9DbjN0bGNDb0RPeXNCWmkwVHpFZGdzZE1Bb3NOYm1ZN1VSeVlLRHdHbDlSMHh4Z3NacHcyVFUyM1hPZTE4SGxqYVBtb2NXdDZvQ3JzYkNzVlAzZWdoLWtFV011TkhJZmJDRmxxRUFTOGF3T0Jid0xXTl94R2c?oc=5",
       "published_at": "2026-11-29T20:41:38+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
-    },
-    {
-      "series_number": "TREND-10",
-      "topic": "Micron and SK Hynix post roughly 80% margins as AI memory shortage deepens",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03MkZHTktlU3g3TUxua1NYdXJqQ2tEZFJHQ2psSURPdWZxb1pTd25hdUQ5VS1fSTdOSDdGWFhOcFpWTDVYWVJYc1UxcS1PTEpJQl8xTjBXcHk5ME9CUmcwaVlhWmR0bHppUVRrUHFBcElrdF9rNUIyNC1za3A?oc=5",
-      "published_at": "2026-11-29T18:45:53+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
-    },
-    {
-      "series_number": "TREND-11",
-      "topic": "Why does Trump want AI called 'super intelligence'? The push behind his attack on Fox",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMV84UlFIMVAzOUE0a211ZDdab0RlSmVyUTJPSjBGVFhqMjV0WEtGNWI1MG1veTlwaFVmQXB5bzlWMzJuRENWOFVUaTR2eThwVzl3dDVSMW03RkliOUwwVEVyZFUtMndnSlBiNk42TFM5amh2bTB5SzExQkZXV3dsSE9wZUdEVXA2TXMyeEkyNzRZY09GV3U2eXd1T3pFemZKdDdsQ25vY1pKZklFRDhoMzZCMEpBa3RMa2NfZ1R3?oc=5",
-      "published_at": "2026-11-29T18:42:27+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
-    },
-    {
-      "series_number": "TREND-12",
-      "topic": "German Company Helsing Reveals Clarity, Europe\u2019s Sovereign AI War Brain",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Zanc4RFY0UlB2enNpNWFJU1Btb0s1aGhNTUxvRGtZZnBzaXROMVlyZks5eVJrdzdrVjh2VndUTDNpTUVNaXNaTzVaTzZhTFJQTEtsR18xckNmMVBDdmcyMHNTRXdWWTF2LTVLYkpzN3ZtT01nSHU0?oc=5",
-      "published_at": "2026-11-29T18:27:46+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
-    },
-    {
-      "series_number": "TREND-13",
-      "topic": "MIT\u2019s SwaT lets AI agents share memory across model families, boosting accuracy 40%",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VQjdWcUVaWkxvWmgya1ptUUFGaUVsdE5hNGR4azBsc0RfbnNoblBsSDVvaFRBRHAzODc5VGRCdGpjaFZXQ0U4djM5X0tlSnVBREloSEZnWlJ3b2tUV2JTQVp3b0NjU0NZYWJkSXlaM1pRZzA?oc=5",
-      "published_at": "2026-11-29T18:11:37+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
-    },
-    {
-      "series_number": "TREND-14",
-      "topic": "Can the SEC make companies say 'super intelligence' instead of AI? Not yet, and it would face hurdles",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWWFoaWFPT1dFTnNZUENBMFBXNFRsWHh6UWdrWXFaN0pFRVpFWEFtcjlmS1NBV01zSm1NOWliRGNwTGQzNGFoTmZrVWoxaERXb0pLMVdSZ3oyOEg5MDVRSzZKTEtEbDdqakc5eXgxMjZSb0VUdGFjVy0zMlJ5NlA5SE04UVJZbXBVTXRQSDUzREsweGI0Nzd4U09jczVpUWlzY2UwQ0dGQ1JDR3hBbFF0VXFBZVpraE1vdjd5bVQ2Q3RPQQ?oc=5",
-      "published_at": "2026-11-29T17:35:03+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
-    },
-    {
-      "series_number": "TREND-15",
-      "topic": "North Korea presents \u2018Fountain of Wisdom\u2019 AI chatbot",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWWRJREV2ZXJlTjhxM3ZaVWozSVJmUEMwZkg1VHJPZ3kwWEg4RGdIVk9FQ0x4Ykx2dm9RT3I1OVJLV3NodEU2cl9HMWF5Z0ZiZHpNQmJyMGhCM1BlYUpha0hlTTNNZWNGUkt0N3V3SkVJeTUzQVh0enFUUWM3dDU4WU05OUVVQQ?oc=5",
-      "published_at": "2026-11-29T16:34:44+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-16",
@@ -144,133 +144,133 @@
       "source_url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNTkxsejRBbTVRdVJYWC1saU9iMEZuSk1yZ05PQjNadDBWOFRtMEZSOERqNmFTYy0zSTlUT1czdXF1NU9iTVo3QUlveTZBeV81M3JDc0ZWcDRTX0o3UG02cC0tbjJheE9TclpvcEpiVTdrQVJqNVhGY3hLZk5fdjhqYkxBNzFIdWJncG1jT3kxODUwdnJYLUhFdVVEdXM1dkdoUTBGRlFUbHpvbWtBakhXZjgwRm5pSlRaV0V6WDFJNFdfd0lmRm5uUXdtWU0tTXUzN2JzQ3B2RV9NSmxwYUhYRlFkTERiZFh3azFpaUF4S09tUXVNREpwdU5ncjNEek95QUw3OTJQSFZaa1hrN3FqNmJiV25Hb2dlV0VZUlNyQkh5UWFRd3dRU2lhbGJLZm1Sc3pMc0NjeFg3NGREUzVxdzA4T090ZEFE?oc=5",
       "published_at": "2026-11-29T16:22:19+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-17",
-      "topic": "Mom sues after AI chatbots imitate her child actor son, fueling harassment",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQzRmbVMxRndYQ1hKZ0w5VXhoeXpTYUhZT2Q5ZzgzMXZXVjMwaDNzMUJ2MWtZTm1DMEI4bXZ3UWNmWGRHMjlOMWFiZ2xBUnVjcWNJLVZOSTJLczgzeUR3M2JNaUhMQ3dZc1A3WGlSak0zNy1sWlloTFVVNEpNUFZ4dlNjZWZYVVhYME9ZR2FzQWlNZFVLRjhWWEp5VTV1YVR4UWFoLTlUQ29yelZ1ZnF1a1k5c0MwX2ZqWkE?oc=5",
-      "published_at": "2026-11-29T16:10:34+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
-    },
-    {
-      "series_number": "TREND-18",
       "topic": "North Korea unveils AI chatbot that warns users against political or 'uncultured' questions",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTdZVEh5MVJZMUE3OUNRNnp2anFKT3B2MDh4MkE0bjA1VU9yMFRCR3FSa21FU3pROF9Ud1B4SkVQT1BGMmEzazVDTUc1QzQxQTZEamszLTA0VGNPaTEzMnpJcC1BUTBHU21fQXoyR1pRSXFuRWlTRWdNaVloYkNGa2k1UTRsSF9nRDZ1cXFZSHc?oc=5",
       "published_at": "2026-11-29T15:54:00+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
-      "series_number": "TREND-19",
+      "series_number": "TREND-18",
       "topic": "Why is Trump attacking Shannon Bream? She said 'artificial intelligence' instead of 'super intelligence'",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVXgxakgyZk55Z0w2U0JqdTlEdVA4dmhQZjctNzBNRWRMdlhDa2F2cmtZVTAwaGxmb2FRY3BmX0tFQUFOVXJWU05vWFYyeV9GYlpnU0oza05PSlRrdUVZVVdEUGtxM3d6NzJ1NTZQTEhGNVdibTVnd000SnhPRkVqT045UUtQZUY2ZmNsN3RXaGpsVXlzcTRhVlAtdzFNMDBVRnh6ZkR5Q2FxS0VkMnZ3SlN3ZGdrc0dK?oc=5",
       "published_at": "2026-11-29T15:41:09+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
-      "series_number": "TREND-20",
+      "series_number": "TREND-19",
       "topic": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3VhWkRyX0hTdElnZVdHRGpqZ21fdWhwZEN3aVplTVhRVmMwdG9RTDNUVjlWRk16UVZKS1FWdHRrcU5FcXRKOUVqNEh4YnB6MVNxblNMTEZpMVdZbzNwMkhpOFZ6T1JucWVtVjlMTWc2SktVSk9MS3dwaUNuQTRVUW5OVklXN2JSbWJzMGNIQUNidENkMXFXcUZsWjMtT25VLXc?oc=5",
       "published_at": "2026-11-29T14:00:22+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
-      "series_number": "TREND-21",
+      "series_number": "TREND-20",
       "topic": "AI Chatbots Risk Unsafe Advice on Cancer Radiotherapy",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQkVkQTlGeEZBQndUM1RWNVY2WHhCT0tycm9IaTNzUEI5YXN1TnAyUGZVZ0tuOHhxTDkzY2hfNHVyaFdJQzdlNlEzQ2FFLU1JQ0RvN05CYWNxNzV5eTMwUmJEejVnZDkzQWt4RXkzWWdraFgwdkVrV2NZMUZITDZBQWdZbExWUFdySnV6bXJvbE5RT1hEenA2UmxPZw?oc=5",
       "published_at": "2026-11-29T12:02:22+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
+    },
+    {
+      "series_number": "TREND-21",
+      "topic": "Multimodal Artificial Intelligence Synthesizes Cardiac Data to Improve Atrial Fibrillation Prediction",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORlh6cVhHVWxIaVV5ZDhKeGswOHJVVXhNdXkwZkNnU0NzR0ZOMFVpNE1JdDFEUU0xMzQzelpBMG1vMlhuYWJ6Q1lWTm5aWE8wMVdiQnkwaFp0VTV4Z2hGWDFCV1FzWWEzYzNSZ3dfNTZIMG82ZmpoWVVQYjM4R2ZMQmcxRkFrZjlMUzgzZU9SRXBGdF9SZlJ2S3U4cjRFYnZaRjhRRm5vdHFKNS1tSjNLbktiTklVeHliaEVvRUt1OEFtTXE0?oc=5",
+      "published_at": "2026-11-30T09:32:34+00:00",
+      "trend_score": 5,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-22",
-      "topic": "Machine Learning Reveals Distinct Internal Drivers of Business Artificial Intelligence Adoption",
+      "topic": "Artificial intelligence is improving itself",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUJIeC1vSW1haTBGWHhaaVRWM0RGb3NXY0lfbFdUY1B5eUthU3pqRC1oWkpRWklqMjJJb1dXRDVBaVU5d0N0NXlxUkcyelhENjB4bGYxLUE0NHVudTktWUp0R1g5Z2c5ZnlydVJjNHl2Q1dkLVMwdDZaX0Y2cEE2clc4d1VlVFNHUld5QnBGaXhlMGxLSDNLSUIwT3pfejF4cnFWUnNtTUFqM1hGanRRSUE1OTZ0TkVDWnBUYQ?oc=5",
-      "published_at": "2026-11-29T10:40:36+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZkE2NDA5SGJhXzNoUGptbmM2UW5vdUlJQ1BMVnhiRVFCcEJZRlF6ajBPWXFjeUZPYVNzRHowa19Vc3k1NTYxM196U0lLRVp0bE0xMFpGRHMwU0JWSUdqTlNuWW12cFFmM2Fsem5HcXI5blh1SXVISFhSWl9DUXBHdWxIUkdzT0FFaFU1S0o5cGFQaEdlOVR4aUVlMHVZdmVEc1E?oc=5",
+      "published_at": "2026-11-30T09:31:01+00:00",
+      "trend_score": 5,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-23",
-      "topic": "Trump Says SEC May Require Companies to Use 'Super Intelligence' Instead of AI",
+      "topic": "Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZkxFcnB5aTlFbmNfV2xnVVZ5TVZUMTRSSE1FbUlISXVNRDJQLXQ1ZUxCUzh1cEpweWR6cjdiUGNTVmd4bmhZakRfejFRZG8zYUtrcFZIVy1yU0hMVGdlMHZqZUxHelI4LW1sTURqWUE2UmZYU2tkSGV3RzFKTXAxU0ttUXc5d0ZnajJlcGhUUE16ZFV5TWV1ekZsZ3VLQjJtMkVqU09mZ1puQQ?oc=5",
-      "published_at": "2026-11-29T09:49:25+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQalJyR3FCSzRtMWxyMk15cS1rZHNMeTBiVzllRHJBUG9EMWlCT3lNYzVJck1rSGhQTmhucDlFZnh5dG9LRGwzZWFlZldTYUNQX3E1N0lCT2V6MVUyTWJKSjhMTE4wNTI1eGdIa3J2NjFuSWJxYzluQ2ZTNkhwdVNKX1NlaXdXR3VrTGk4aEdORXBaZw?oc=5",
+      "published_at": "2026-11-30T09:24:12+00:00",
+      "trend_score": 5,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-24",
-      "topic": "Trump Says SEC's Paul Atkins Will Make 'Super Intelligence' Mandatory, Replacing AI",
+      "topic": "Global Study Maps Divergent Artificial Intelligence Research Trends in Triple",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUzdNY0p4OEN4YThXSEVtMXRPWjhQdmJIVElWLXk2cVJzUnJsZGZoR2I5NnR5WWFtVm13Q3FJWmtrMUNUNUtKVUhoMDN6RmhEX3pZdHA5Yll0UkJkLTBLNUdYQmxTeHJiTFFZUjlPSy1MaFJxY1ptMk4xX0ZVdXlPNk91QU1tdUY3UHFQR3djWWozMWgtMVQtV0tFQ1ktTm1hTnNVdDVJZmtxanlWaGdFVzJJS3RFc25ZRnQ0MmZaVFNnZnM1Q2VZa1NZTVZYdw?oc=5",
-      "published_at": "2026-11-29T08:32:20+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWHJnV0x1bURscWo2cFdjbHljYmpad0pCRGNzNFlWUTdORWZkaWRXSkktZFVCcUJNRkVVWmt5SGZ4MUpiazBzM0NCY013N3VQUlV2cHJDSF9mV3JpcVFUSmZTR0ZMOHdoaFB1Yl9ZVGR0N25jREE0YnNScGJHbk0zQWxxYk45eTlUNHFSSGIxai1wRU5ZZ3JHN3RuSXpZM1pNR3VqLUY4QXowa09YaVIzZmRmOEQ5SEl4ZU43TlZCU2NQYXc?oc=5",
+      "published_at": "2026-11-30T09:14:09+00:00",
+      "trend_score": 5,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-25",
-      "topic": "Kioxia partners with Nvidia to challenge South Korea\u2019s AI memory dominance",
+      "topic": "The Anatomy of a Near Miss in the AI Era",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdFRRSHFPcS1LQTRnOGRNbi1fNHZaTjdZR3RUTTZablAyLTdSWUNyejBiNFJCYUJicUZEY2pJVXNKRGxIbmNfbGJ5SFBzQzlvb21Cb0Nnd0IyVExlZ3JuZnZNQ2hxb0ZFVVo5LTl1eWhYLU9HU1JlRE95aXNESDF4M25JcG9RN3pxaWVmemo2YW9zN1ZOdzJIUlp6cTNaa0s4bUw4?oc=5",
-      "published_at": "2026-11-29T08:08:01+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTlozTTBOUkFNZ2NHQkNtY0Q5VWRmS05UYnZRWGYyOWh6UGZBRWdzMGpZYlc5WTBFZnh2eklvaldkd2o0MEFJZFpOeV9nYVZPT3RBdjVScnlUOHBwQXZvLVZNbGZ2RzV1LXhaVFVyX3BYbmJOZDBnU091TklhYUtuTFJheVZ6QjMxS0F6WGJFSTFNNm1FSElldVpwWkx1UXRGT29HemZKdWdWWEg2bEpITkVGUzgtVU9FN0gtUEFyYVF2Zzdr?oc=5",
+      "published_at": "2026-11-30T08:33:26+00:00",
+      "trend_score": 5,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-26",
-      "topic": "What Ancient Philosophy Can Teach Us About AI Consciousness",
+      "topic": "Voice cloning using artificial intelligence",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU01sTlhQUHp5S1cwNkhpTF8xTUZRVEtrMVhhQnNEOFUtMWp4ZUFwTHR5REpzQjFQZm12ZU1mZXJpMWQzU0ZCdnZIOXdoQ0NzZzZXTk1oWnhsU3VTTTJHRGh4TFMwbC1QTzZkR3VpWm95blYyZFFYSUw3RGNweUFmb3k3TnNnVDdMVE1GSml5ZjVkLXE4cmJsWA?oc=5",
-      "published_at": "2026-11-28T08:00:00+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTS1CSWhCdjItTFJnZ2k5SmZjT2VVVWtSV09vMWlEZDR2d0cyazZrSFh1Ql9iLVQtWGlDam1vV3hldm83eHpweWY4WHFkYWdTcnV4UHRuTVU4Vkd0N1JVWEdtUG5lcWJZcGh3QndENmNVUHBGMXpneWNNaXRZSkxmUjhsX1lidHpVazIxbUtPRXQ5ZHJrTnBpWTMtUFlDejQ?oc=5",
+      "published_at": "2026-11-30T08:30:00+00:00",
+      "trend_score": 5,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-27",
-      "topic": "Trump wants everyone to call AI \u2018Super Intelligence.\u2019 Not everyone is listening",
+      "topic": "AI agents are finding deception technology hard to resist",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVVHcjFkMG1TMDhoangwSFZnbWwtX2FzWXVMcGV5Q1UwQkdHMGkzXzByU1NDMzRiMk5sMWY3TDB2RzQ2NTFOd3lJaUlyY0RQcmdRMldyZGk0MFYzcElkbzVyVXRZNW9fTnNWbU8wYm9zUVc0Ty1ZVDdKTnFIWUhQVUNLa08xcW5Fc0UtT0R0SHZHSHVsa2drZG1HeW9CMWlBYlpmeVI5VkR6RmlpX29aQUswRWpuQVlNN1E?oc=5",
-      "published_at": "2026-11-27T14:58:24+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc1ZpR0tBNzdoWmZwUjFTcFdpc2dlNUxWdUJEeWpyM0NmeEhkZ0JyU0t2dHRLSUNGQ3N1TXFkTHN2SkFMeUJmemNiWldGTGFIMDZUZEtlTklFS3hTNVo5NW9DbEIwdDl0aVFRVDB3Y0lGOUVkWVhkUmEzczlXMGtVSjBranBMcWExUUZQRDJPbVhxWlFlb2FMSUFIamtwdjZhaEhFTkZXUQ?oc=5",
+      "published_at": "2026-11-30T08:29:11+00:00",
+      "trend_score": 5,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-28",
-      "topic": "Man in AI deepfake case admits to stalking women, voyeurism and more",
+      "topic": "Siemens Energy Modernizes Global Workforce Planning Using Standardized Data and Artificial Intelligence",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjRsaHI0dEppSlNGMEJYVFgzZGRSR252czdYbi1oay1LUE1JSkVXMGVIZFdYcnlhZ05ybjdCMjlTUjZ6YjhNTWlSSjMyVWJNVExQOHZxSUo2NU1oLTR4S1FhQTRyUjNGU1lWUjNwVk1fVGc2V3dOYWJjTFdkZGFfTEMyRkFqeXhzNlN4VmNfNUVFajh4VmxCbm1ZMkYwOWhoeElfYlE0U3NKR2VDSkVJ?oc=5",
-      "published_at": "2026-11-27T09:00:00+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQczQwTlh5QURBR0RoaHJYU3lvU29na1lkcEUtQkE1QXVEQUt5ZFFBaUt1aHVjcW84R3cyUW8xZ0FYWFloUDNRdzg2a2o3YndwbzFpWFZ2SVhvVkRZb3VsUjhXYjN3dXBUeU0tOXM1ZDk2cGIzQzM3UW1GNkxRT1lVMUJDS3dJbi05ekJCT01rbmZBS3pGVFpSazJacy0zbmczVVo2TUp4ZWpBSW01RzJ2M0ZBa29sSWpKRHphU3daTkFxWURHQjJn?oc=5",
+      "published_at": "2026-11-30T08:14:09+00:00",
+      "trend_score": 5,
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-29",
-      "topic": "Why Business Must Use Artificial Intelligence To Attack Themselves",
+      "topic": "Cryptography Experts Prepare For Emerging AI Risks",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRC1PTG0yZHN0bVFiRGNjb3VZLVg4eGN1ZlZjV1lHZWVHNy01SjRXLWxDQXhUaGp6bm9aZjVjZDZub3VSMFhXV1BlY0llMk15Nl9kTzF0eWNuTE1BSEcxWXBPcUhfYUhwTThPLW9VNGhDZF9wMXlQY01YbkIzNWlsRWpIekxDc3NkU1EtUjdycTZ2RTV1cGhOSzdUMVlMaTRkeFNYZjBnelFId1pXN09yYVh3emRGN3Qx?oc=5",
-      "published_at": "2026-11-29T22:54:20+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVEI3UDFVNjE4QjlRWVlrUzFHdW9UV2Ria2p0UGUzVXFVLXNoVUtDR3BObFVsSjBJS2xJX1JvamFWNUdiNm5nSlBpWmVaMzdxNWdOQ2FNcG1ReWNydUlPSWpEZ0hHRy1FbGJ2RW9kZ1d0M2JoVnNLZTJCS05tc1BLU3N4OXp5dm5mZmc?oc=5",
+      "published_at": "2026-11-30T08:05:00+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     },
     {
       "series_number": "TREND-30",
-      "topic": "Trump lost it over Fox News not calling AI his favored \u2018SI.\u2019 All it got him was flamed by the right",
+      "topic": "Blanchett, Winslet and McKellen call for action against \u2018malicious\u2019 AI deepfakes",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVURJVzV6TVVsSU53RFBzNUNFWmdhOHA0VmtSVHBlZGlkSl9YMWdlYXJNeDB1NFYzbFJLN0hCM0ktcWdDNjlEVGpGR0h5dEVfNGt4bU1DWUtUTmk5Tm5DRFh6RFp5QVljSFM3YW1GWXk0WWh1aGxCbG1MLXFOaDhndDM2WlpHY1ZfeUtzQk1YeUVwcjNxLUlqUjUtR0U4UVFvRFFDS0xocDFyVXluS3I2b1Nn?oc=5",
-      "published_at": "2026-11-29T21:21:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaGVCcmFNMGl5a0M3clVpTXlweF92TUpZSHJrQUl4a3gzMV9PWVFZY1hhdlJoTFBkaUtZZ1NmYkl4UUhQT1BFU0RvQjdNRzFLaEFsano3WWJ1T2ZRaVdVUEs3bGtacDFPOVNYUERsWTJQQjlMT2pudmswUDJCajFvZFpHY0V6eWo2b3J2T0ZyS1B6WElrT1JxRTR6clB5b1RyQTF2T1dlLV8?oc=5",
+      "published_at": "2026-11-30T08:00:00+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-11-30T03:00:11.577316+00:00"
+      "fetched_at": "2026-11-30T09:43:59.447981+00:00"
     }
   ],
   "source_errors": []
