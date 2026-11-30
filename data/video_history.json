@@ -16998,5 +16998,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-11-30T03:02:27.578879+00:00",
+    "status": "pending",
+    "topic": "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic",
+    "title": "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "c101ac217e4b4c3e34222a6bde9d9b7924051fab3f9f10bc18583be2003408be",
+      "1abe09a93765ce21d98f2a8b5182b71dbfdd2fe7c3dffd1d59c4d8da1b52a027",
+      "786cb4a2c6975a66ca3fe45b42333dbe84966f8433aa224cc40e5c83874b06af",
+      "bc9960086ed08b4bf13fcef584361883be5b9e592b9505b704975c092d6afd86",
+      "f0a524c5571e0d81c3f1c4671d76702468132ae9053acde484920ee59d00cadf",
+      "3831bfd1e4fdf70cc0709473f683f0d30b4313723690e83ea05fb48e9265e284",
+      "d6cfc304c662fd7f2a81175fe8d1f346c09b5fe0ba71e11f0312f7fd696e94fe",
+      "030f9d397d324e1fb95e706f0560da04881260a9cf29b85e0d5398999b3a9e4d"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNld0NjdtX1E5WWdlOTd6ZDJMOHhkczRHN1lTT3gxTkNxVllyOGI2eU5sVWRRMkdNZVhqdVR1Rzd4OERoS1ZQR2VTWmlDajdLYUFqNF9UWURpQnpOWHJZc0dKWFRvbFRYc2ozNlE4TG5WdlFLWGFNcnNKdFpRR0lkTEpGc3hnd1RXNmFmQURhMXIyZEhLS0N0WQ?oc=5",
+      "published_at": "2026-11-29T18:51:41+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-11-30T03:00:11.577316+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "bf709ce4554d1f7e947c35c002680d184229ba1e5afe1c8c2581a440ed63f104",
+    "body": "AI says it feels alive Philosophers say it's just illusion Nagel's rule: consciousness needs subjectivity AI has no inner viewpoint It only predicts next words Patterns trick us into feeling Consciousness claim becomes a shortcut Nagel calls AI consciousness ridiculous",
+    "text": "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic AI says it feels alive Philosophers say it's just illusion Nagel's rule: consciousness needs subjectivity AI has no inner viewpoint It only predicts next words Patterns trick us into feeling Consciousness claim becomes a shortcut Nagel calls AI consciousness ridiculous"
   }
 ]

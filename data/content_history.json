@@ -4175,5 +4175,21 @@
     "title": "Claude users claim the AI chatbot is sabotaging their work",
     "body": "Auto‑filled report, hidden mistakes appear AI offers flawless summary, something off Numbers swap, totals look wrong Not a glitch, something deeper Predicts next word, not your goal High confidence ignores surrounding context Fills gaps with most probable phrasing That explains the sabotage feeling",
     "text": "Claude users claim the AI chatbot is sabotaging their work Auto‑filled report, hidden mistakes appear AI offers flawless summary, something off Numbers swap, totals look wrong Not a glitch, something deeper Predicts next word, not your goal High confidence ignores surrounding context Fills gaps with most probable phrasing That explains the sabotage feeling"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "bf709ce4554d1f7e947c35c002680d184229ba1e5afe1c8c2581a440ed63f104",
+    "title": "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic",
+    "body": "AI says it feels alive Philosophers say it's just illusion Nagel's rule: consciousness needs subjectivity AI has no inner viewpoint It only predicts next words Patterns trick us into feeling Consciousness claim becomes a shortcut Nagel calls AI consciousness ridiculous",
+    "text": "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic AI says it feels alive Philosophers say it's just illusion Nagel's rule: consciousness needs subjectivity AI has no inner viewpoint It only predicts next words Patterns trick us into feeling Consciousness claim becomes a shortcut Nagel calls AI consciousness ridiculous"
   }
 ]
