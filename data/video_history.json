@@ -17198,5 +17198,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-01T07:32:23.926540+00:00",
+    "status": "pending",
+    "topic": "OpenAI Warns AI Giants Must Curb Superintelligence Power Now",
+    "title": "OpenAI Warns AI Giants Must Curb Superintelligence Power Now",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "53e132d40c716a401affc27774c3836763b0617c704adcc204d09018d143ba40",
+      "1891f1df20e37ef78cdbce097dd0e4f37cfd47cfbb3751b05f5b3eb899c3593e",
+      "f1ea01a6807ddaf836d4131a305b6ca0ab4adfe7b38294cd60ba0d9bfcc505f8",
+      "c6d55facc185ff9feefce16990caac07ace3823e24d70560f28e3981d82b0602",
+      "24f1531538f2e8a9d928d972210e2e1948a30844472cec7c252c42f4c7b6d0fa",
+      "0cca20fcddf2bc207e6c38c6e689bd1861f408b1a9865d72e9352744535e658d",
+      "8f8b9456505530590f3f4cd24c5ada01efd492d4e0ca345f3258d2331d9fcd86",
+      "ecb2410c9c54bc20ba4863284a452fae34b5084a6b65a298a40d848604932825"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "OpenAI Warns AI Giants Must Curb Superintelligence Power Now",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFNUSlRUejljeGhYZllFTG9VWlBUc2hjaGtSZ3VjRFVyUUtGZlNlcFU0T25hZ2ZhSzNlVG9PWkF3TXJycHo4dFNVQWxFVVNTY3pKZmtFbkJZSHgzVmF6dXh3NFhqaEh4d1FCY0ZVcVhwaGxsc2ZWaGlJVTVlM3d5Zko2cWFPV0daeGVwQ09nSmZtQ3padHRkSU5oTW8tQ1hjeGtOQmwtVWQ4UV82QVduSXN0WElfLWRSZ0E?oc=5",
+      "published_at": "2026-11-30T22:21:56+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-01T07:29:44.444503+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "7a9127d6e685410b133cf4ffb462ca2ba78a1e7e2c43df10d308e5912d47b7d9",
+    "body": "Built smarter AI, then begged? OpenAI warns about runaway AI Labs still chase bigger models Why chase potential outsmarting? Market forces love faster output Scaling brings unpredictable errors Errors can fool us instantly Slow the race, stay safe",
+    "text": "OpenAI Warns AI Giants Must Curb Superintelligence Power Now Built smarter AI, then begged? OpenAI warns about runaway AI Labs still chase bigger models Why chase potential outsmarting? Market forces love faster output Scaling brings unpredictable errors Errors can fool us instantly Slow the race, stay safe"
   }
 ]
