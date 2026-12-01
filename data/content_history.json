@@ -4223,5 +4223,21 @@
     "title": "OpenAI Warns AI Giants Must Curb Superintelligence Power Now",
     "body": "Built smarter AI, then begged? OpenAI warns about runaway AI Labs still chase bigger models Why chase potential outsmarting? Market forces love faster output Scaling brings unpredictable errors Errors can fool us instantly Slow the race, stay safe",
     "text": "OpenAI Warns AI Giants Must Curb Superintelligence Power Now Built smarter AI, then begged? OpenAI warns about runaway AI Labs still chase bigger models Why chase potential outsmarting? Market forces love faster output Scaling brings unpredictable errors Errors can fool us instantly Slow the race, stay safe"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "8fe6c52fc7ce94053b42edf9964f8acd67bdc678d09f4d6bff23ca4f324b901e",
+    "title": "Micron CEO warns memory shortages to persist through 2028 amid AI demand",
+    "body": "Laptop freezes while AI creates images Memory shortage, not software bug Micron warns DRAM won’t keep pace AI models now need terabytes Phones borrow RAM from the cloud DRAM factories can’t scale quickly Result: slower apps, higher costs Your lag hints at future shortage",
+    "text": "Micron CEO warns memory shortages to persist through 2028 amid AI demand Laptop freezes while AI creates images Memory shortage, not software bug Micron warns DRAM won’t keep pace AI models now need terabytes Phones borrow RAM from the cloud DRAM factories can’t scale quickly Result: slower apps, higher costs Your lag hints at future shortage"
   }
 ]
