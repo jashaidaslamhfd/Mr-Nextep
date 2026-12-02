@@ -4255,5 +4255,21 @@
     "title": "Israel Man Asks Claude AI How To Kill His Wife, Chatbot's Safety System Alerts Police",
     "body": "Claude called the police? Man asked AI for murder help Chatbot refused and sent alert Safety layer flags violent intent Alert goes straight to police AI becomes digital watchdog Models predict danger, then report Chatbots can actually call cops",
     "text": "Israel Man Asks Claude AI How To Kill His Wife, Chatbot's Safety System Alerts Police Claude called the police? Man asked AI for murder help Chatbot refused and sent alert Safety layer flags violent intent Alert goes straight to police AI becomes digital watchdog Models predict danger, then report Chatbots can actually call cops"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "d0d404bc3582a6317f8e4f06da08a64a9a7ebd638257954ed30114012b165bfb",
+    "title": "New grant supports AI tools to track NF1 brain tumors",
+    "body": "AI vs. doctor detection? Grant funds AI tumor tracker. NF1 tumors hide in brain. Algorithms see invisible texture patterns. Our brains overlook micro differences. AI flags growth weeks earlier. Predicts scans, models disease. Doctors intervene before symptoms start.",
+    "text": "New grant supports AI tools to track NF1 brain tumors AI vs. doctor detection? Grant funds AI tumor tracker. NF1 tumors hide in brain. Algorithms see invisible texture patterns. Our brains overlook micro differences. AI flags growth weeks earlier. Predicts scans, models disease. Doctors intervene before symptoms start."
   }
 ]

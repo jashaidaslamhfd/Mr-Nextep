@@ -17498,5 +17498,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-02T22:43:14.292976+00:00",
+    "status": "pending",
+    "topic": "New grant supports AI tools to track NF1 brain tumors",
+    "title": "New grant supports AI tools to track NF1 brain tumors",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "9520144abf7a0a8d9805424b7d9971ea55654e8e57927f28d1392aaad4e56dad",
+      "2292975a6bebb397be1f6d4ae4c1b0c1712e6c71a7c2ffe063f19b74abb5d501",
+      "c22354ac9debd597ff48dd1b15f63b230bcbb002e991f9e1d8226c35514fb08c",
+      "13bcdbe6b1692f9d6c274f87036ea65e25d3329fd1dfb6e8b2436625b0846c7e",
+      "d12b657103a564d9907c097dffdee43fbf63f893972c397b114ddea64843c8f9",
+      "0efc947e0c89f1db60eac9b926e20fff948030a201e2b12eb9182d62d16cc5d7",
+      "5539e296bfae3e01ff8f5f6b4cc01c74474f0d034e6825ee50fa5aff4a2f986b",
+      "20f9c6f50a10a7ef3e8253d82dcddcdde4d864e818c21b0778f57423dd61b34f"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "New grant supports AI tools to track NF1 brain tumors",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaXpqTElzYnBlcHBMclF3cTkxNU02YWN3NUNOODl4Wk9VVGtZZGFIcEJ4SV9GM0dRNnM3OElycVZOLWZXYm5kWHFNenFwNm5GZkZoQkNwbWwwZlVDallySG9GQVJkWUlYU1NSYjdUWG8xXzQwbTVzNEtEQkVJQlpiZUo2Q2VUcEJNN0pxeFJsRWZRZmZPVmhzZ3FmV1E5TTlXTTFpY2VB?oc=5",
+      "published_at": "2026-12-02T17:15:31+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-02T22:38:18.692371+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "d0d404bc3582a6317f8e4f06da08a64a9a7ebd638257954ed30114012b165bfb",
+    "body": "AI vs. doctor detection? Grant funds AI tumor tracker. NF1 tumors hide in brain. Algorithms see invisible texture patterns. Our brains overlook micro differences. AI flags growth weeks earlier. Predicts scans, models disease. Doctors intervene before symptoms start.",
+    "text": "New grant supports AI tools to track NF1 brain tumors AI vs. doctor detection? Grant funds AI tumor tracker. NF1 tumors hide in brain. Algorithms see invisible texture patterns. Our brains overlook micro differences. AI flags growth weeks earlier. Predicts scans, models disease. Doctors intervene before symptoms start."
   }
 ]
