@@ -17501,7 +17501,7 @@
   },
   {
     "created_at": "2026-12-02T22:43:14.292976+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "New grant supports AI tools to track NF1 brain tumors",
     "title": "New grant supports AI tools to track NF1 brain tumors",
     "video_path": "output/mr_nextep_short.mp4",
@@ -17583,6 +17583,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "d0d404bc3582a6317f8e4f06da08a64a9a7ebd638257954ed30114012b165bfb",
     "body": "AI vs. doctor detection? Grant funds AI tumor tracker. NF1 tumors hide in brain. Algorithms see invisible texture patterns. Our brains overlook micro differences. AI flags growth weeks earlier. Predicts scans, models disease. Doctors intervene before symptoms start.",
-    "text": "New grant supports AI tools to track NF1 brain tumors AI vs. doctor detection? Grant funds AI tumor tracker. NF1 tumors hide in brain. Algorithms see invisible texture patterns. Our brains overlook micro differences. AI flags growth weeks earlier. Predicts scans, models disease. Doctors intervene before symptoms start."
+    "text": "New grant supports AI tools to track NF1 brain tumors AI vs. doctor detection? Grant funds AI tumor tracker. NF1 tumors hide in brain. Algorithms see invisible texture patterns. Our brains overlook micro differences. AI flags growth weeks earlier. Predicts scans, models disease. Doctors intervene before symptoms start.",
+    "youtube_video_id": "v5RHw9JmXNs",
+    "url": "https://youtu.be/v5RHw9JmXNs",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
