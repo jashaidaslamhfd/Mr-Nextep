@@ -17698,5 +17698,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-04T01:58:35.146986+00:00",
+    "status": "pending",
+    "topic": "Police raid South Korean man's home over threat to Claude AI chatbot",
+    "title": "Police raid South Korean man's home over threat to Claude AI chatbot",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "27d262c82f7dbec723998a711b9297566de19bb6936157d1adc8f17795cef838",
+      "d4dc55db408ae769c7436f2498503042d8f483287ceff49c37e7b8f11e2ecf32",
+      "b047cf70fe7d8f6d7e60b8f3d122037699c9ded8c47498e44406405fa64f62f8",
+      "3b3cd7cf0418863d39673316251a5bd5c8d38e2b5cfcdb3eb076d28e14a76b33",
+      "60f0eb48b70ad8b12646d4e46d7128dc8cd8e1be65bd458fddf9f95d37e113c1",
+      "6b18b025a8c0d5af30c506531357df9dc497d167665d84eac63b843823f10cf9",
+      "1bcadf4a053fa37dc2c338e379ae536ae87108415f993ceab936f0a7b34bc3d8",
+      "f181f5935fd245f9b6d947e58660df8e455b39dc45276443be7710a35c798607"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "Police raid South Korean man's home over threat to Claude AI chatbot",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWFdjU3R6SHJfbmJfemt5NnhpeVp0dE9oV1I3VlFZbUl2STFDWFJFdXhFN1BjYlVZOU1aRll6RGdCTktOd3JYa2I1OThyQjVRZnJwQlZkcnhhdGVGSzlybzh0dlhRMDBlcU5iZEFteWlHZkxDQ0djZlFXY0Qtb1o3TGJKYVpYWUJTYkVWYjFLWUk?oc=5",
+      "published_at": "2026-12-03T09:45:29+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-04T01:56:04.423784+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 1,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "650919db14f546a3501be2aa54dd3c1b7079b2ac8ecffcd8027510789d79586f",
+    "body": "Chatbot can't feel fear, police intervened Man threatened Claude's existence online Police burst into apartment at sunrise Authorities feared digital harm to AI AI threats treated as cybercrime in Korea Humans protect things they think feel Brain reacts to intent, not hardware Even chatbots can trigger police action",
+    "text": "Police raid South Korean man's home over threat to Claude AI chatbot Chatbot can't feel fear, police intervened Man threatened Claude's existence online Police burst into apartment at sunrise Authorities feared digital harm to AI AI threats treated as cybercrime in Korea Humans protect things they think feel Brain reacts to intent, not hardware Even chatbots can trigger police action"
   }
 ]

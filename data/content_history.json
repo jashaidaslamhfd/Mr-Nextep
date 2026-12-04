@@ -4287,5 +4287,21 @@
     "title": "Generative AI Chatbot Shows No Postpartum Mental Health Benefit",
     "body": "New mom texts anxious chatbot Bot replies with reassuring message She smiles, but feelings linger Scientists track her mood daily Results show no mood boost Why comforting words don’t help? AI misses true empathetic signals Human connection still essential",
     "text": "Generative AI Chatbot Shows No Postpartum Mental Health Benefit New mom texts anxious chatbot Bot replies with reassuring message She smiles, but feelings linger Scientists track her mood daily Results show no mood boost Why comforting words don’t help? AI misses true empathetic signals Human connection still essential"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "650919db14f546a3501be2aa54dd3c1b7079b2ac8ecffcd8027510789d79586f",
+    "title": "Police raid South Korean man's home over threat to Claude AI chatbot",
+    "body": "Chatbot can't feel fear, police intervened Man threatened Claude's existence online Police burst into apartment at sunrise Authorities feared digital harm to AI AI threats treated as cybercrime in Korea Humans protect things they think feel Brain reacts to intent, not hardware Even chatbots can trigger police action",
+    "text": "Police raid South Korean man's home over threat to Claude AI chatbot Chatbot can't feel fear, police intervened Man threatened Claude's existence online Police burst into apartment at sunrise Authorities feared digital harm to AI AI threats treated as cybercrime in Korea Humans protect things they think feel Brain reacts to intent, not hardware Even chatbots can trigger police action"
   }
 ]
