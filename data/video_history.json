@@ -17801,7 +17801,7 @@
   },
   {
     "created_at": "2026-12-04T10:53:56.848469+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Trump orders federal agencies to call AI ‘super intelligence’",
     "title": "Trump orders federal agencies to call AI ‘super intelligence’",
     "video_path": "output/mr_nextep_short.mp4",
@@ -17883,6 +17883,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "4f981511d0b23764e4d57b9eb5603eb13d2f8439916338eb7d6d8bc2c901f0ab",
     "body": "Trump brands AI ‘super intelligence’ Experts say it’s just narrow Why call a tool ‘super’? Big words boost public trust Confidence sways our decisions Even simple AI errors matter Brain treats confident AI like humans ‘Super’ label tricks our perception",
-    "text": "Trump orders federal agencies to call AI ‘super intelligence’ Trump brands AI ‘super intelligence’ Experts say it’s just narrow Why call a tool ‘super’? Big words boost public trust Confidence sways our decisions Even simple AI errors matter Brain treats confident AI like humans ‘Super’ label tricks our perception"
+    "text": "Trump orders federal agencies to call AI ‘super intelligence’ Trump brands AI ‘super intelligence’ Experts say it’s just narrow Why call a tool ‘super’? Big words boost public trust Confidence sways our decisions Even simple AI errors matter Brain treats confident AI like humans ‘Super’ label tricks our perception",
+    "youtube_video_id": "ggtZ0zGSg9A",
+    "url": "https://youtu.be/ggtZ0zGSg9A",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
