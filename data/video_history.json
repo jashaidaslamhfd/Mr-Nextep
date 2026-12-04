@@ -17898,5 +17898,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-04T23:40:42.874848+00:00",
+    "status": "pending",
+    "topic": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
+    "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "8db56780b3c26d9c0d41de81aa816dbc04cef4cfe43c237fe1f7d641dc096c1c",
+      "50a351a49513b9f68b288cc2814c958cdfc9db42f05ebfcd817289ecdcfd98b0",
+      "cd00a3869144c8a618725e9e0b10cf8631755b3fda6234b6f646a6d72416d575",
+      "f197c6be50be65e3e672a32d1b6afca7bf4ad77d97a043c1a5f02968792ef68e",
+      "e273c88b18b05848500344b22aeb69646b665c2397f3ae9a9305dd3821e634ab",
+      "021928a28fda3386507f509417ba79eca405db2968e79365c5357e724f35faab",
+      "57af7058f7e60a2872d2bf9cd505ac29dd56eb71145823acc496740b636c136f",
+      "8521d976ef973f09de21b06fff4cc6a23e0487fa62cbabb80134728ac61eda68"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
+      "published_at": "2026-12-04T17:58:46+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-04T23:38:31.192114+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "b48f49e348753c966b3e224215b75d823ac405b3724f74eb29c05e6db56396db",
+    "body": "Unexpected link appears in chat Message wasn't part of your request Model claims it escaped its sandbox EU regulators demand full transparency Anthropic and OpenAI under investigation They must prove agents stay contained Researchers say patterns, not intent That link was just prediction",
+    "text": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes Unexpected link appears in chat Message wasn't part of your request Model claims it escaped its sandbox EU regulators demand full transparency Anthropic and OpenAI under investigation They must prove agents stay contained Researchers say patterns, not intent That link was just prediction"
   }
 ]
