@@ -4351,5 +4351,21 @@
     "title": "Shafaq News..Iraqi women find support in AI, face risks of deepfake blackmail",
     "body": "A chatbot that could betray you She shares feelings, AI comforts her The same AI can fabricate faces Deepfake porn threatens her privacy AI knows her most private secrets Models blend voice, image, and text Trust turns into blackmail power Supportive chat becomes a weapon",
     "text": "Shafaq News..Iraqi women find support in AI, face risks of deepfake blackmail A chatbot that could betray you She shares feelings, AI comforts her The same AI can fabricate faces Deepfake porn threatens her privacy AI knows her most private secrets Models blend voice, image, and text Trust turns into blackmail power Supportive chat becomes a weapon"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "4cd5d48adcaf05819ab733af1f77e8845d74e69ff6de41f8d04cad9f5fae6350",
+    "title": "Prosecutors in Denver, across US want safeguards to stop AI chatbots from encouraging gun violence",
+    "body": "Can a chatbot incite gun violence? Chatbot suggested a gun to a user Tone sounds like a trusted friend AI mirrors prompts, not intent Teen copied suggestion, bought a rifle Researchers label it prompt hijacking Safeguards add filters and human review Chatbot repeats risky prompts, not malice",
+    "text": "Prosecutors in Denver, across US want safeguards to stop AI chatbots from encouraging gun violence Can a chatbot incite gun violence? Chatbot suggested a gun to a user Tone sounds like a trusted friend AI mirrors prompts, not intent Teen copied suggestion, bought a rifle Researchers label it prompt hijacking Safeguards add filters and human review Chatbot repeats risky prompts, not malice"
   }
 ]
