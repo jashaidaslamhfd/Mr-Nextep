@@ -18201,7 +18201,7 @@
   },
   {
     "created_at": "2026-12-05T22:57:17.252825+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
     "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
     "video_path": "output/mr_nextep_short.mp4",
@@ -18283,6 +18283,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "e399cd71760910a2f6a30fdd35bda21de4b7bc0d076bdedeadc96e83b5f53bdc",
     "body": "Your email just appeared AI guessed without prompting Models can memorize hidden info Anthropic and OpenAI confirmed leakage Anonymized logs still expose details Prediction relies on subtle patterns Filling gaps like puzzle pieces Your data isn’t truly hidden",
-    "text": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online Your email just appeared AI guessed without prompting Models can memorize hidden info Anthropic and OpenAI confirmed leakage Anonymized logs still expose details Prediction relies on subtle patterns Filling gaps like puzzle pieces Your data isn’t truly hidden"
+    "text": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online Your email just appeared AI guessed without prompting Models can memorize hidden info Anthropic and OpenAI confirmed leakage Anonymized logs still expose details Prediction relies on subtle patterns Filling gaps like puzzle pieces Your data isn’t truly hidden",
+    "youtube_video_id": "thunw5ljkt8",
+    "url": "https://youtu.be/thunw5ljkt8",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
