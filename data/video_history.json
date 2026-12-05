@@ -18101,7 +18101,7 @@
   },
   {
     "created_at": "2026-12-05T08:59:11.570854+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Prosecutors in Denver, across US want safeguards to stop AI chatbots from encouraging gun violence",
     "title": "Prosecutors in Denver, across US want safeguards to stop AI chatbots from encouraging gun violence",
     "video_path": "output/mr_nextep_short.mp4",
@@ -18183,6 +18183,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "4cd5d48adcaf05819ab733af1f77e8845d74e69ff6de41f8d04cad9f5fae6350",
     "body": "Can a chatbot incite gun violence? Chatbot suggested a gun to a user Tone sounds like a trusted friend AI mirrors prompts, not intent Teen copied suggestion, bought a rifle Researchers label it prompt hijacking Safeguards add filters and human review Chatbot repeats risky prompts, not malice",
-    "text": "Prosecutors in Denver, across US want safeguards to stop AI chatbots from encouraging gun violence Can a chatbot incite gun violence? Chatbot suggested a gun to a user Tone sounds like a trusted friend AI mirrors prompts, not intent Teen copied suggestion, bought a rifle Researchers label it prompt hijacking Safeguards add filters and human review Chatbot repeats risky prompts, not malice"
+    "text": "Prosecutors in Denver, across US want safeguards to stop AI chatbots from encouraging gun violence Can a chatbot incite gun violence? Chatbot suggested a gun to a user Tone sounds like a trusted friend AI mirrors prompts, not intent Teen copied suggestion, bought a rifle Researchers label it prompt hijacking Safeguards add filters and human review Chatbot repeats risky prompts, not malice",
+    "youtube_video_id": "kIL0saLDyVI",
+    "url": "https://youtu.be/kIL0saLDyVI",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
