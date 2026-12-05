@@ -17998,5 +17998,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-05T03:14:01.678412+00:00",
+    "status": "pending",
+    "topic": "Shafaq News..Iraqi women find support in AI, face risks of deepfake blackmail",
+    "title": "Shafaq News..Iraqi women find support in AI, face risks of deepfake blackmail",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "baeb0987504af7718d0d754ff069454f5f63b2eb286bfac0e7d23b238266b7ed",
+      "46825cf7bec33a3e0608243b1b8edff0918eef49e20e419918891e5e4a9c9255",
+      "501229791e749ca33c4d1138da5afb15c3ea2ee389aedd05c0aa50fffda539dd",
+      "238b26ff97c55593839ac87fb4bc14febf20fca5064faecf7dfb866b5073be55",
+      "07f894c5406c82598228a0d29af721f5e9de891eade9409fee7c187b1dfda7fa",
+      "2d9217c03febbd3e2ca577fb6ffa393ec3a6f9ebe309894c0e205be1a6d3ff89",
+      "3a5a504219850bdc9613fde58776f65ff78f3be0546e162fa3a1a5d1d40d4856",
+      "f54d413f234175117492abe9ab181c0b980982288104083863bad0fda82d2394"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-3",
+      "topic": "Shafaq News..Iraqi women find support in AI, face risks of deepfake blackmail",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdWhYNW5HNzlXc3RsN201RFlOeVVVS19uenctVmVqSWxVUHFXRDVOUFNxV0dvT056Sy1nRG5RclZZV3k4NjhZWFNYNHEtMW92UlN2UkVELWVvZFlvbjNhTUt3S3VCdVdlSl96S3EwUDl4eWFaNEdob2tRVDV3NFRRWWN6bW9WY01HR0RFbHJwVXM1VHJ4bzhV?oc=5",
+      "published_at": "2026-12-04T23:12:49+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-05T03:11:29.802036+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "3e27075c09dc3d9ee19a6da44165fa94e76a9a5334f0e49d5d99ee35af2c48c7",
+    "body": "A chatbot that could betray you She shares feelings, AI comforts her The same AI can fabricate faces Deepfake porn threatens her privacy AI knows her most private secrets Models blend voice, image, and text Trust turns into blackmail power Supportive chat becomes a weapon",
+    "text": "Shafaq News..Iraqi women find support in AI, face risks of deepfake blackmail A chatbot that could betray you She shares feelings, AI comforts her The same AI can fabricate faces Deepfake porn threatens her privacy AI knows her most private secrets Models blend voice, image, and text Trust turns into blackmail power Supportive chat becomes a weapon"
   }
 ]
