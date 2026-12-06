@@ -18398,5 +18398,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-06T08:44:52.465521+00:00",
+    "status": "pending",
+    "topic": "SK hynix upgrades Japan operations to advance custom AI memory",
+    "title": "SK hynix upgrades Japan operations to advance custom AI memory",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "ed3e13aad75acd264b0420ee062643b5cc7a2d7dd48f30320eb1a6fd1f2521f1",
+      "050b06514e4d291b423f23f48efb6232094020e9b673662c1754ee6d710842b0",
+      "0be54cb2861238c704a6204dce79da13e4675f4061500433fbe59b162f0149bf",
+      "da92cb1f999d35cc275f2cdf42e73a3235347cc2549dd078ea487c07d69ed119",
+      "a19d0ea117c4e778ba9769724a696bdf287a384832db863ed4214fa81c561a26",
+      "2f3f1db5093c351c0c4c834777c793d81a643795f2abac239fadc910e04ee082",
+      "e304fe14ba448a28ac8c8b96dea8d9a35ef166e54beb0ba59feffc8da2ba32b2",
+      "9fb7158eb67249282691855b0b70a0e34a0cea6d6442d2740f70d801328affb4"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 92
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-3",
+      "topic": "SK hynix upgrades Japan operations to advance custom AI memory",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LV2c3dTd5amR5WER4c3RrdEk3NWhmWENhcTh4YlJ1XzZGOHBKeHZaek5EYU02TnlRZTJIaFRkSVJnVzAzT2loN01aMktkazFwckF5QlBxNA?oc=5",
+      "published_at": "2026-12-06T05:34:57+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-06T08:42:23.431338+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "DARK_PSYCHOLOGY",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "60e2966d693b431258993582a3e2a63a4193c0c8420f6bb5a6c2de092244e9d7",
+    "body": "Why does Japan's upgrade matter? New AI‑optimized memory chips arrive Data stored exactly where AI needs Thinking speed jumps dramatically Models recall patterns faster now Our brain uses similar shortcuts Custom chips mimic human recall AI feels familiar thanks to Japan",
+    "text": "SK hynix upgrades Japan operations to advance custom AI memory Why does Japan's upgrade matter? New AI‑optimized memory chips arrive Data stored exactly where AI needs Thinking speed jumps dramatically Models recall patterns faster now Our brain uses similar shortcuts Custom chips mimic human recall AI feels familiar thanks to Japan"
   }
 ]
