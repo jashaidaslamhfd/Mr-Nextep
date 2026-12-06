@@ -18498,5 +18498,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-06T23:07:13.643935+00:00",
+    "status": "pending",
+    "topic": "California to require human agent access for AI chatbot users",
+    "title": "California to require human agent access for AI chatbot users",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "a3304d46a0ebd89cb79d319ffb001092d491657b923c90c0cc6b0ee42eb73be2",
+      "2fde8d4e7b9e13731593ef16f6a9e5fd3e67e9e9c365e33d5a03db76de6e3631",
+      "2caf9e80473d011e5d434e877b73264940769f7ca7fa50b1124111fb55549e7c",
+      "e400fafeb04f48c9a4edccae92491cccf6c09474004ad8e9948738340cbc5f59",
+      "8143f1f37233af5caf943818dd72a73213a4a635900211885e943f2a15cc547d",
+      "06b85fc712bcc93fe1fbfea8cb831b6f1af8c190d7dea75e86b35845f8fad613",
+      "b3a54b962c23257679b752068cac758a2a5ae5b9b54c7d7f201a3b3260a9e92b",
+      "b56d015e739a185433966feb4444358629419aeead403a3deb6ca184816582b4"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 92
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-4",
+      "topic": "California to require human agent access for AI chatbot users",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSW1rLWRiNUZPcW5nNU0wRUJoZG9EZEpYV2FTclRTYVRIUElZWjItMFQ5SmtPXzJIcXZHRFI3d3pUUUVub1JrVVVpdTd5QjNKWmxlVHdCLWU3VUhhRExQSnlXS05jMXlhT3gySVV4NjVuSVg4RUJrMHpuQTVBRHJYRnZhaTVzZUh10gGcAUFVX3lxTE9GbV9IZF9VTndLc0JxMVI4OVMwbnF4X0FLaVlJcGs5ajlCNkJxdmRWQzdBMGlVeFJsQ3o5YVltV0pWekZOUHR6SWlfWjVWSjZld1dTRGVSbTBaR0paMDN1b0RiaWh5YWFCSHpRbGhuODVKMDhOWjdoNGRndDQzLWVRY0NPaVdHZ1J1V1hYNnRNVzBBNkh6dm5zbDFnWg?oc=5",
+      "published_at": "2026-12-06T02:20:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-06T23:04:38.810826+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "a9ba16eef27542db8703ba846926930c2b4e2857d2947a460fb812c6fb83048a",
+    "body": "Chatbot says “I’m here” California passes new chatbot rule Live agent pops up instantly Users feel forced into talking Trust drops when bots pretend Law aims to protect consumers Chatbot flags, then hands off Human help restores confidence again",
+    "text": "California to require human agent access for AI chatbot users Chatbot says “I’m here” California passes new chatbot rule Live agent pops up instantly Users feel forced into talking Trust drops when bots pretend Law aims to protect consumers Chatbot flags, then hands off Human help restores confidence again"
   }
 ]

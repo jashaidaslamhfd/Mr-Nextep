@@ -4415,5 +4415,21 @@
     "title": "SK hynix upgrades Japan operations to advance custom AI memory",
     "body": "Why does Japan's upgrade matter? New AI‑optimized memory chips arrive Data stored exactly where AI needs Thinking speed jumps dramatically Models recall patterns faster now Our brain uses similar shortcuts Custom chips mimic human recall AI feels familiar thanks to Japan",
     "text": "SK hynix upgrades Japan operations to advance custom AI memory Why does Japan's upgrade matter? New AI‑optimized memory chips arrive Data stored exactly where AI needs Thinking speed jumps dramatically Models recall patterns faster now Our brain uses similar shortcuts Custom chips mimic human recall AI feels familiar thanks to Japan"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "a9ba16eef27542db8703ba846926930c2b4e2857d2947a460fb812c6fb83048a",
+    "title": "California to require human agent access for AI chatbot users",
+    "body": "Chatbot says “I’m here” California passes new chatbot rule Live agent pops up instantly Users feel forced into talking Trust drops when bots pretend Law aims to protect consumers Chatbot flags, then hands off Human help restores confidence again",
+    "text": "California to require human agent access for AI chatbot users Chatbot says “I’m here” California passes new chatbot rule Live agent pops up instantly Users feel forced into talking Trust drops when bots pretend Law aims to protect consumers Chatbot flags, then hands off Human help restores confidence again"
   }
 ]
