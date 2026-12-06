@@ -18301,7 +18301,7 @@
   },
   {
     "created_at": "2026-12-06T02:53:27.531360+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Car owner uses Claude AI to correctly diagnose car problem from 2",
     "title": "Car owner uses Claude AI to correctly diagnose car problem from 2",
     "video_path": "output/mr_nextep_short.mp4",
@@ -18383,6 +18383,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "245160cd6784e6f1664d9dbf04f8452260bbc450383881b551496263071d7ff4",
     "body": "AI can hear your car Claude solved it with two clues Owner heard squeak and lag Claude asked when it happens Squeak linked to slipping belt Lag traced to failing alternator $200 fix, not tow Drivers trust AI over mechanics",
-    "text": "Car owner uses Claude AI to correctly diagnose car problem from 2 AI can hear your car Claude solved it with two clues Owner heard squeak and lag Claude asked when it happens Squeak linked to slipping belt Lag traced to failing alternator $200 fix, not tow Drivers trust AI over mechanics"
+    "text": "Car owner uses Claude AI to correctly diagnose car problem from 2 AI can hear your car Claude solved it with two clues Owner heard squeak and lag Claude asked when it happens Squeak linked to slipping belt Lag traced to failing alternator $200 fix, not tow Drivers trust AI over mechanics",
+    "youtube_video_id": "2GydUyTpYEo",
+    "url": "https://youtu.be/2GydUyTpYEo",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
