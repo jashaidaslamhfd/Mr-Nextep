@@ -4383,5 +4383,21 @@
     "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
     "body": "Your email just appeared AI guessed without prompting Models can memorize hidden info Anthropic and OpenAI confirmed leakage Anonymized logs still expose details Prediction relies on subtle patterns Filling gaps like puzzle pieces Your data isn’t truly hidden",
     "text": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online Your email just appeared AI guessed without prompting Models can memorize hidden info Anthropic and OpenAI confirmed leakage Anonymized logs still expose details Prediction relies on subtle patterns Filling gaps like puzzle pieces Your data isn’t truly hidden"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "245160cd6784e6f1664d9dbf04f8452260bbc450383881b551496263071d7ff4",
+    "title": "Car owner uses Claude AI to correctly diagnose car problem from 2",
+    "body": "AI can hear your car Claude solved it with two clues Owner heard squeak and lag Claude asked when it happens Squeak linked to slipping belt Lag traced to failing alternator $200 fix, not tow Drivers trust AI over mechanics",
+    "text": "Car owner uses Claude AI to correctly diagnose car problem from 2 AI can hear your car Claude solved it with two clues Owner heard squeak and lag Claude asked when it happens Squeak linked to slipping belt Lag traced to failing alternator $200 fix, not tow Drivers trust AI over mechanics"
   }
 ]

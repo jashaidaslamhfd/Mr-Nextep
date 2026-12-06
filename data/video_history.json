@@ -18298,5 +18298,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-06T02:53:27.531360+00:00",
+    "status": "pending",
+    "topic": "Car owner uses Claude AI to correctly diagnose car problem from 2",
+    "title": "Car owner uses Claude AI to correctly diagnose car problem from 2",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "a2d25fe37ffd0bfe7b252de34ce09a077ee854a63436c9f18d56cb467390cc6c",
+      "0a548f866660d184555df8626269e5e185826cd3f984c23ad45ce7827f87bdf2",
+      "d442b0d1d9a2a892ccf3b0d0878b2053cce0ad8fef0e09e8f31f521e1b2f36d8",
+      "e035fc45e0ca5d1967902eb26b8106583d9186849b167ea9535e55459d0bafc2",
+      "94d304656d64fbaba4317c105cd27d96e9157fec9a193d407d8d2d3fd2c0401c",
+      "9ef672d91e2a9277a60ec0e40666e16c2d120fdfd66aafe873f9eac4a46debe7",
+      "1f254431b3a70f31934c522d36ec89155017d40bce32bbef367131dd26193a89",
+      "622c591d0a6c1bc02abdfdbfd30bb0b162038553b7582e9c6b46a7d184c7beb0"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 92
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-3",
+      "topic": "Car owner uses Claude AI to correctly diagnose car problem from 2",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQaERjQzQ0Y3ZHZWFZSk1tSmJxeVhLSmx4NEpqRVVrMVdjLV9HcjhsMmFWZTRjb0QyRzYxYjZPcHZIZjUtcmNpUmliakRuTzloekRJOGRVRGY2LU5YMnRGZmFublpZOFVCYjZzUnU3ZTZsV1BXVnJBa3pvLWtDUTRuay15RWNfaXFPQVl3aW96d1Fjc3JaNHdQSkQ3b0U2bG9DdURGOXNsRDR6Z080Vk5JQURKSy1RNkFxelpJV3NsV3hPTDB4VEZRNHF6aS1nVEhHN2xSRVlvNmE2OHBTWlhRQ2pqazRsbXZSeU9GUGpBSHQ4N2lmYzE5cHI1Mktpc1JRZzNsYXdQMFQ2OXNOajVWdVN0THc3MWZtbWtmeTFJZ29yMC1oeVMwNDNaRl8yVy1aS0Q5dVJTOTlrbHFmc25lU3A2bFQ1OVR3NjlsdERwWlhMeExaaExaQjItcGdUN3Np?oc=5",
+      "published_at": "2026-12-05T15:35:09+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-06T02:50:24.100728+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "245160cd6784e6f1664d9dbf04f8452260bbc450383881b551496263071d7ff4",
+    "body": "AI can hear your car Claude solved it with two clues Owner heard squeak and lag Claude asked when it happens Squeak linked to slipping belt Lag traced to failing alternator $200 fix, not tow Drivers trust AI over mechanics",
+    "text": "Car owner uses Claude AI to correctly diagnose car problem from 2 AI can hear your car Claude solved it with two clues Owner heard squeak and lag Claude asked when it happens Squeak linked to slipping belt Lag traced to failing alternator $200 fix, not tow Drivers trust AI over mechanics"
   }
 ]
