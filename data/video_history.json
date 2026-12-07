@@ -18698,5 +18698,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-07T09:44:48.481617+00:00",
+    "status": "pending",
+    "topic": "The next AI bottleneck isn't intelligence. It's behaviour",
+    "title": "The next AI bottleneck isn't intelligence. It's behaviour",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "7a7152ce78737e54e0f71377458c0d050a2f3f4db499591a98f2d960829aa203",
+      "eac81dca611dcaa3d8da05331a5f697c0e9dbf0b53a0043363ea23adab241adf",
+      "5129744ef2765417de95530cf0df4b98570b16d452c7174d1ac3d9ca743fef2f",
+      "691727ba4dc5783b821e9ee881ea7d734e94f6324a04374619d1a955b4e136d6",
+      "4463341fb34fa921749d098da8a02e43ba00c8410d24acbe6a3cb10eab71375e",
+      "b376e02ddc1e71e13d6fb05927c22b8d4af0957632c4239a04ab49836acc3c02",
+      "e0b565f02f2eb183a7439738ad580c34095f0e7153153cbb9572ed75eb2d23a8",
+      "9a30a5ab330a7e91e102d15adfca7d309b49c18c76eb2721b53f9b8955e83d67"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 85
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 85
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 80
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "The next AI bottleneck isn't intelligence. It's behaviour",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd29OVmVobUpUUVg0Wm5aYloxYnVxekExQnZBLUw2QXo2T2I1d1lhQ1o0Rjl1STdkSWkxenhlbTVOYjlEODFIVTY2aEo2YjUwMDctZU1BeW92U2dpYkVpaU1xQTdaOFZYZVZtNnh5YmY0X1ctTVBmc2xHN2gyRERyOVFVdUJwX0JOY0VJYw?oc=5",
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-07T09:42:00.238869+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "173985fe04700e83235507ef183ee5d1e94e5cc2aceb77a33e29912bdd349405",
+    "body": "Perfect AI, weird behavior? Solves tasks, loses common sense Minor wording changes break responses Predictive guessing, not true understanding Confident answer, then sudden refusal Learning from fixed datasets limits behavior Add real-time feedback, improve behavior Behavior gap explains AI oddities",
+    "text": "The next AI bottleneck isn't intelligence. It's behaviour Perfect AI, weird behavior? Solves tasks, loses common sense Minor wording changes break responses Predictive guessing, not true understanding Confident answer, then sudden refusal Learning from fixed datasets limits behavior Add real-time feedback, improve behavior Behavior gap explains AI oddities"
   }
 ]
