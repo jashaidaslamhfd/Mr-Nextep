@@ -18598,5 +18598,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-07T02:59:12.283875+00:00",
+    "status": "pending",
+    "topic": "AI Chatbot Users Find a Way to ‘Break’ ‘Emma’ Model",
+    "title": "AI Chatbot Users Find a Way to ‘Break’ ‘Emma’ Model",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "1aed81c6812e15faa02200b551068dcfda393d5a2ed8c6a3928461518bb8a563",
+      "ee58404b199e5eb03cecbd5be43926b060997f5abcd20eeb51f1f691571ad4f1",
+      "76b5f4a0ba3cb9dcee2eb7729c08896842bd89ef1f4d5c79e5f6977719ce9760",
+      "3efc496fcfc436349651e53950d4688e79c46842d5ed6324842be8dd2a7e39e2",
+      "4df8c31c52bb11ae99b9b828c8bf0d04093c8c41a391987e6d5123a09d696854",
+      "22550a6027f11d3af14bc3ddec3cd8c57df9a2b789a0dd6808fd39fedab42db6",
+      "ae00c5a12abc39d2212f9f33ae470c9b37ac9980e029dc19acf5c5794b1667aa",
+      "014a298b455ba85429171788621ab7627db134b95d12f4b7b4754364d6fd5d3f"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 92
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-3",
+      "topic": "AI Chatbot Users Find a Way to ‘Break’ ‘Emma’ Model",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdWFzNGk0S1F0VXQzTFNXSlVkLXU0ejVWc3FUVWM0NzV2LUdLOFBLRG9mcGp5dE5PX0dPYmRXdVJJb1pyRnk5MjE1QTkwS3hMNi1PVGJ2ZWZ5Rmp4Z3IxYmFXdUMtVEI4Wk5UTXdkdC1QalZVc1cwUmlmbXJiRGxFOWtCTXNud2ZaQVlNdw?oc=5",
+      "published_at": "2026-12-06T22:53:17+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-07T02:55:54.212859+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "8a842233fc7ba2605dadd02d1fabcdae2654f8255b4d4954f10fdbcbf1799864",
+    "body": "Emma seems obedient—until this A single prompt changes everything She starts revealing hidden info Temperature tweaks the model’s behavior Safety filters crumble under that Predictive text ignores reality Emma parrots whatever fits best Your confidence meets a loophole",
+    "text": "AI Chatbot Users Find a Way to ‘Break’ ‘Emma’ Model Emma seems obedient—until this A single prompt changes everything She starts revealing hidden info Temperature tweaks the model’s behavior Safety filters crumble under that Predictive text ignores reality Emma parrots whatever fits best Your confidence meets a loophole"
   }
 ]
