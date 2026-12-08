@@ -18898,5 +18898,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-08T11:50:04.334727+00:00",
+    "status": "pending",
+    "topic": "OpenAI and Anthropic unveil AI speedometers but no brakes",
+    "title": "OpenAI and Anthropic unveil AI speedometers but no brakes",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "eb79e40d440257418ab2bf6077393a71b95ba02faebf2939ecc1af8179c0102b",
+      "b2278fa51daa0e31cfa3c52bd2af3c2b768f57c64a433f28952879330f8e4698",
+      "fe171da2b2c4d099212eff728a05a4305ce59e7b0908aa9abff557dce9d842ce",
+      "ff365241510b555b5f9849cad1cd3e2f1d15c1f8711b67ae28000c66acb2cbd7",
+      "d3f282e8641d1bd996bbc85f0bf0153e2c1027c2bd60295d86d39eb048e33acf",
+      "a8dc72efc0f197d25d206b307452e8b7b3726aa276b5d3aea3dbc209daf85920",
+      "2a3ca9bccccaa423ad8157c3ea72cc26cd9c8a4d41714d029f2adc350e653575",
+      "d379d92ffc3b22d353f0883758c1af5e9f51c64c085f7f59b997d5f3c188d38a"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 91
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 91
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 86
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "OpenAI and Anthropic unveil AI speedometers but no brakes",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZURkZS02TnlaOEJoNUtMLUtOSG5ZMHZDN203MGNnZXZYNjdLWHY2QUN5Vmc2MmoySG5MWDQ5cmh6NENDS0hpRnBaZHY0dHctc2txWGJLZWRkWkwyZXN0VlBZZ0k5cllsNC1LWl9FcWQ4b2w1LWVOYzNRR1hNNm9tTDQxcTlTc3ZENmFTczZBYk5fSnd0YmlvQVBYTm1zdERQaXpsMWpQVQ?oc=5",
+      "published_at": "2026-12-08T07:05:20+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-08T11:47:28.404097+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "e1748f9435502007ed42ca30b2759f5e6ffe434772ba011cac0ebca3b1cba1d6",
+    "body": "Phone writes paragraph instantly OpenAI labels it speedometer Anthropic shows even higher speed No brake system in sight Models sprint, errors multiply Safety research lags behind speed Measuring output is easy, stopping isn’t Faster AI feels like a runaway",
+    "text": "OpenAI and Anthropic unveil AI speedometers but no brakes Phone writes paragraph instantly OpenAI labels it speedometer Anthropic shows even higher speed No brake system in sight Models sprint, errors multiply Safety research lags behind speed Measuring output is easy, stopping isn’t Faster AI feels like a runaway"
   }
 ]
