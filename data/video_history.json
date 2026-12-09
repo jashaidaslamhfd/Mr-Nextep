@@ -19098,5 +19098,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-09T06:16:50.394253+00:00",
+    "status": "pending",
+    "topic": "AI memory supercycle faces challenges as demand weakens",
+    "title": "AI memory supercycle faces challenges as demand weakens",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "6e19267291b16f45c580b44020a3d574bd4da7c3ff4eb6371b4a166694fbf6a9",
+      "720396eb17d8ff00fede59e36322b62ca09e9057001053bbb86d5c26c8f55d15",
+      "87020f3aad87112e2c5ddedac3caeb3bc1e5b570a157d48c71f6249f8b666d97",
+      "ca3dd5299dbce5024f9d383c52ec0a8867e5c110fb72280fa7f209ce882e6685",
+      "8ddda4f014caf6ce6186febc8aadd550a028fe9d6bf3cda5bf54f64fcaf804ac",
+      "ef406b6d25f6a69398e1de69d47e01585712d07078313928edf72f2166b6985e",
+      "ea69853608575b2d8dadf048040b4909851c500a0a70e23dcac3b424236c1bd8",
+      "59d9538a2f6bfada92488c3cf07f68ef5238aa159d76dda3510dd74a1d8f8067"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 91
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 91
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 86
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "AI memory supercycle faces challenges as demand weakens",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObjlIY1dNZ2kySlJmQkhQQjg2WWpIZjdLZGRqS3lONHV5NVFmODYwUy01M3czVWJGYk5UY185M1ZmUXR3VkFlRnFFaGhnSXQ0UlNLeGZsZExBRTVna1N1Vmlwa1hrVzdQTE9lNklQcnljd0JFT19vZEw1aGU2cE1ud0JHbXdHMVhXaGpidURuM2k0cDJZX2VSQg?oc=5",
+      "published_at": "2026-12-08T22:42:17+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-09T06:14:38.580346+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "DARK_PSYCHOLOGY",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "646090f529a4ee902b22bdfa9026581fe21aea1d30a1e243cb730bcc93885eef",
+    "body": "AI memory myth debunked Data centers buying fewer chips RAM spending fell dramatically Models trim their own memories Only vital patterns survive Cost cuts limit growth Supercycle reaches unexpected plateau Less memory, smarter AI",
+    "text": "AI memory supercycle faces challenges as demand weakens AI memory myth debunked Data centers buying fewer chips RAM spending fell dramatically Models trim their own memories Only vital patterns survive Cost cuts limit growth Supercycle reaches unexpected plateau Less memory, smarter AI"
   }
 ]
