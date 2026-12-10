@@ -19498,5 +19498,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-10T15:17:59.836199+00:00",
+    "status": "pending",
+    "topic": "Memory Stacked on AI Chips Arrives in 2028, 2029, per Micron’s Scott DeBoer. The Demand Is “Massive”",
+    "title": "Memory Stacked on AI Chips Arrives in 2028, 2029, per Micron’s Scott DeBoer. The Demand Is “Massive”",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "85840739ea3e3c23dbd61e168f17c6fc56e43456370504d25d39babd0c669f8d",
+      "35c0770e7f80628ed1932e99e0a02e9a3dc717c5a5c174be923db4dae7b68717",
+      "be7804b54e4f5e36078c7b64a9fca11a5f47d6bc0483c5a38315948a4d09f5d2",
+      "294876f81eaefbbf12d8a366fde6afecbcf039585bac01de71a45197ce3c0a95",
+      "3538799ad48e227b74ad93e593a80e8c4de264f05138ab727542248597086380",
+      "7c4b9437a70261d12513bb445a65e26622d4bbdcd6a3aacb068c8a0266ec2944",
+      "2d4b1bcf9f3f771f2f9e2c84ed3aadda69b90e1278bc9256bc5c8828bc39526a",
+      "93ecf1f8eef7aa8418fa6e4394e09406f4d039e3da102bf70d36dc54e54e91ce"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Memory Stacked on AI Chips Arrives in 2028, 2029, per Micron’s Scott DeBoer. The Demand Is “Massive”",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaUFSNE5jd1Z3cGp5NFRYbUFhdFdPTHFZTlkxUllmb1lCeTllRHpNdExIazA5MldVVzVmTzV6TnFmeVVoemstSW9USUR3X3FzeGxrbC1PM0ZnU1c0ZThoNjNSZ2UxVFY1Q1EzSG50Q09WZUxUOHppWDhZal93LTEwVDlIV1ZmUkl2eGFKVzRqdm1GRnJFbmhPUjZYWWFQcDNJRGE2ak1MNEI4aGVBWmFxaXJzcGM3X2xBR0xJUnpvaDk4eTUtcWhXR25nVzItM1dWVlkyUWVrVHNJNFZkMkVEb3l4ZmlBc2pIYUQzY0FKZVo2SjA?oc=5",
+      "published_at": "2026-12-10T15:11:30+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-10T15:14:37.270196+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "b9a1a9491d4c1de2e45be3baaacda7f6eb9eba8ed27aff7bd4aa16050729ab52",
+    "body": "AI speed myth busted instantly Micron's surprise: stacked memory Billions of bits on a chip Layers mimic brain's folded cortex AI developers screaming for capacity Models must store every prompt Memory gives context, not speed That’s why AI feels human",
+    "text": "Memory Stacked on AI Chips Arrives in 2028, 2029, per Micron’s Scott DeBoer. The Demand Is “Massive” AI speed myth busted instantly Micron's surprise: stacked memory Billions of bits on a chip Layers mimic brain's folded cortex AI developers screaming for capacity Models must store every prompt Memory gives context, not speed That’s why AI feels human"
   }
 ]
