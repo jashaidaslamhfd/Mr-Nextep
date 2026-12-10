@@ -4543,5 +4543,21 @@
     "title": "Anthropic tries to block Claude AI from being used to crack security systems",
     "body": "Security alert pops up on phone AI spits out password candidates Patterns learned from massive text data Password structures hidden in patterns Hackers speed up cracking with AI Anthropic blocks Claude from security Language model predicts likely passwords AI may trigger your phone alert",
     "text": "Anthropic tries to block Claude AI from being used to crack security systems Security alert pops up on phone AI spits out password candidates Patterns learned from massive text data Password structures hidden in patterns Hackers speed up cracking with AI Anthropic blocks Claude from security Language model predicts likely passwords AI may trigger your phone alert"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "a8a4ccee8a47cebc83aea0c456400411cf95ff29d075a0fa813b97bd869afed8",
+    "title": "Can Cryptography Help Us Trust Artificial Intelligence?",
+    "body": "Green lock appears after AI reply AI claims answer is verified Cryptographic proof, not magic Proof hides data from you Banks trust AI decisions automatically Signatures tie output to model Verify AI never cheated Lock guarantees AI honesty",
+    "text": "Can Cryptography Help Us Trust Artificial Intelligence? Green lock appears after AI reply AI claims answer is verified Cryptographic proof, not magic Proof hides data from you Banks trust AI decisions automatically Signatures tie output to model Verify AI never cheated Lock guarantees AI honesty"
   }
 ]
