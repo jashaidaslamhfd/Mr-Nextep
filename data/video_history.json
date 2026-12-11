@@ -19698,5 +19698,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-11T16:19:07.690254+00:00",
+    "status": "pending",
+    "topic": "Those snazzy AI editing tools could be quietly rewriting the memory of your lived experiences , warn researchers",
+    "title": "Those snazzy AI editing tools could be quietly rewriting the memory of your lived experiences , warn researchers",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "c88b37d84efd0b300b1da863a8101aae3b8ec25e2fdc489c9ec868351be0722f",
+      "0b57361882eea4b085ee44325c28c4e1a81bf21ab5883f82b70372507cf46503",
+      "9d2a5b063999ad65b96e1bedbed932b49800717e821ba7aedae80610c4b3031f",
+      "c0875133af862b628c8009692b0363a21ae39246743218ebde99acf94b13da91",
+      "27f4b306da94fa22635b0d74a6f271368deadb581e68474ecd823e8e65726274",
+      "a46b8abea9b4754fa8b5b80a7d2e2fc7e2336c3d07679d1e2baae2fda1122939",
+      "b671a603e6e7dcf271dcf69282926f61e08bd50a76f11c899b01c3a5c5d455df",
+      "45414807343606761f8950fd006fe5edab970abe6fb14a70556abd5a78be20ce"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "Those snazzy AI editing tools could be quietly rewriting the memory of your lived experiences , warn researchers",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT0NKMndrNkkzUEZLRkN2UDZzVWZXdGpGMGFTcHQ5TklGQlRkTUZGRm1vVG1kdWVHOXJDN3BFbFRjSkxqY3ZOcUZIUnlSMHZDME1kcVZkeUFMaWVHY0ZSdWNfd2xXT1VwZXRMM3BoeEV5WEpfVkxYaEFGTVpTVGVRR0s2cURvUHVTd0lZNmc2RUs?oc=5",
+      "published_at": "2026-12-11T15:57:31+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-11T16:16:48.576977+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "DARK_PSYCHOLOGY",
+    "width": 1080,
+    "height": 1920,
+    "duration": 22.97,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "be840d2fd7cc7439d46727d5ea42e2a20af1ed1ac86d54afba594bef087be0bb",
+    "body": "Polished vacation photo appears instantly Sky looks unnaturally vivid You remember a different sky App applied a generative filter Later, you recall the sky Studies show images reshape neural traces Brain trusts AI's edited version Your memory now matches the edit",
+    "text": "Those snazzy AI editing tools could be quietly rewriting the memory of your lived experiences , warn researchers Polished vacation photo appears instantly Sky looks unnaturally vivid You remember a different sky App applied a generative filter Later, you recall the sky Studies show images reshape neural traces Brain trusts AI's edited version Your memory now matches the edit"
   }
 ]

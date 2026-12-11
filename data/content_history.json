@@ -4607,5 +4607,21 @@
     "title": "AI robot brain can handle more than 40 household tasks",
     "body": "Robots do more than vacuum One brain runs forty tasks Flipping tasks like light switches Secret: single multitask neural network Predicts actions before you decide Trained on thousands of routines Feels effortless while handling dozens That's why its brain stays hidden",
     "text": "AI robot brain can handle more than 40 household tasks Robots do more than vacuum One brain runs forty tasks Flipping tasks like light switches Secret: single multitask neural network Predicts actions before you decide Trained on thousands of routines Feels effortless while handling dozens That's why its brain stays hidden"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "be840d2fd7cc7439d46727d5ea42e2a20af1ed1ac86d54afba594bef087be0bb",
+    "title": "Those snazzy AI editing tools could be quietly rewriting the memory of your lived experiences , warn researchers",
+    "body": "Polished vacation photo appears instantly Sky looks unnaturally vivid You remember a different sky App applied a generative filter Later, you recall the sky Studies show images reshape neural traces Brain trusts AI's edited version Your memory now matches the edit",
+    "text": "Those snazzy AI editing tools could be quietly rewriting the memory of your lived experiences , warn researchers Polished vacation photo appears instantly Sky looks unnaturally vivid You remember a different sky App applied a generative filter Later, you recall the sky Studies show images reshape neural traces Brain trusts AI's edited version Your memory now matches the edit"
   }
 ]
