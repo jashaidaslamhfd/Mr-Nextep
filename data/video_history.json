@@ -19598,5 +19598,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-11T08:22:26.086451+00:00",
+    "status": "pending",
+    "topic": "AI robot brain can handle more than 40 household tasks",
+    "title": "AI robot brain can handle more than 40 household tasks",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "731074b3434bc0a1daf9de71204c6378100f1da019970549fa72c29f07dad281",
+      "8c0243a691f008fd9d0224c79bf8e8695e6295fecd506981533aca61233821a4",
+      "b545acea8d24435aa40e5de3a69d4fd405a78ea5a6bc86640acf09585015b5b8",
+      "b44e9e41496f0c2c427ff77db973d726ee40f80a13d128603f9f00705120715e",
+      "054fa829b3b1de1a516f87f1ea897a753e3deaa5c7f3d2378caa0b043e44fd2a",
+      "810159790dd564b6441604e074811bd8f208ec561233d87aa24a7e80552ac2af",
+      "3fec4e009114e8e7bc8a92f9dedf251dc15f1818ac1e30f1e76c6c648de5f9df",
+      "d3b98fab9261ece829cd8ee9324e253a5cf1810af742eaa30f8cf611e5aa2d75"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 91
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 91
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 86
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "AI robot brain can handle more than 40 household tasks",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QSzg1N25WcGdPOTVNZm9rdU1XUEE1TUw0bENXbGxXdk9rUG9yNEtzWk1LVkY4OWVFLUFoSFljS3RoSUptaEFobVhFUDNuQXd5THhjMGVfdnNzMjFsUXdsYUtjTGJmVFZ1elJxU3YxWGU0eGhBeGxRctIBfkFVX3lxTE1IdERxcHA4bnpnV0J0MHFmUmE1a1NZcVA2MFRlaVhzV2l0eXNxLU44bnZOMjlzNml4NWpQLW5rQklaQlpVZWthblVodWRNVkFsaUhUTnRvQnVGNF9EU0hESGJwVlh6b2tsOWxTenowWEVwNTd6RVhNNnk3Q21JZw?oc=5",
+      "published_at": "2026-12-10T19:15:13+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-11T08:19:39.155687+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "6ba67b6a11ae5ef807d99b5687c506a54c0e7548f56a34548e4408d6ff453d44",
+    "body": "Robots do more than vacuum One brain runs forty tasks Flipping tasks like light switches Secret: single multitask neural network Predicts actions before you decide Trained on thousands of routines Feels effortless while handling dozens That's why its brain stays hidden",
+    "text": "AI robot brain can handle more than 40 household tasks Robots do more than vacuum One brain runs forty tasks Flipping tasks like light switches Secret: single multitask neural network Predicts actions before you decide Trained on thousands of routines Feels effortless while handling dozens That's why its brain stays hidden"
   }
 ]

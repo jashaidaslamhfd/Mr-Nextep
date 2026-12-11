@@ -4591,5 +4591,21 @@
     "title": "Memory Stacked on AI Chips Arrives in 2028, 2029, per Micron’s Scott DeBoer. The Demand Is “Massive”",
     "body": "AI speed myth busted instantly Micron's surprise: stacked memory Billions of bits on a chip Layers mimic brain's folded cortex AI developers screaming for capacity Models must store every prompt Memory gives context, not speed That’s why AI feels human",
     "text": "Memory Stacked on AI Chips Arrives in 2028, 2029, per Micron’s Scott DeBoer. The Demand Is “Massive” AI speed myth busted instantly Micron's surprise: stacked memory Billions of bits on a chip Layers mimic brain's folded cortex AI developers screaming for capacity Models must store every prompt Memory gives context, not speed That’s why AI feels human"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "6ba67b6a11ae5ef807d99b5687c506a54c0e7548f56a34548e4408d6ff453d44",
+    "title": "AI robot brain can handle more than 40 household tasks",
+    "body": "Robots do more than vacuum One brain runs forty tasks Flipping tasks like light switches Secret: single multitask neural network Predicts actions before you decide Trained on thousands of routines Feels effortless while handling dozens That's why its brain stays hidden",
+    "text": "AI robot brain can handle more than 40 household tasks Robots do more than vacuum One brain runs forty tasks Flipping tasks like light switches Secret: single multitask neural network Predicts actions before you decide Trained on thousands of routines Feels effortless while handling dozens That's why its brain stays hidden"
   }
 ]
