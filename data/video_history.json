@@ -19798,5 +19798,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-12T08:35:34.875584+00:00",
+    "status": "pending",
+    "topic": "Local shops grapple with memory chip shortage driven by AI boom",
+    "title": "Local shops grapple with memory chip shortage driven by AI boom",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "959d8082c7ecd0f4f1881f7b9b11b0f63fab778d0d077bbac5d5c413c044e520",
+      "68c2acf7334e939cd76738f61818bfe740054809178fd9f634b03b6d8291005e",
+      "0f52bcfe9081ddce071307db817eb9d233c656dc8fd25dff3179d5f1ce018d7e",
+      "3f358ea67891be80c87f77601debd5198d09ed2073987f3794af56d791c42166",
+      "d08a3f2ddc1352623ff2883e6f22de36631ecb063e2a8eb99b1ada7c0f64d74c",
+      "2a221fd1ea017a0606de91d211ac6e88f5fe3f962e18a9842088e9c5ef41ef76",
+      "af32d94fc69c168f54decc19bb442701f4540c1fd135517cf95593f2fed8a564",
+      "93dde36638a5feb1bb8eef55bee78ae989a045f02b61b1387b5e80c5925997b8"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Local shops grapple with memory chip shortage driven by AI boom",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYXh6eURMZ1NBdUx4VXhCdVJjcHBhZUV3S3EzS2t0WkVpeVlNcTZCYldsUEpUaGo5NzRzT3pMdFk5VUZ6dFVwMDhYenhsU1h5WTdsNmF6MUIzUVZ6cEFoQ01jMjRPZDA4MTFJZ1doaTVaYnAtbFN2dUt0dmh0UjJXQU5WMG96SERneUpiUGFsc0FRQVlOZGxoSXNVREU2ZnJWM0k2MFBHVGZIaEo4ckYzUXM1ZnB3SkpEeWY0Q0NlbXFNM2hrV1I0Tlh3TU9Yc2lHbXFienp4S29BYWdWS29hWHJfLThpY3Z0MmktN1BvM1pUN1B1YjdfRVJDU2p6QQ?oc=5",
+      "published_at": "2026-12-12T06:15:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-12T08:33:45.930784+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "51717f446f4c503663ac6c286a4a6b8d81e57774e59354d862ae79bee2c18feb",
+    "body": "Store can't scan cards? AI swallowing memory chips Empty shelves at local shops Cheap DRAM powers edge devices Training huge models spikes demand Foundries lag behind demand surge AI crowding chips hurts retailers Now you know why scanning fails",
+    "text": "Local shops grapple with memory chip shortage driven by AI boom Store can't scan cards? AI swallowing memory chips Empty shelves at local shops Cheap DRAM powers edge devices Training huge models spikes demand Foundries lag behind demand surge AI crowding chips hurts retailers Now you know why scanning fails"
   }
 ]

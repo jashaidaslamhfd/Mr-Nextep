@@ -4623,5 +4623,21 @@
     "title": "Those snazzy AI editing tools could be quietly rewriting the memory of your lived experiences , warn researchers",
     "body": "Polished vacation photo appears instantly Sky looks unnaturally vivid You remember a different sky App applied a generative filter Later, you recall the sky Studies show images reshape neural traces Brain trusts AI's edited version Your memory now matches the edit",
     "text": "Those snazzy AI editing tools could be quietly rewriting the memory of your lived experiences , warn researchers Polished vacation photo appears instantly Sky looks unnaturally vivid You remember a different sky App applied a generative filter Later, you recall the sky Studies show images reshape neural traces Brain trusts AI's edited version Your memory now matches the edit"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "51717f446f4c503663ac6c286a4a6b8d81e57774e59354d862ae79bee2c18feb",
+    "title": "Local shops grapple with memory chip shortage driven by AI boom",
+    "body": "Store can't scan cards? AI swallowing memory chips Empty shelves at local shops Cheap DRAM powers edge devices Training huge models spikes demand Foundries lag behind demand surge AI crowding chips hurts retailers Now you know why scanning fails",
+    "text": "Local shops grapple with memory chip shortage driven by AI boom Store can't scan cards? AI swallowing memory chips Empty shelves at local shops Cheap DRAM powers edge devices Training huge models spikes demand Foundries lag behind demand surge AI crowding chips hurts retailers Now you know why scanning fails"
   }
 ]
