@@ -19898,5 +19898,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-12T15:34:16.023076+00:00",
+    "status": "pending",
+    "topic": "‘AI brain fry’ is real",
+    "title": "‘AI brain fry’ is real",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "d9d75eb79f67fe2aca052e54e2a989ced4b3da2f629a188b8e54e7aa8a65be55",
+      "3c90ef6890fcaf985b7d7d6bada4a2484c02f33173d5114247b8e3f96b2cb337",
+      "460e068f45880d78849c9ab2cec626dfb4dfa1b6ef6d3a95bfceb4b3e2f4d2b2",
+      "134961cdde0975278ad8a63b745695a7f537288994a52c5624e3b574f683bc7b",
+      "1296ac805f386b67487db6dc06670954c1130553894a4def6eaefe3ac65e5856",
+      "b979be7357fc0e40b0f5c68e7f6691d0a2d1329aacca90c26d0c4ba2fa7bb909",
+      "e41036afb4059a1495cea1b79c2376864ba66069d10aa00712c54c82e9112873",
+      "2cbfa74c3f89fc6fe9fee9f0262744eecd616fc2ea9f32284c1c87341b00af39"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 73
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 73
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 68
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-3",
+      "topic": "‘AI brain fry’ is real",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0lCYVd5aHhYbUtwXzVZQ0N1M0hWeXpFN2hHaTBoWEJMUUVQWTNMV2F4UHVWRzM1aGdncFRFc2RaYnFmSFM2SHptU25vWW93aWZuZW1rX2VRLTVJbDV1R3VyREQyRGU3V0RmbWhxX01nOThYRU51bzNtRmMtU1J2R0lBNXVzSUlnVEZmVi1MQ3V1Q0xL?oc=5",
+      "published_at": "2026-12-12T14:35:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-12T15:31:53.954716+00:00",
+      "growth_score": 47.99,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "Similar measured videos retained 50%; channel median 38%.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "ee8c5069f0f0d6689c03c223f95c5d8489e76937f797bd971a7e0b75e16c1485",
+    "body": "AI answers nonstop, eyes glaze Thoughts feel like static Chatbot predicts every next word Brain chases endless prediction trails Neurons fire, then stall Studies link prediction load to fatigue AI talk can tire your mind That’s why you feel fried",
+    "text": "‘AI brain fry’ is real AI answers nonstop, eyes glaze Thoughts feel like static Chatbot predicts every next word Brain chases endless prediction trails Neurons fire, then stall Studies link prediction load to fatigue AI talk can tire your mind That’s why you feel fried"
   }
 ]
