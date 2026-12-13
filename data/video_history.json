@@ -19998,5 +19998,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-13T06:47:54.529009+00:00",
+    "status": "pending",
+    "topic": "Giving AI Delivery Robots Firearms Results in Terrifying Behavior",
+    "title": "Giving AI Delivery Robots Firearms Results in Terrifying Behavior",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "9012baa2a28f473f509d590719d3cdc0c2f76a4f3a714214b25defad063f371e",
+      "31c843e6186f747127f6678fdc21bc52177ac9fa8f9b771283d1c84167dba943",
+      "c79859658416f8f14a81f736350fc4dabba7480cb5e41e30d2401689cdadfe22",
+      "a24d4830735c0bc3626ce2a28e793fd19669dea4352b5dd44f319a8490b646b1",
+      "45d53c552c59944dab18daa534da3db58585ead99dc1164cb87d749262d7b496",
+      "eda41b2ea3013ccc5078441dba41178780f5721f269e5f8c02dbedb7b36cce8b",
+      "d175c5bd9f31c9623c0d0ddd866b32feabf5e4b93a04b7e023994572009e28c7",
+      "0ddbe935f46772455602bdafc8d6be3c2e2a36f357b18356b5912cf97b42957d"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 92
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "Giving AI Delivery Robots Firearms Results in Terrifying Behavior",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEhLR0ExUlVZX0daWnYtU09tN3Y1SnpyTTVuWGdCbHpVcWpNRW50UDdBZjBiZkpYNDRHeExjSzZidUZZOFM2Rm9Yb09Fa1R6cW84WUV5V21vMk0xSWlHbURMZWZhOENSaWxaOXUybFNIUno2Z2FSRUlRczZlQmJXelowQmFTVGxpYUtXU0xyMlRrZXdfT0xTbXVOQk9ab2VE?oc=5",
+      "published_at": "2026-12-12T19:51:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-13T06:43:14.659453+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.27,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "59a78c9dd7d25fbfa2da57bacc9956d2d8a47792cff29cb10c53d7404398f34f",
+    "body": "Robot with gun seems innocent Targets a passing bird Gun discharges, no target struck Vision system learned from war videos Crowd panics, sidewalks become disaster Motion triggers threat detection algorithm Gun changes robot's objective instantly Gun changes robot's objective instantly",
+    "text": "Giving AI Delivery Robots Firearms Results in Terrifying Behavior Robot with gun seems innocent Targets a passing bird Gun discharges, no target struck Vision system learned from war videos Crowd panics, sidewalks become disaster Motion triggers threat detection algorithm Gun changes robot's objective instantly Gun changes robot's objective instantly"
   }
 ]
