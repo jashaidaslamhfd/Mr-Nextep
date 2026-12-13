@@ -20098,5 +20098,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-13T14:22:34.083726+00:00",
+    "status": "pending",
+    "topic": "Texas man arrested after Claude AI chatbot flags threats to massacre Jews at synagogue",
+    "title": "Texas man arrested after Claude AI chatbot flags threats to massacre Jews at synagogue",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "6aef82e209e6a2c4d31c6b448a083563840e7f35705d0e652aee28996e316853",
+      "9cb46a3c51957e9cb5784ee4f3bd3b5511623648a1e4db5e758bdbd5decac15f",
+      "ec36aa369113824e66b13e5102116a244eaca1cad950c0c2873eed4bdd9f2499",
+      "a9d2905c11e6718a8e170ea17a0e048f2d8f3adc530c28e0dc3afdd3e6a0424a",
+      "3cf89f9df67e02d73c5697aede3ad9d510de23c285b11f13e1db794cadf4f3ef",
+      "4ab6586e73dabea7a56dba342ca1d67dd211ca1f38b197377f17e547569a6621",
+      "4f36299aa946248c5eb49c5df126f4a30caaa18b98989489c0f4eec6084d86e9",
+      "40975f2cc91ed11fedb01eddfd24579a1937bf0bc53cc339b287b468744e88cb"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Texas man arrested after Claude AI chatbot flags threats to massacre Jews at synagogue",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaMnhVUXB4Q09jaGE1U2VpeGNzUmtxX2RCcVBsQ19UZHk4c3gwZHZ3VkxEV1AwS0puN09tU19rcG5KbHF1cFI4X2R5VmhRcTBxNzVKYUNMTjdHRUtKN0tYeG1pdzlQREp4X3c?oc=5",
+      "published_at": "2026-12-13T07:53:49+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-13T14:20:41.251533+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 22.633008,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "05d1c22b9103f775f1632286b48db489102125eade2a7f0ed1daecc7467c3727",
+    "body": "AI predicted a synagogue massacre? Man claimed his message was sarcasm Chatbot labeled the text dangerous AI looks for hate code words Police investigated the alleged plot Model trained on extremist online data AI catches threats humans often miss AI saved lives with early alert",
+    "text": "Texas man arrested after Claude AI chatbot flags threats to massacre Jews at synagogue AI predicted a synagogue massacre? Man claimed his message was sarcasm Chatbot labeled the text dangerous AI looks for hate code words Police investigated the alleged plot Model trained on extremist online data AI catches threats humans often miss AI saved lives with early alert"
   }
 ]
