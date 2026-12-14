@@ -20201,7 +20201,7 @@
   },
   {
     "created_at": "2026-12-14T06:57:56.150841+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Permissive Brain Rot",
     "title": "Permissive Brain Rot",
     "video_path": "output/mr_nextep_short.mp4",
@@ -20283,6 +20283,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "f011b9723fd0cf6c2ae8b1f8f43b7f010268dff12fe5bcc640fb6f053109c168",
     "body": "Phone glows, thoughts disappear Endless AI art feeds you Brain sees images as candy Reward floods, ideas stop Neurons prefer novelty, not effort That's permissive brain rot Mind shortcuts, creativity fades Scrolling steals your imagination",
-    "text": "Permissive Brain Rot Phone glows, thoughts disappear Endless AI art feeds you Brain sees images as candy Reward floods, ideas stop Neurons prefer novelty, not effort That's permissive brain rot Mind shortcuts, creativity fades Scrolling steals your imagination"
+    "text": "Permissive Brain Rot Phone glows, thoughts disappear Endless AI art feeds you Brain sees images as candy Reward floods, ideas stop Neurons prefer novelty, not effort That's permissive brain rot Mind shortcuts, creativity fades Scrolling steals your imagination",
+    "youtube_video_id": "7C_BqxNgCYQ",
+    "url": "https://youtu.be/7C_BqxNgCYQ",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
