@@ -4703,5 +4703,21 @@
     "title": "Permissive Brain Rot",
     "body": "Phone glows, thoughts disappear Endless AI art feeds you Brain sees images as candy Reward floods, ideas stop Neurons prefer novelty, not effort That's permissive brain rot Mind shortcuts, creativity fades Scrolling steals your imagination",
     "text": "Permissive Brain Rot Phone glows, thoughts disappear Endless AI art feeds you Brain sees images as candy Reward floods, ideas stop Neurons prefer novelty, not effort That's permissive brain rot Mind shortcuts, creativity fades Scrolling steals your imagination"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "59d90ee2b6bd44f5c04b4d33cbb2acd88c81329aad4b74b38008198160414b6e",
+    "title": "Memory Chips Will Add “$300 to the Cost of a New Car,” Mobility Global Says. Carmakers Now Compete With AI",
+    "body": "Why does a chip cost $300? Cars hide tiny AI memory chips. They store driving data for predictions. Manufacturers price that storage at $300. Consumers feel extra cost feels hidden. Carmakers battle AI chip rivals now. Chip adds predictive power, justifying price. That $300 chip drives smarter rides.",
+    "text": "Memory Chips Will Add “$300 to the Cost of a New Car,” Mobility Global Says. Carmakers Now Compete With AI Why does a chip cost $300? Cars hide tiny AI memory chips. They store driving data for predictions. Manufacturers price that storage at $300. Consumers feel extra cost feels hidden. Carmakers battle AI chip rivals now. Chip adds predictive power, justifying price. That $300 chip drives smarter rides."
   }
 ]

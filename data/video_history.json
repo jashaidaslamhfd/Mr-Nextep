@@ -20298,5 +20298,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-14T15:34:40.303592+00:00",
+    "status": "pending",
+    "topic": "Memory Chips Will Add “$300 to the Cost of a New Car,” Mobility Global Says. Carmakers Now Compete With AI",
+    "title": "Memory Chips Will Add “$300 to the Cost of a New Car,” Mobility Global Says. Carmakers Now Compete With AI",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "df3024c0716bd92d551205923ed9fc2074e8ad76f3fe06ca8a39db5b3556ef33",
+      "96d0edae73a3d0730900de620d455d7a97a30817cbc676257ed45289bff3cbd8",
+      "5d141dd77ca59176e3db918fe3a000287e6c7d6f39281340f25dcd378ddc1fef",
+      "ab3d8b996175a4f2b3476a0f51f402b615287081b9afce47ec0d965053789b1c",
+      "523f436a4898641533e96f185dea49d219c614a13c0a3e40f095a8901d5920b6",
+      "0af17cc5afc0cecae38413003f19628f5cda0882fdae3b52b1f5f8886fa2dc13",
+      "2cc910b6656397b7ac1c372620f77d77ae4dd4812a5ba851cf220cc6496f150c",
+      "64c2f80329489fe47a3f323d62902be13fd78c413d7033b372fe72f87f4ff968"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Memory Chips Will Add “$300 to the Cost of a New Car,” Mobility Global Says. Carmakers Now Compete With AI",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQVd4N2h3MHQ1YlZUN0ZfbmpPUkZTQ3dGazNMdlZ3blJCdFFabHpaNDgwZjRSdENxRXBrZlpjdzFoZFVkVkdubFVWM1d1dlQtLXRERF8xSnhUZHIzSXBleGxfb00zV3hSZGZVMmsxRlFIR182VjlXbG5BRElNbl9NX25LM0tqYVZmSXFRTW9qRFF6SGVxN29DbG83c3VXMnZhU0c5eDJlV1hvWFhwVWRmUmoycThlc0IyZmprTWxVRktRakxyNWV1anlId2RvMkxUWWlaS1VpSnRYUkgxYm1ZS0I3c041eXRYUW1aR3NZYURsTlB0T1dxUGlNaGg?oc=5",
+      "published_at": "2026-12-14T14:36:31+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-14T15:29:57.776172+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "59d90ee2b6bd44f5c04b4d33cbb2acd88c81329aad4b74b38008198160414b6e",
+    "body": "Why does a chip cost $300? Cars hide tiny AI memory chips. They store driving data for predictions. Manufacturers price that storage at $300. Consumers feel extra cost feels hidden. Carmakers battle AI chip rivals now. Chip adds predictive power, justifying price. That $300 chip drives smarter rides.",
+    "text": "Memory Chips Will Add “$300 to the Cost of a New Car,” Mobility Global Says. Carmakers Now Compete With AI Why does a chip cost $300? Cars hide tiny AI memory chips. They store driving data for predictions. Manufacturers price that storage at $300. Consumers feel extra cost feels hidden. Carmakers battle AI chip rivals now. Chip adds predictive power, justifying price. That $300 chip drives smarter rides."
   }
 ]
