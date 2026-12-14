@@ -4687,5 +4687,21 @@
     "title": "Texas man arrested after Claude AI chatbot flags threats to massacre Jews at synagogue",
     "body": "AI predicted a synagogue massacre? Man claimed his message was sarcasm Chatbot labeled the text dangerous AI looks for hate code words Police investigated the alleged plot Model trained on extremist online data AI catches threats humans often miss AI saved lives with early alert",
     "text": "Texas man arrested after Claude AI chatbot flags threats to massacre Jews at synagogue AI predicted a synagogue massacre? Man claimed his message was sarcasm Chatbot labeled the text dangerous AI looks for hate code words Police investigated the alleged plot Model trained on extremist online data AI catches threats humans often miss AI saved lives with early alert"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "f011b9723fd0cf6c2ae8b1f8f43b7f010268dff12fe5bcc640fb6f053109c168",
+    "title": "Permissive Brain Rot",
+    "body": "Phone glows, thoughts disappear Endless AI art feeds you Brain sees images as candy Reward floods, ideas stop Neurons prefer novelty, not effort That's permissive brain rot Mind shortcuts, creativity fades Scrolling steals your imagination",
+    "text": "Permissive Brain Rot Phone glows, thoughts disappear Endless AI art feeds you Brain sees images as candy Reward floods, ideas stop Neurons prefer novelty, not effort That's permissive brain rot Mind shortcuts, creativity fades Scrolling steals your imagination"
   }
 ]
