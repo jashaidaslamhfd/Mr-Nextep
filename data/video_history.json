@@ -20301,7 +20301,7 @@
   },
   {
     "created_at": "2026-12-14T15:34:40.303592+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Memory Chips Will Add “$300 to the Cost of a New Car,” Mobility Global Says. Carmakers Now Compete With AI",
     "title": "Memory Chips Will Add “$300 to the Cost of a New Car,” Mobility Global Says. Carmakers Now Compete With AI",
     "video_path": "output/mr_nextep_short.mp4",
@@ -20383,6 +20383,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "59d90ee2b6bd44f5c04b4d33cbb2acd88c81329aad4b74b38008198160414b6e",
     "body": "Why does a chip cost $300? Cars hide tiny AI memory chips. They store driving data for predictions. Manufacturers price that storage at $300. Consumers feel extra cost feels hidden. Carmakers battle AI chip rivals now. Chip adds predictive power, justifying price. That $300 chip drives smarter rides.",
-    "text": "Memory Chips Will Add “$300 to the Cost of a New Car,” Mobility Global Says. Carmakers Now Compete With AI Why does a chip cost $300? Cars hide tiny AI memory chips. They store driving data for predictions. Manufacturers price that storage at $300. Consumers feel extra cost feels hidden. Carmakers battle AI chip rivals now. Chip adds predictive power, justifying price. That $300 chip drives smarter rides."
+    "text": "Memory Chips Will Add “$300 to the Cost of a New Car,” Mobility Global Says. Carmakers Now Compete With AI Why does a chip cost $300? Cars hide tiny AI memory chips. They store driving data for predictions. Manufacturers price that storage at $300. Consumers feel extra cost feels hidden. Carmakers battle AI chip rivals now. Chip adds predictive power, justifying price. That $300 chip drives smarter rides.",
+    "youtube_video_id": "ZO3-5s_EOPI",
+    "url": "https://youtu.be/ZO3-5s_EOPI",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
