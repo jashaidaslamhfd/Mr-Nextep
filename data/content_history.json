@@ -4735,5 +4735,21 @@
     "title": "The AI chatbot's days are numbered, and 3 other predictions for 2027",
     "body": "Chatbots aren’t unstoppable, surprisingly Market share dropping fast People want richer experiences now Voice assistants already dominate queries Typed bots feel cold, ignored Speech beats text in our brains Developers are shifting to voice Your chatbot may vanish soon",
     "text": "The AI chatbot's days are numbered, and 3 other predictions for 2027 Chatbots aren’t unstoppable, surprisingly Market share dropping fast People want richer experiences now Voice assistants already dominate queries Typed bots feel cold, ignored Speech beats text in our brains Developers are shifting to voice Your chatbot may vanish soon"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "82280cf32ef44706874a7e9d9dc78c4657e849ad23dfc36b4acebc853f54a7ef",
+    "title": "A Jarring New Campaign Put Real AI Chatbot Replies in Parents’ Mouths. Why Every Brand Should Pay Attention",
+    "body": "Phone buzzes with Mom’s voice It isn’t really Mom AI copied her tone Brands use this trick We trust family‑like advice Familiar voices feel credible AI predicts and replicates patterns Next ad may sound Mom",
+    "text": "A Jarring New Campaign Put Real AI Chatbot Replies in Parents’ Mouths. Why Every Brand Should Pay Attention Phone buzzes with Mom’s voice It isn’t really Mom AI copied her tone Brands use this trick We trust family‑like advice Familiar voices feel credible AI predicts and replicates patterns Next ad may sound Mom"
   }
 ]

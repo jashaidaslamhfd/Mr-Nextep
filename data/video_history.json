@@ -20498,5 +20498,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-15T20:12:51.975183+00:00",
+    "status": "pending",
+    "topic": "A Jarring New Campaign Put Real AI Chatbot Replies in Parents’ Mouths. Why Every Brand Should Pay Attention",
+    "title": "A Jarring New Campaign Put Real AI Chatbot Replies in Parents’ Mouths. Why Every Brand Should Pay Attention",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "fe5f987198b41afbc7b927bfc0900d9fb4d75a3c64520140766d18550627f185",
+      "84b985f720dab7bd4216b0f2f4af31755cbc6309188c27fb1fa81f8672ce9dda",
+      "0ea13b99886b44679767ebff8b3bb696d6e4b176a6dc32fb79b3050e713711fb",
+      "794bb60729fb00d3827d400c622ed29abbf97c2459caad08c06b26bb80726df6",
+      "dd9fe23677fdccc5f55b805ddbd4b2753dfcc5d7d540e345716efd8cb20d9707",
+      "323531c81b1a79d9879cf1815389a65ecf8d51fde4c9bf2295b8bddbc33e207c",
+      "8d2c4adcaa02e964b238598af1331a90c138e6b8f761e1e4556a1d837949f11a",
+      "9840a54ae367ab205fff21ca3a08bdbc68b000a25d4654d317ab6b40ea76f753"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "A Jarring New Campaign Put Real AI Chatbot Replies in Parents’ Mouths. Why Every Brand Should Pay Attention",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSkNMdEdndGZGcVpNVkJSaE9CZ2xTTklHdDFQXzRUdWFzQU9OU0dERzdIbVlTQ2NXOTJPd3JYUVBUQk1ucHl1NVE0MHE5SENPU2JiVTVFd2dvOG9hOWN2QXV6SnE5RXIzTVQ1RlRnT1FrRXhScDJvMF9CSThZQ01MNFJ6aThzUXJNSUZJcA?oc=5",
+      "published_at": "2026-12-15T15:51:47+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-15T20:10:22.393852+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 22.205011,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "82280cf32ef44706874a7e9d9dc78c4657e849ad23dfc36b4acebc853f54a7ef",
+    "body": "Phone buzzes with Mom’s voice It isn’t really Mom AI copied her tone Brands use this trick We trust family‑like advice Familiar voices feel credible AI predicts and replicates patterns Next ad may sound Mom",
+    "text": "A Jarring New Campaign Put Real AI Chatbot Replies in Parents’ Mouths. Why Every Brand Should Pay Attention Phone buzzes with Mom’s voice It isn’t really Mom AI copied her tone Brands use this trick We trust family‑like advice Familiar voices feel credible AI predicts and replicates patterns Next ad may sound Mom"
   }
 ]
