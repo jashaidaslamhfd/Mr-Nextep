@@ -20398,5 +20398,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-15T13:13:31.988315+00:00",
+    "status": "pending",
+    "topic": "The AI chatbot's days are numbered, and 3 other predictions for 2027",
+    "title": "The AI chatbot's days are numbered, and 3 other predictions for 2027",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "fe467e9a0d356e2dde5bff7cce07c671dad00eea7dd2bff0a910b962c5be91ec",
+      "9d51f9d668d915a6d598be3a7260bf9dba781cdad07f18b99da98086941fbbfa",
+      "243a723fe78e05de4ca11a4c17cf78b54fc1f9b6d402bfe21524d7c60ed69000",
+      "d697f37c8561d72f0c048bd571a180c25cf9e52368179dd0181a84bbc5a9337b",
+      "b87c0690893fed486af787c422d90f01affafcb554795b7c61b44e22949b19de",
+      "a248dc3ff0d9b56da2ff8e426573dfd20e99dc1c9edff9a0ff59a0247e69bb31",
+      "4e6435e573cd4d93cdb161afedf365e07c734f2820454f27eae4eb37eb4183de",
+      "718eb1e9ccdf2523b819572b26e8c4dfebc62d1b24a14b2ff23ff1a0e9298b5a"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 91
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 91
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 86
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "The AI chatbot's days are numbered, and 3 other predictions for 2027",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb2NBYkxVUE9jYTBVLWRJUm9uS1g1SjFXT0cydlZCNnBlWXh1SFNEeDhMMGNXZGxHZXFUSHNMNXpncUZETldGMW5iRVZyTnRWa2tIRG52ektzVF9CdmQ1TkFXV1pFeGhhTTNVbTh4cjNCU2c1NkdKVE9kY2FabkY3akUtbU1abzFWV0l5ZkM1a3FVeDJWMlE?oc=5",
+      "published_at": "2026-12-15T13:06:51+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-15T13:09:14.253039+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266667,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "869cd0425c99347351c188b4639e59dc2f41b78a231b39433dd89a721a2229c2",
+    "body": "Chatbots aren’t unstoppable, surprisingly Market share dropping fast People want richer experiences now Voice assistants already dominate queries Typed bots feel cold, ignored Speech beats text in our brains Developers are shifting to voice Your chatbot may vanish soon",
+    "text": "The AI chatbot's days are numbered, and 3 other predictions for 2027 Chatbots aren’t unstoppable, surprisingly Market share dropping fast People want richer experiences now Voice assistants already dominate queries Typed bots feel cold, ignored Speech beats text in our brains Developers are shifting to voice Your chatbot may vanish soon"
   }
 ]

@@ -4719,5 +4719,21 @@
     "title": "Memory Chips Will Add “$300 to the Cost of a New Car,” Mobility Global Says. Carmakers Now Compete With AI",
     "body": "Why does a chip cost $300? Cars hide tiny AI memory chips. They store driving data for predictions. Manufacturers price that storage at $300. Consumers feel extra cost feels hidden. Carmakers battle AI chip rivals now. Chip adds predictive power, justifying price. That $300 chip drives smarter rides.",
     "text": "Memory Chips Will Add “$300 to the Cost of a New Car,” Mobility Global Says. Carmakers Now Compete With AI Why does a chip cost $300? Cars hide tiny AI memory chips. They store driving data for predictions. Manufacturers price that storage at $300. Consumers feel extra cost feels hidden. Carmakers battle AI chip rivals now. Chip adds predictive power, justifying price. That $300 chip drives smarter rides."
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "869cd0425c99347351c188b4639e59dc2f41b78a231b39433dd89a721a2229c2",
+    "title": "The AI chatbot's days are numbered, and 3 other predictions for 2027",
+    "body": "Chatbots aren’t unstoppable, surprisingly Market share dropping fast People want richer experiences now Voice assistants already dominate queries Typed bots feel cold, ignored Speech beats text in our brains Developers are shifting to voice Your chatbot may vanish soon",
+    "text": "The AI chatbot's days are numbered, and 3 other predictions for 2027 Chatbots aren’t unstoppable, surprisingly Market share dropping fast People want richer experiences now Voice assistants already dominate queries Typed bots feel cold, ignored Speech beats text in our brains Developers are shifting to voice Your chatbot may vanish soon"
   }
 ]
