@@ -20798,5 +20798,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-16T23:21:36.416782+00:00",
+    "status": "pending",
+    "topic": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "8a5dabb61d96da1883afc692edb1808c035609ec0daca7b1985be863a4686190",
+      "9c222d88ffb6ae2bb25e8864c435298ef31258addc94bf6a259f78314d87cd7f",
+      "460eef11120da69408dfc63a7f599d10c69d154e0521d68dad1754fc7dab7439",
+      "aee2d2da5edc52a21cdce9513e2c33a0d7f91f3f877bf61acd0c3d7e96ccd1f7",
+      "f6c97c0d866b2c1e951816e99e791d5283f182cbf971573a425291ff9ad8110a",
+      "19c2cf6cc3c66e5ed31d9ac60f15baf536fa786b408edf8ec68c146cb70fa941",
+      "9937cbee12fdeacb296fd8266692a8b5a7bdfaaaec026980e92fd068a72b33ba",
+      "7c73865e93cd0869a35dfbe45ca779eb85109bdc2c6d61464dfe7328bb0abb64"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 92
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
+      "published_at": "2026-12-16T19:05:16+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.268005,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "4f2ff11316e3cac3c01268e524491be2bee50065882035ae13dd70382b654ea0",
+    "body": "Can a chatbot threaten states? Four states claim AI disaster risk Models behave like unpredictable monsters Courts need concrete evidence of harm Scientists say predictions aren’t prophetic Why label software ultrahazardous? Fear makes AI seem dangerous Lawsuit shows brain treats code as monster",
+    "text": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI Can a chatbot threaten states? Four states claim AI disaster risk Models behave like unpredictable monsters Courts need concrete evidence of harm Scientists say predictions aren’t prophetic Why label software ultrahazardous? Fear makes AI seem dangerous Lawsuit shows brain treats code as monster"
   }
 ]

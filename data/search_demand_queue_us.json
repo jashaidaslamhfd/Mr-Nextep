@@ -1,276 +1,276 @@
 {
   "source": "Google Trends US + US AI/science/psychology RSS",
-  "mined_at": "2026-12-16T12:14:10.956931+00:00",
+  "mined_at": "2026-12-16T23:19:17.942173+00:00",
   "topics": [
     {
       "series_number": "TREND-1",
-      "topic": "A Jarring New Campaign Put Real AI Chatbot Replies in Parents\u2019 Mouths. Why Every Brand Should Pay Attention",
+      "topic": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSkNMdEdndGZGcVpNVkJSaE9CZ2xTTklHdDFQXzRUdWFzQU9OU0dERzdIbVlTQ2NXOTJPd3JYUVBUQk1ucHl1NVE0MHE5SENPU2JiVTVFd2dvOG9hOWN2QXV6SnE5RXIzTVQ1RlRnT1FrRXhScDJvMF9CSThZQ01MNFJ6aThzUXJNSUZJcA?oc=5",
-      "published_at": "2026-12-15T15:51:47+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
+      "published_at": "2026-12-16T19:05:16+00:00",
       "trend_score": 13,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-2",
-      "topic": "AI memory boom could peak as supply growth drives 2028 price decline",
+      "topic": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZGtGdDktUmxSSkxqcnUwRllTNG9CTExtU2tKamF4eGk0ZUhWZ1RmUVpzMkt6RFFtaE0yb1JOcF9iUHFieUJ2ck8zbmR2YkFXYjd0ZFpZX2dxM2Y1WGtUbXh4N0JjMmVkMERadDVvRnBRNXd6TXVJbGRsNU1NVkdGZ215NGtpUQ?oc=5",
-      "published_at": "2026-12-16T06:34:36+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5",
+      "published_at": "2026-12-16T13:00:03+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-3",
+      "topic": "How an AI chatbot helped prevent a potential synagogue attack",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEaGJ2S3FmTURMVjdDYzBWRmVpaDhERDJBb0YxX3hTVWVSQVh5SldqeWlfazJ2VlA3ZkttNDcwcEdhZXZKUExIb2wxTkZ4VGN3LXVRbkppMENSMEZ0anZITG9hd1dBZTU2TmctNUJ3MHJrOXM?oc=5",
+      "published_at": "2026-12-16T22:48:53+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
+    },
+    {
+      "series_number": "TREND-4",
+      "topic": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+      "published_at": "2026-12-16T22:30:10+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
+    },
+    {
+      "series_number": "TREND-5",
+      "topic": "Google To Pay $1 Billion To Settle FTC Case Over AI Chatbot",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWHN3VGJ6dzd4SnZob3hIWm9RWlMxQVc4bUlWNVNuMFBQYU1PckNmMzkzYmVmanZVS0dKUEdxQWo5bWQ0UzJSek5DdWZMc1JVUkdWcXBrVVZtTjlTeDV1SWZxSlFNQlBqaVV6Uk9oenQ0TXBSVnZyZmdMU0Y3clFNRm5vb3lTSjV6dTJQNWRtVGxta1BWS1ZnN0xhTlp4bFRES2IyT3BJRFhkYmM?oc=5",
+      "published_at": "2026-12-16T22:09:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
+    },
+    {
+      "series_number": "TREND-6",
+      "topic": "SK hynix Presents Vision for Integrated AI Memory Platform at IEDM 2026",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb1lGQUhQVGZvSmpkcWFTWXRNLWVLbGJfbk5xTzJVcmlabDZIQ0xlNVNLOFhoQkl0TlN3SjdQRzgwWWFuRU40TGNiTms1N0F0ZG5GZ2dydUtiV2d4dHZldU1vMkVFNnl2cXhsQUVLSElJeDl4eDA5YnJRay1Gb3JYbm9LNEQ1UVk3czkyUjFCRndVT1dabmo4YlRDcGdtQXlubng0ejZHN1FjWldCalFKa09VdXU?oc=5",
+      "published_at": "2026-12-16T21:45:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
+    },
+    {
+      "series_number": "TREND-7",
+      "topic": "New Model Teaches AI to Understand Animal Social Behavior",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkJVQ1hMZmd0LWViQXdyX3JZTS1EVVk5VlIxd25FZUIxRUNUM3lQY3BZZ0RldmxFckhKLVk5SWw3NTRETjJpSWpMMm9uc29HSjAxMDhSY3h1VkpNMzd6eXlXUlF2ZzM0VU9yR2hlSk1yU01vajR2dHc0RVowTEpNWEZoOGFVRTNvZVlfUDBJR2VTVVVDblHSAZYBQVVfeXFMTzZCVUNYTGZndC1lYkF3cl9yWU0tRFVZOVZSMXduRWVCMUVDVDN5UGNwWWdEZXZsRXJISi1ZOUlsNzU0RE4yaUlqTDJvbnNvR0owMTA4UmN4dVZKTTM3enl5V1JRdmczNFVPckdoZUpNclNNb2o0dnR3NEVaMExKTVhGaDhhVUUzb2VZX1AwSUdlU1VVQ25R?oc=5",
+      "published_at": "2026-12-16T21:30:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
+    },
+    {
+      "series_number": "TREND-8",
+      "topic": "Why a New York City AI chatbot regulation could influence customer service nationwide",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPakZac0JlMVFvdEE2Y25wS2FiMFctZ0taYXY1SUgxcExkYkZiSlRJNDdxY3lvTXkwbVJGd3NTdE5nNFBHT1BRVmkwN3k4Zy02ZGMxS2pFOF9BaEJYNU1CNi0yTG1weVRsUi1kVlQtbm5Hd2h1c04xeFNpUng2R2syUXRKSWo5QTBUcnFiaGo2QlNZb3FhTGtFMGQ5bzlCaU1XU2F4cGV1V2ZPOHE4emxldUxsVnB4UkJaa3Y2SUpST2t0d1p1M3JHQQ?oc=5",
+      "published_at": "2026-12-16T21:00:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
+    },
+    {
+      "series_number": "TREND-9",
+      "topic": "\u2018Deepfake\u2019 and \u2018AI slop\u2019 among new terms added to British Sign Language",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFc2ZWJYX2d2bm9vcGJrY2tocmZxYjA2QzNVbkM5UEw1M25ld09JcHJhdGxjTFZVb0ZGT1VzSlpoOWw3ZjBON2xWVlBYcDUzSUZZTDFnQkpTN3Y4QlcwSFY5TzRzamtuWmttR0w1SEtsck12OWU2QTFwUWlKemRkeGxVelN2bWtPSy1GYXFpQ3dTTjYwM2lrWmJrWko?oc=5",
+      "published_at": "2026-12-16T20:10:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
+    },
+    {
+      "series_number": "TREND-10",
+      "topic": "NMSU launches BS in artificial intelligence, AI faculty cohort begins, MS to come in 2027",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUXdoSDZaTDhVLWRacmJldEFQUjdKU25MV2NVTC10N3Fjbi16aDRPaHhJbW95cXlLOHN3RHk5cXVxdnNsUWM3WEJXcHJpOUJZVGlOZ2t1eFRBbXl6a3lwdXJHcUU2OU9FNkRqSTJnLXlQZ2hLRklNcm8zYnJkTGRCeDBpQXA2NUcyUUtRYUo4dzE1bFNQblhYVmt0dVpvallKNXhUbjFkOEpDRUlHUERtOFdXaHVYc21peG9vaXFTVHIxMGJyQUpiV2pQS2pwc1NlMy1GR2FrQXRoSW5OangybS10clc4Y2tfbmtxWjFCeEk?oc=5",
+      "published_at": "2026-12-16T19:19:47+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
+    },
+    {
+      "series_number": "TREND-11",
+      "topic": "Google to Pay Record $1 Billion to Settle Federal Case Over Violating Child Privacy Rule With AI Chatbot",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVVN1NFc0U283MExQRDZaWWJHalFtZ1J3c0d3QmRHS3hKVGxPdWtVeURGUmV0UWo5eVl0ME5xSnRWYlBGZU1DbFppdFN3ako0N1JqRmRMeXRnYUM1Y1BIOEFGWWVtMElGT0ZlQTlENnc4SFlIV3IycXRUcjlzemdrSWF4Q2EtM2lnSHdEMklJd0pJdVF3YlpMOTdEX3FmOEVLMG9V?oc=5",
+      "published_at": "2026-12-16T18:46:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
+    },
+    {
+      "series_number": "TREND-12",
+      "topic": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0EtVmVHSFVIUmFiTUc4d3ZWcElsTXFXU2EtZXo4N3RVbVluN2RRUWpscWhQZzl2anVLVWRXeE5oeTJwdUZ5X0o4Y181bEw5blo3dE9Fd1BFTlpwclhIellXRjRGbF9FbFh3QWV4SnJvd2VKMEN4VW5HQVM2UjA1UGRpZnNSaVc1WVVPOEJOaVdxcmxRYmo4MmtpTDJfRlBjY3AxVDROMF9hTE1IcWfSAbMBQVVfeXFMTUpHOFZKZHplNkJ1T0piS3EwT1U1SmNzOGV5NExrZ3AyY21wa0dmcVdfLUpRMUZyNVJBRmV2cDFoM2NqZ0RBaUt6OHgxeE5HQkpadU9NYWJ2YmhhYUFEXzJlanJIR21GaWdlZW9BSjRwcC16Q1JHdE54Q2F5TFNRS3hlYmRBVmp4NlhvT09tNWYxM0hFcGxuWUVlLVNyRWdTUUNvaklkQmJNblVQSW9lc2xYZnM?oc=5",
+      "published_at": "2026-12-16T17:59:40+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
+    },
+    {
+      "series_number": "TREND-13",
+      "topic": "Davis to cover OpenAI, artificial intelligence for NY Times",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQTk2ZWJRODJwTGxtcVI1ZUstbmhFQnpMQUZrVE5yc0c4bWV2UjhmYWQwLTAyQWphQjJ4bXBfTEVYOTRDcGYyM2xvMzBOcDBmdGxRQVljRHYzUEdQYkVqc1hIVU9JRlpDTjVUZHZER1JHMmMtcTJOVmhHSVd3eXByUV96QWRhbV84NW9PSWgtM1d4Z1ExeG9HRkNuRnhQZw?oc=5",
+      "published_at": "2026-12-16T17:18:14+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
+    },
+    {
+      "series_number": "TREND-14",
+      "topic": "Appliance Cowboys Highlights Holiday Appliance Repair Services, Redesigned Website and AI Chatbot",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMktMSjVySG85YTlFaWtDNWV4dGhGeHAzRmtRRzFCT2xzYXZncC1GZk1keWNmSFNob2hXbVdFdFhWM2x4cE1kNGx2dXh0RVpSblFDWDN1c3l6ekRNWTRpaEcxYS03VlBMREhYNXp6c01fSkNIS0dxRUpRVkF4ajZqenM3YlpRb1gxX2F1SkJVbWhWZjVhZGgwY3RuU1loQmhNM3ljLUlaREpfQ1BJUGR4N05OTTV1SlpzYzg2Y2lPMGNncTMzSjM2LXhPZzB3anZXdVdyZ2sxbWZoSG5MblQ3ejBBYmJWZDREeWgtaGRpWQ?oc=5",
+      "published_at": "2026-12-16T14:37:28+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
+    },
+    {
+      "series_number": "TREND-15",
       "topic": "'Deepfake' among 100 new AI terms developed for BSL users",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pa1VMOU1GX1FpbFRwU21FTTgtcDlBUDBwMFkzZzIybW5TTVdpV0J2bjcxMjVqSjFQNVo5d2lnRVpOV2tQYjRDcEhWTExGNFJGWDBhT0NJQ1R0M00?oc=5",
       "published_at": "2026-12-16T06:21:05+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
-      "series_number": "TREND-4",
-      "topic": "Goodfire bags $200M in funding to help frontier labs understand their AI model\u2019s behavior",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYkRhU2x4QVFEWlVQdmhTd1hhZW1PQjBNcGZVWENsaTg0eWtIUHQ3Y0FXRzItdjBFODdLbE5FQVI4bzRwYTcwSHlTSC1zTElxUFZVNkgtR2pGSG10YmlWYnlRX2VBWTVocjg0eUNueVdUdl84TUFLdENfX2pjZ2g0aDg0MlVWWDEtQ0dIbU9ab2hLOWdfb2hXZXFQOXZUQkNOQWxINTNfaWZ0MEVTTFlGQ21VWEdkNVUyUVhFWldWSFpqQQ?oc=5",
-      "published_at": "2026-12-16T00:43:00+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
-    },
-    {
-      "series_number": "TREND-5",
+      "series_number": "TREND-16",
       "topic": "Deepfake and AI slop among 100 new AI signs created for British Sign Language users",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9penFzN0dzLURpVGM4azBqMUlSci1KZl90NWJWeTlieUdndGVCT0o3UnlqM01mdVdIZ0l0RHI2X0lEZER1QkpRX1BOdGxKaGd0VkNXZVU4TU9BVk9BNmJjMVFBZG5FeXktWjZpTkhZYUI?oc=5",
       "published_at": "2026-12-16T00:02:43+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
-      "series_number": "TREND-6",
-      "topic": "AI boom drives memory prices higher as businesses face mounting IT costs in 2027",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNk50a2dwYmtzQVBiUzR5QlFXd2dyNTRkcnVYYll1b0l1eE11UlBTS2RudldKU0FobTFOTTVCaFlrTmRiNU1uMkRMSjhPVjB0cGJybFdPaTBvWVgwZDEwVjM5MmNRZ3pzWW8zUVUtZHdmTDBhT2dMRmFhcjJ4d18yU3pmZTJvWElrT0ZwWjYyNkdnV3NMNFk0bVRrVVdjbnljQm1DOWYwMndaVzZPWFc4MVdiUjlPc3AyVUNmZw?oc=5",
-      "published_at": "2026-12-15T22:02:12+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
-    },
-    {
-      "series_number": "TREND-7",
-      "topic": "OpenAI\u2019s leaders are pushing for a new federal agency to regulate AI tech",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeExVMWhISHZOYkNqaUw0b0t3Q3F5WGE5cDJzODZqRXphNllxYU55RGlPbVVuMUZ4b2gxVVZ2WXBneFItMnF0WHF1dkJWVnJDSHkxQzgwa1B0Ny1uaWFPRl8zejNrRGxFM2ZpbEp6NDVCb1R5ZHl4cnhjS3FvODBEdFdHMWs4bzRoR2VtYk5vZkV4ODVfT0U0MGhlZkhINlhqc09YSFpJaVpTS0pjLVdEMTg5OXcxamt4eG9zMw?oc=5",
-      "published_at": "2026-12-15T18:42:14+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
-    },
-    {
-      "series_number": "TREND-8",
-      "topic": "What California\u2019s 2027 AI Chatbot Rules Mean for Law Firms",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdHZ2M3RKZ0hDdTk5YzRuUTRkdGFhcWkzeHl5b2FsMjNwa0lPVmdWR0djZElwZFlRNWZUbnROanM4NXJ6S3c2VU9BcDZSTWRjaE5MazlOcWZGbG83ck5zTU5KZUFKSnRzaHBsbHFXRjc0dWZFdWFJcnkwQjZmNG1pcmt2S1RlOGxuR2RLOVhhd1NXdHJH?oc=5",
-      "published_at": "2026-12-15T18:07:47+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
-    },
-    {
-      "series_number": "TREND-9",
-      "topic": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51TWFscjRZVVAxQlB0V1ZYTGZGRUZKbHROZFJ4VlVtVmZydWlJRmhFS0tFNUFneDdxaXZiWFJYRDdyanpYVE9kMUVkbG9hbjBQd3RJZVB5RVdFRVU?oc=5",
-      "published_at": "2026-12-15T18:02:43+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
-    },
-    {
-      "series_number": "TREND-10",
-      "topic": "How photos reveal the hidden problem in AI memory",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfN1l5WHJfbmtMQXVrR19jVWJOanRSWnY1WVVHMDF5Wmx1TEpyd1gxTGZZQUdaUXJZcUoyRm1QeWVPeWoyZThnaVhMalQ4SXhTRGdQcVVQa09hWjdMaDNCLTNBM0pKeUlVZnQxUGdkd1d3SXpOZGRWbjNHMWc?oc=5",
-      "published_at": "2026-12-15T17:40:11+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
-    },
-    {
-      "series_number": "TREND-11",
-      "topic": "What you need to know about AI chatbot toys before buying",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcS15RFBoOXU0Mi1KZTBiMzhZckQyQ1k4cUhGX1IwbFUxZ1RUXzlndmNXbmNpWFh3cEhyT3JLdF9Ya3lvWmtTM0tLdVNQYW95VFhuWHlfUXk1eGlIVV9CQnh1Yy1HbDd1RmkzS2VVd1kwcVVWX0RkRWNUMEdtWFByajNwcmN4eU4xcnpEZGxpOFA?oc=5",
-      "published_at": "2026-12-15T17:33:00+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
-    },
-    {
-      "series_number": "TREND-12",
-      "topic": "Researchers tested AI chatbot toys, here's what they found",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWdjNnEtdklHUUN3MjlYcGNGVWNPOV9QNE5IQ3hHOUdTTkhRcWlqamtpV04zQWluZmtaUXB2QTIyVkNPeFNqQkRHcVZlb1FjMktGejhUaWkxOC0zWkh1bXd6MG1fU1JIOXQ5T1c0QmlROVQ4d1paaW42NkZHNmVHdE5hWktMdmNyZmhPZ0x6UEcxcklESU9qakJuQQ?oc=5",
-      "published_at": "2026-12-15T16:59:00+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
-    },
-    {
-      "series_number": "TREND-13",
+      "series_number": "TREND-17",
       "topic": "OpenAI gives major warning about a new threat from artificial intelligence",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2lsY1hFa29uZFdxdlBnMnVJM183T0s0SjBnRUx1endMTWcwRjBtWE10YVdrOGZacW5DQ0Z3RzZQSC1Jbl9QdkNjSDJCSWl6ckpXdlpVeEhJUmw2LV9YXzJEMXNUYnhkOF80VllhNzdsOGJLcXdjOThUREVHS3cyV2FjVXluY0ZEdXhya1NLeWc0NjJrb1ZhUWZuOURyck0?oc=5",
       "published_at": "2026-12-15T16:31:00+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
-    },
-    {
-      "series_number": "TREND-14",
-      "topic": "OpenAI calls for new US federal agency to regulate advanced artificial intelligence",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOEF4c3lVMFVnZlJjWlhPemY2bnV5ZVdLSVZEUi1WQnMzbUdTUTMwSVd3c1c4VHlqMlJLZ1I4TDFoS1QyQ1QzanFZcm91djZDWjczdi05aE93QXcyOVN4cGg0Y3BVYVphVnVQSnJkUDNHSmFiMVNzaE9oSmVuTXJSNWtMeW9iSlFWQVVZeDhjakZHaUtFX1FXaWVyZVdlTXVPNmtFaTUxejRDa1Q4ckxoZWthREVQd0JPMnR5c1huWQ?oc=5",
-      "published_at": "2026-12-15T16:18:34+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
-    },
-    {
-      "series_number": "TREND-15",
-      "topic": "The AI chatbot's days are numbered and 3 other predictions for 2027",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb2NBYkxVUE9jYTBVLWRJUm9uS1g1SjFXT0cydlZCNnBlWXh1SFNEeDhMMGNXZGxHZXFUSHNMNXpncUZETldGMW5iRVZyTnRWa2tIRG52ektzVF9CdmQ1TkFXV1pFeGhhTTNVbTh4cjNCU2c1NkdKVE9kY2FabkY3akUtbU1abzFWV0l5ZkM1a3FVeDJWMlE?oc=5",
-      "published_at": "2026-12-15T13:06:51+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
-    },
-    {
-      "series_number": "TREND-16",
-      "topic": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPbFpINGxWR1ZXLWp0Rng0eXZnWWFXQXZDSjQ3Nl9EYnV4aFRvTWppMTRkSzdiSDd1VGtTdGt6WW9LSjRFbE9QNE1kTDZlVU01NDU0S0hFZUpvd1ZQeWFqMEczU09yc0lJVHZpNUIyMTN2dEF4VHI0S2trN1VfYjJwbHFTTG9oRlc0cW43YkswQkhmWUpZQ2xLMnVjWHhkRi1RZS1JNVNiQzNDNExscWJ5Vm9hWExjNzVreE1rMkR1bTkycFdCdURuSlZiaWRQNmg4R3J3SlFuVHlXbHBSUUJwRFJrQXEwNEpYdnNheHRWYlozdVJOdDZjUGtUd2NVSHVLZWVNdUE1b29rSmhUZC16UGZaS1kwdnFYNEE5dDlQcHFaWGNoNUZsTGlmMUZkUWVsNUN5RlU4d0RFUTNzRWc?oc=5",
-      "published_at": "2026-12-14T15:37:18+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
-    },
-    {
-      "series_number": "TREND-17",
-      "topic": "AI developers plan 130 new US gas plants that could outpollute Germany",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHoxdTc3V1M4ZzMwaWMyV3lZdHduY0dWTHRCX3I3SWhKQlUxUmphWU5pY05tM2JDSEthSWxXV2tPS1dJWmdpNTBSSU9VdEx1SEZEdmYyMEpFNXBSVVNNdmx3Rl9KNHdwX3BRbjFPSXRxcEFoaERneUVXdEtJMnBTaW15ZlY0NnBKdkt1TmE0WnlzSTVadmlmS2ZDRzlkckJySTVlWXBoYUdoZ1JoVnNjenZNRTg5RlRXYm9VZw?oc=5",
-      "published_at": "2026-12-16T07:17:50+00:00",
-      "trend_score": 5,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-18",
-      "topic": "Europeans willing to trade AI performance for national control, report shows",
+      "topic": "House Democrats unveil an \u2018AI Bill of Rights\u2019",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkg0TDR5aGdTcFIxamRVY2RQY3F1WUtGbjI2azJPZzJxY2dOVGJKLTQyY0dWcXNZNmY2bFcwZFM3VktzaEVxcmk0T1lqSjNvWkJGMlVsSWN5LXpNT3dpSjV1WXlaQ0F4Wk9iZkpXSG5sME05R1NGekdPT3I5U0pkSF9UXzN6aVRNMkFuX0JlbkVtdjMteW9WdG1TZl9DX0xaTUlweGF4TlZnTGR5b3hMRi1vYVphQkU?oc=5",
-      "published_at": "2026-12-16T06:31:23+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5",
+      "published_at": "2026-12-16T22:46:02+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-19",
-      "topic": "To boost AI capacity, Pentagon requests $50 billion for computing power",
+      "topic": "4 states sue AI companies to require safety measures before release of \u2018high",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNThyLXN3WndhZDMwX3NVLTBKaUhreGpvNDYwWUpiQ3pLX2o1V2w0R01OclFueVI0akVFNFQzR19wY3Foa294YmRmUnp6MkxiMk5wb0ZGMEZKREcwYVUwekdXYktSMHdBQzlIbk9fNzFwckdSMm5GUERpTDdWWEsxQXZxR0NGc1NuYkRNTzF3SXh4WlF0d1F0WGQ1WnQtM28xVXdnU3U1aU9udHJ0bnBxUm42Ti1IaTA0aElPb1FEYXE?oc=5",
-      "published_at": "2026-12-16T06:28:59+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
+      "published_at": "2026-12-16T22:22:00+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-20",
-      "topic": "Brookfield shrugs off AI bubble fears, forecasts prolonged supply crunch",
+      "topic": "DHS I&A Seeks Industry Input on PQC, AI & Social Media Tools",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4WHlBc1NwZVFLV1ZCSWhQTVhQVUVzQ1dyWHRBTnhGbmxSMEhVbHRQYU9qM1dPdnJ3aEFyc2ZINWZYSFM2X3dxd1JPVloxelA5MS1lRUZRVkFObVBwSGdIcU82UzdTRW1LVEZhOEJkb2ctaE9oOHAxcUd1Y3lkZlk?oc=5",
-      "published_at": "2026-12-16T06:10:23+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZFUzdi1wRnJqTW1XbHlZWGliNXNZV1ZSME9wZ2dQNkZGVDNDZ09kTDk4cFo4NHhDMXJwQnE5QThsRTlNcV9ZdWNmN3g2ejhvclZrRi1kc0EtWXZtaFprVkRVUmNWYVhJQkdjQkxFRTg0UDRJZ2x5U2duT1NjRHJfR2taNmNjcG9yZ0U1ZHNoWQ?oc=5",
+      "published_at": "2026-12-16T22:21:24+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-21",
-      "topic": "A brain and a heart",
+      "topic": "House Democrats release AI Bill of Rights ahead of next Congress",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aRmY0b2dJa1ZpZ0tUVHV1aUFWNm51bTRLOXpWZmpoTjd5Y2VjbnE3SFpZS1E3Zml6R2l6TEpMWDZaZmpoMWVianhacS0tdEVZZTRNalJoYTlLaGgtaDl3V2trQVJZNWN0RUctZ0QyZw?oc=5",
-      "published_at": "2026-12-16T05:32:30+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNejgxcldDdkpNTFl5eHlCbUkyTEZTdHZmeGhmSWRDUENDNERzeW56UVd5RDdjZlFrWnpkN0JoQW5MQVJMMmdRc0ZFbmtlQjUtNU5rZHRtU2x5eEhPWmxUY2dQSjN6LXA2RFotNy1Ed1ZwM2dFMGN6bTdFa09fZ1BrVUtmR0gtOTBUNWpOcnBfaDdIMU9vTTVKVkI5WFQzdWtQRnJkM0dlblZFUDc2VmNEdGZUekgyOENsRG5YVE9rWQ?oc=5",
+      "published_at": "2026-12-16T22:13:00+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-22",
-      "topic": "Artificial intelligence cyberattack warnings spark regulation push on Capitol Hill",
+      "topic": "Google says it will let schools turn off its AI features following a $1B settlement",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFN2psY3ZvZGx2aEY5a0Z4QkJQaDcxbXAyXzNNa0poQm5YU2RINzQxOTlFVGRkcThYWGJvZl84eXc4bjJuWkgyb0hOUDFOdTR4U3J4cEtnVG54LUJ6aVB6QVlSRXhoUdIBa0FVX3lxTE1uTGtTdUlCU3ZtSkIybUNHaXc0LVEzR3RRNUw5bUdvMGg4bEJpTGctSlRiNER2bi1QcG1GMjFpMlVQd2I1MlJ1VmF0MzFDM25PTjQ1RTg2YUpTMWNXZm5lZjFiRTh4U2NZOTFJ?oc=5",
-      "published_at": "2026-12-16T04:46:23+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGUxeFR1UmViVGl4cVVPZ3p3ZUJZLVJPX3BFelBkdFJLMWJjTk9mVFRydXdzODZQeEQya1pPVzluRkZpeU90TzZyRS14WmtMY3JwUW5RT0txTDVQSktYdXY3dkpPT2tIbWRQS3RKWmgySmVra2NUcXFNYk1xSlVFNng3QTNZUl90NXBSYUJoWlZHTEVrQ1hnUWhPMUc3NHNZRG96ZjZyMklBVE1wb1BFM21YcVZUME91UXBZS0dpYTJvb25TVFE?oc=5",
+      "published_at": "2026-12-16T22:01:42+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-23",
-      "topic": "The DOJ speaks on artificial intelligence",
+      "topic": "AI, license",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeElvb05RNXBPY0RMMjA0MXhZNjUtcGt1UGhpLUpfbW5kUzlvY1ZaZ2pSVGRfZnJjaEhCOVhXTjdRY1oxVHhfYmpzYkZISGl0QzJqQUlGZDQxZGU1MHY2TWctN2lPbklQZ2lFWnZEUEtCbTR0ajdSSk56bS1fVUh1Q0JsRjdGVTBLME5BR29USXQ1WXpwS1lnSWFaOTlpM0J0cUtiM1lsN2NTMzJQSU53bVpCYXdrYzZyTnM1QUlMTkxoMmVKQmVDME0xdUg1ck1Z?oc=5",
-      "published_at": "2026-12-16T04:41:19+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRERfTnVzMWFzNVVmZHZPWEUyWE45bzl5RGpjdTl0b3VpdTZIaEU0Qm5tclFHR3RQZEc3SGNCZXJiZlpLOG5xMDI0ZThMd0RWVS1yWllUampxTjNXQkhJMDhZT2lrd3Eta3JHLXppTlNrN3BzaFlZanRhREN5ckRDTFo5WDRlYW5odmlHVmNrZjFRQXZkWG1YbjRRN3JuVFpILVVJcTgyQ1pSQWxFMkpaVEQ5czZsNk1GcnV0eGRRcW1KcU95Q1YyWnZlQ21aOG0xTnduX1RKQkJyMXc?oc=5",
+      "published_at": "2026-12-16T21:58:12+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-24",
-      "topic": "The Pope warned the world about a future in which artificial intelligence would decide who lives and who dies",
+      "topic": "Google to Pay Record $1B Settlement Over AI in Schools",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGhJU2hIRVhhX2IxTG1fSmxVZm10Y0x6TTR0LV9JM0VpWjdablYwaFUzelpKRFN1M3pqVFRhUUVWZnZVbEl1VzJ4NU16eW92eDV0UXFBMm1WY2VIVjBqMDl6ekNhUHdUaHlZN20wcmVzclRGNkNXb0RsVWhrU0xmS0FwRlBTTnJMVGJpQmNSbUpmcXgybTNkVEN3MVdEVnZBcVFfeWZ0b0tyYUxwbnJFS3hmdHZNcXQwQl9kQS11S0JlLXl2dmgwSXhEZkjSAcsBQVVfeXFMTXVJSWRVUGlGYXc0d1pXenRwNkpRdFNibDMwX3Rid3BKVVNlTkRaVzRheDI1TjdFeEJzdUs3SVV1TWFNcVh2M0tqQUZ6b1VyenFVTjRHS0FQMEdGZk5JTEQxa0pUSGo5akFvYmdIa1hxeVdMaENBM0FrYVR6X2RSWXQwRUJmdi1tOFd1d3VsNEtvY0JsdEFjQ0VheHhaWmNldlpDNk1ucGFpQUQwdDlKdkpmNVZaOHB4VkJYdUtFYkVPTk9acVluVDY1aUE?oc=5",
-      "published_at": "2026-12-16T03:55:39+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS0xxc3htbnRON28zTlMzSEotNG9WUkkzeGU3RzEyRUNZUENFeEVFLXZRSkpMeG5TaDdhN2w2azRaZW5NZGR4VE5pQmlrY1BLcjBITS1qTU1UZEstMU5XR1RHeWZjSDl4MXdRQ1dTekxLVnFqc0dDWDM3TmxVRkZsMUJCcFVKWTRmTkd3YzJxQXQtRlNxaVZn?oc=5",
+      "published_at": "2026-12-16T21:53:05+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-25",
-      "topic": "A.I. Artificial Intelligence 4K UHD Review",
+      "topic": "Google agrees to $1bn settlement over AI use in schools",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOelBBNFo0aVZONjg3OFFZUGxJZE4tMlRiNGp1dzdoRGFoQVlRTk5HdF9ldlVZbWx3bElVTXdRZnpBakItWGFuTi1yNlhHVnNlYXgzZHVwTWtnWDFZTEU5U3ZnQmVURjJoSlR5NFdKQjNjaWV3ejM1cU1UWlZlX2Q2MkhTc3REQm9wME9pakZrQldBb1Jmd3ZMamdXTlg1UTRs?oc=5",
-      "published_at": "2026-12-16T03:08:01+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1JjYl9UNGhlNURzRkdza0xCYngwVmp5Rm1Od3dyZDMzcllSb2JZVDZVWXhPRndoVHRkTUt2d1A2SkV5X3drRkFJN2NQcUdfZ2JoZlVXTmhuV0RwN0lBS09GWm0tLXhLaE15aERhajRCdE16cFRkYjRNVkx3dktTY08yZUR3azN1YlJ6aW5nYUVfSUtUQVlKRnc4eWlKc25w0gGmAUFVX3lxTE80ZGFHN0hCWG45Tk82OWJTekZKWXR3VWJ4OUNXSXRpZUZaQVBMRVZFcTdpejFBUFQyQWNXMFVCN0dZYmpIanp1Nnp1aUIzMWlONWI0WmNUVlo3WE9CTGNGNVNYMHRYdHlHOG1kR2JqMElfNkxrVjJ1U3pXUDYzQUtCbmtiR3YwLXJkellsUmY5b1pkNENjUjRGWEN2d3o5S0pES2JleFE?oc=5",
+      "published_at": "2026-12-16T21:51:23+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-26",
-      "topic": "Artificial intelligence encryption threats are getting seriously out of hand",
+      "topic": "Beliefs versus behavior",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNWpoVk1qWlVGWjhMblc2empiV0NpUEZ6ZXVzUlhJN0E1QkRpcDNybU5nYWM0UWNNejRVZGtKZFM1bTRKMThsbWhORTI4RXRDV3NvcENCSExGRjM1cXQ4OEw2alFEMWgwamZmZjNDR0pSU3hPQy1ZSVRxTU1UcnhPZ1Nxb2xaVDdwQVNJdw?oc=5",
-      "published_at": "2026-12-16T03:06:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xcDdpQTZwOGltRkRUd3RtcGlIVXl0WVY1bnM0U2ZEaWdBUUJTb08zank1ZzRqeDR4TmJOVk1KcXUwYnRFRjhCQXY1Q3Vha3UtYnY4d3BfMDZvMDFoZnVUUmozZG9rR04xQzVMMDFTWWVlU0VUeFZEeUxaMA?oc=5",
+      "published_at": "2026-12-16T21:40:08+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-27",
-      "topic": "McDonaldisation of creativity in the age of artificial intelligence",
+      "topic": "Data Centers Paying Their Own Grid Costs is Good for AI",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdWpiY3pzYkZiUnY5QWZZeUc2cEJscEl0NDF6MFFuUjdaWVZDUVVuVC1peTg5SWJ4NVZHWDJJWGR6RXd2OFN6dEdpTlZHbkYybExfWDQtaXZoX3dkYWttdXk2ejZGS0F0TFRTNXVhZlQ5SmdHdGJqcnhWMFBnc3owSjdHejRrdjFEZlRlMGk3eEwxUGVPNVJaWDZONkh4d2NJNGFnTklXb3JzZENJd296bTZZQU9MNTg2eDBPMGozZjJKaUFveEdXNC15R1jSAdMBQVVfeXFMTnppdXJMSnhmNDJRUHdYanhBdEtSbGRTa1U4WkE1R0hfZGlSWklORUwwMTVkUTdQTzVCR3B3b2FpNHYxLTlWVDQ0alF2TVdUQ0xoRlMwMm1kTDAzQUd3OVhldDVRUlI3b3B2LW9CbWJ0U3ZNd25mRGpMdjVEc0RrUXFYbnpNcHQ3b0ZTVUdRZzJETHBWdXkwbXoxMGxEUWM3eEpUcHRzN3p3WThEV2s1TWNjdVFHdXMxeVdOM3ZsYUNsaWdWbHk5ellrc0NHUXBveGpMOA?oc=5",
-      "published_at": "2026-12-16T02:00:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDdaY3Z1bHd2clJiMHVWX0FubkZ2cTcxQkdSZTBhdEZOdmMxbk9TM0xocXBVajlEYV81ZWZQSnhJZUZDSEdIZUg5cWZMUE1GdC1nVFBiQktscUV4XzRqVm5pclB5WHJILTc5QnpvbUtJOWI2bjVTZ09xcmNnZ0pmNmVrQ1FuZ2FNNTJaeF9SeHl3M2hrb0V6bUdEQVZ0c2pDZ1kyMDZQZDZreGlFTFBoUC1hdw?oc=5",
+      "published_at": "2026-12-16T21:36:14+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-28",
-      "topic": "Wikimedia Says Issues Related to AI Have Tripled Its Hardware Costs",
+      "topic": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRURvYzlTWmxLdDM2amlndFlMZWxlM3BsY3dVUnJvWlZnaWFlTHpBdUE5bW91dldnVDE4dlQwbERKMmEteU0yUS1mdjFGcmtKeHpBTlhIZzNnUVU2MW9IdmEyLWxhQ1BGQnBWbUJvVEhyam5tVTE2bmZuWE1LcTNsQXRJTDB4ZThhbGRHNEh6Tk80M0xF?oc=5",
-      "published_at": "2026-12-16T01:47:55+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HblJuaG9qX29XMlp5UUY3N2RLcldZRmVzZXJiTFNrdmtpeHJnYmtrYU1qTTQtQjVldHJtU0NaZmx3Tk91bjJ0eDc1ajM4VVE2RkF1S2U4RWlBSE0?oc=5",
+      "published_at": "2026-12-16T21:15:58+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-29",
-      "topic": "From Hacks to Encryption, AI Threatens to Upend Cybersecurity",
+      "topic": "Google to let NYC schools opt out of AI search features under $1B settlement",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU2taazZzOUs5NkVvaTk1Y2pKb3hzQ3g4MzhDV2NaSEZqM05NbVoySzl4b1d0MnF6SFZEaWJWWlFvOTlfQVI3b1ktMjRtVlZBMUVYdU5mUDhFc094QWpnRS02UzlVM2VsSEU2cXpGV0Nlbk9kYVBCSjJmTHBXVFhyOUtSdDluajd1THc?oc=5",
-      "published_at": "2026-12-16T01:07:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTW5YX0FtZ2lYVnhNaFJsSW5HdUw2cEZ6T3pIQlhiSXRsWlpyajUtZFlxbFp5elR5QzZOcndmMklEX0dvb2Ywd0N6cWJaX3EyTGREeXp0RXlmMmJvZG1XdWVWOFlEWTFqajZLY0tja081akFpcE9sSWl3U1UxYVpDZk5NSW00dzdLVDZqVmxhVmp5bVJqejAyOWhzRXlqSmZPVUJaQjNOVTBnVHpySXc?oc=5",
+      "published_at": "2026-12-16T21:15:00+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     },
     {
       "series_number": "TREND-30",
-      "topic": "Trump open to AI guardrails, but only with China as other leaders voice concerns",
+      "topic": "Warner plans AI focus as Senate Intel Committee chair",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNTlPRzduTDIxN09SbU85TXZBYjlOZ0JWMFNaNUktSTllTEh1b2pvM3Q4QW1wVHJGSWlNX200SHdPVG8yck5JOEp3SmFUQzl4cXBfOHF3MWY5UXgtTUhqQThReTJOVXNVWk0taExNTVpTNk1fd0gzS1JCUFZvRXM1WmJKdGZiMGg2Z2JjaWdkSGQ?oc=5",
-      "published_at": "2026-12-16T01:06:34+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwaW1YSXA0azJ2azVPZE4tU0I5ZkVQNkRDdmE0SF92a2dqbkd0cm1MTlpOMjNIZzdRNmd3MHRLY1FRTk1GOHZtWS1HSnFXMVRSYlBVbFAzSmhlTVppVEhrY1FVcw?oc=5",
+      "published_at": "2026-12-16T21:10:38+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-12-16T12:14:10.956931+00:00"
+      "fetched_at": "2026-12-16T23:19:17.942173+00:00"
     }
   ],
   "source_errors": []
