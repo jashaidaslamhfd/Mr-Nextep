@@ -20698,5 +20698,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-16T12:16:40.135176+00:00",
+    "status": "pending",
+    "topic": "'Deepfake' among 100 new AI terms developed for BSL users",
+    "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "c3abb2ce2f712427b96fb57e0c304b1ae3dc0c0f6c927a683e1488043352f569",
+      "c3ddfafb25ea48f2ff1ea13a0168e5a4812647caea75c89973a1b17ff4e0f69a",
+      "df4badbc7f90254b4c97ad557a006daab467154bceaa6067fc79f010519e16de",
+      "71604b0b4458c3308af110a2150057ac9182ebc7d996b164cf8fb0857e334fa9",
+      "883108342a5a7e32ade16c2864f92c61c7c63da6f777ed749373641c1cc76829",
+      "d133f307bae3be1515a27ca7e0025f11faaadf8d05f70e56b0a645f684b1e6e9",
+      "5f903dd57a7c5669e1db2bffa2584d6dbbf33439f47daa0bd00cb47a858fe353",
+      "9858564d569089ff96cfa0f502f7f75699d5e099a37e80a7390f417db7262d5f"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-3",
+      "topic": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pa1VMOU1GX1FpbFRwU21FTTgtcDlBUDBwMFkzZzIybW5TTVdpV0J2bjcxMjVqSjFQNVo5d2lnRVpOV2tQYjRDcEhWTExGNFJGWDBhT0NJQ1R0M00?oc=5",
+      "published_at": "2026-12-16T06:21:05+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-16T12:14:10.956931+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "dd2a24fb97b6566b59e8e3f3bf31aa90200494385fc935eb816f6352b9e03a15",
+    "body": "Celebrity smile that shouldn't exist Eyes freeze then twitch oddly It's actually a deepfake Brain still thinks it's real We crave smooth facial motion AI fills frames, tricks perception Deepfakes exploit continuity bias Watch the blink, catch the fake",
+    "text": "'Deepfake' among 100 new AI terms developed for BSL users Celebrity smile that shouldn't exist Eyes freeze then twitch oddly It's actually a deepfake Brain still thinks it's real We crave smooth facial motion AI fills frames, tricks perception Deepfakes exploit continuity bias Watch the blink, catch the fake"
   }
 ]
