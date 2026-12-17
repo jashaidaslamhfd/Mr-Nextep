@@ -20901,7 +20901,7 @@
   },
   {
     "created_at": "2026-12-17T07:05:27.429994+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
     "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
     "video_path": "output/mr_nextep_short.mp4",
@@ -20983,6 +20983,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "5e65ba78889595700f71c6f1537b7c013b183ea2ef41049a93c1a509af4ae41d",
     "body": "ChatGPT refuses your request State sues AI giant Claims AI poses catastrophic risk Software likened to a virus? Models predict human choices Influencing elections and markets Lawmakers view AI as unpredictable Your chat could become evidence",
-    "text": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks ChatGPT refuses your request State sues AI giant Claims AI poses catastrophic risk Software likened to a virus? Models predict human choices Influencing elections and markets Lawmakers view AI as unpredictable Your chat could become evidence"
+    "text": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks ChatGPT refuses your request State sues AI giant Claims AI poses catastrophic risk Software likened to a virus? Models predict human choices Influencing elections and markets Lawmakers view AI as unpredictable Your chat could become evidence",
+    "youtube_video_id": "o-47mRFe474",
+    "url": "https://youtu.be/o-47mRFe474",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
