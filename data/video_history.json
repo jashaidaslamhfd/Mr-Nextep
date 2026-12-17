@@ -20998,5 +20998,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-17T20:57:46.529142+00:00",
+    "status": "pending",
+    "topic": "Anthropic Adds Live Translation And More Voice Controls To Its AI Chatbot",
+    "title": "Anthropic Adds Live Translation And More Voice Controls To Its AI Chatbot",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "7969e26ba5e3bacf6f3c60bd48ca4f2867a3ff65e69df5169cd37986ca1a9afa",
+      "fc11c1cba268074de241f53769c8517167889430abc13a06433fff18b6e73478",
+      "b95c7ba8615e8a11379c4c403f1ed1bdc544125ccbc81b94bf91ff1922747ffe",
+      "b8bd134570b4bd087bbd190f631e7d74c9baf78fcb266ad4f819866dfc614a9c",
+      "57caed5eae164f050dcd3ecab540a02f3e5ee215034b7f0910a2ba4dcf3bd68d",
+      "5af0d35f00302f93f8a61d99319b0c845aa18363ae63783078783edbc4d3c2a4",
+      "113a8fae009659f104cad61bde3cf74b713d05df421541cacbb325f5e0aac545",
+      "1dac4980c54478c6a39c259f5fde9412dba58838821793ed92ff64a4900cc44e"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Anthropic Adds Live Translation And More Voice Controls To Its AI Chatbot",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOElyTm5qU3YxbUNhQzYxZDl3ZmNHckZ2VmdEbTY1TThNSjF4RjVtOS1MYnU3a3Z5bTQwdEpzQUlFRzZaSW5SQXZjUFFveW9WT21MSHFna2gxRkdzQVFZc0FLYk9EWUt4NVZ4VnBwRGdkeTNGWEczWXRuMzZmRGlULUVtSnpfazNUN0lMYkI2OTN3dFpNWUg4eVhVY1lkQXA2bWJYZkgxNWhyYjQ?oc=5",
+      "published_at": "2026-12-17T19:05:41+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-17T20:55:05.674440+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.268005,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "8e4d9daf956b0d8b2f45292df3083e9f3109c3556c1443c203a80dd2aaa00a36",
+    "body": "AI translates instantly—how does it work? It listens, predicts, then instantly speaks Even noisy rooms feel completely seamless The model guesses the next phonemes We trust it like a friend Because it constantly predicts language probabilities Live translation is just rapid, statistical prediction So the instant fluency is statistical magic",
+    "text": "Anthropic Adds Live Translation And More Voice Controls To Its AI Chatbot AI translates instantly—how does it work? It listens, predicts, then instantly speaks Even noisy rooms feel completely seamless The model guesses the next phonemes We trust it like a friend Because it constantly predicts language probabilities Live translation is just rapid, statistical prediction So the instant fluency is statistical magic"
   }
 ]

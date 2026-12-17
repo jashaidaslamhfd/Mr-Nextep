@@ -4815,5 +4815,21 @@
     "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
     "body": "ChatGPT refuses your request State sues AI giant Claims AI poses catastrophic risk Software likened to a virus? Models predict human choices Influencing elections and markets Lawmakers view AI as unpredictable Your chat could become evidence",
     "text": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks ChatGPT refuses your request State sues AI giant Claims AI poses catastrophic risk Software likened to a virus? Models predict human choices Influencing elections and markets Lawmakers view AI as unpredictable Your chat could become evidence"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "8e4d9daf956b0d8b2f45292df3083e9f3109c3556c1443c203a80dd2aaa00a36",
+    "title": "Anthropic Adds Live Translation And More Voice Controls To Its AI Chatbot",
+    "body": "AI translates instantly—how does it work? It listens, predicts, then instantly speaks Even noisy rooms feel completely seamless The model guesses the next phonemes We trust it like a friend Because it constantly predicts language probabilities Live translation is just rapid, statistical prediction So the instant fluency is statistical magic",
+    "text": "Anthropic Adds Live Translation And More Voice Controls To Its AI Chatbot AI translates instantly—how does it work? It listens, predicts, then instantly speaks Even noisy rooms feel completely seamless The model guesses the next phonemes We trust it like a friend Because it constantly predicts language probabilities Live translation is just rapid, statistical prediction So the instant fluency is statistical magic"
   }
 ]
