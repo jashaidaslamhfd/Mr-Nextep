@@ -4831,5 +4831,21 @@
     "title": "Anthropic Adds Live Translation And More Voice Controls To Its AI Chatbot",
     "body": "AI translates instantly—how does it work? It listens, predicts, then instantly speaks Even noisy rooms feel completely seamless The model guesses the next phonemes We trust it like a friend Because it constantly predicts language probabilities Live translation is just rapid, statistical prediction So the instant fluency is statistical magic",
     "text": "Anthropic Adds Live Translation And More Voice Controls To Its AI Chatbot AI translates instantly—how does it work? It listens, predicts, then instantly speaks Even noisy rooms feel completely seamless The model guesses the next phonemes We trust it like a friend Because it constantly predicts language probabilities Live translation is just rapid, statistical prediction So the instant fluency is statistical magic"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "c48f46059d6b2e983cc5970964eba04078f2d40e1ff79271f7b94efc0e676702",
+    "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
+    "body": "Bots forget faster than people Memory cuts off after minutes Hydrolix promises longer recall Searchable archives added to AI Agents tag and retrieve events Mimics brain's hippocampal function AI now remembers, searches, learns Never miss hidden threats again",
+    "text": "Hydrolix wants to give AI security agents a longer, searchable memory Bots forget faster than people Memory cuts off after minutes Hydrolix promises longer recall Searchable archives added to AI Agents tag and retrieve events Mimics brain's hippocampal function AI now remembers, searches, learns Never miss hidden threats again"
   }
 ]

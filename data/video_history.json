@@ -21098,5 +21098,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-18T01:05:56.208104+00:00",
+    "status": "pending",
+    "topic": "Hydrolix wants to give AI security agents a longer, searchable memory",
+    "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "846f9b87d08c0f122c2f280b6cbae8dddf3fc3007037bc358107ad93bb62cfaa",
+      "08a6b137e20eb7f5035293519862f1e05f8b8c8f547d6687118d70ed5000b99a",
+      "73fa65980c0931d268efd312a824570571c1d27ab9a53a25ed18ad0832c6c289",
+      "7d9e340e4bc600454a1c4843683cbbe63106fca3d60891d2b84b6cd256ffbfad",
+      "4d966584642ce15a815d5bbee128bd49dc2ced0e8d5164cf8df2089f271ac26e",
+      "d3d09d887171868e01fa5dfbffdec823c04f14a894d4bfeff046487baaaa59f2",
+      "babe4c61211550b0e84d859853655215b10c45e2731df0702a9de680903afbf7",
+      "a90c9059d2e57c4409de1657b9f7a52701cca3a4e0d4fdedf68c58ce8e55d352"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "Hydrolix wants to give AI security agents a longer, searchable memory",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iOW11YUJORWFocExxb0R1d0xVMnBHaF9pV2liRGZ6Sk9yZXdSZWYzLVVRNXBlNWljaUdLRVlKQnJEWFRxdmpuODVtX1BaRHRNcGF0U3MxSFNzaV9MNFNvRkRJTEwySmFF?oc=5",
+      "published_at": "2026-12-17T19:29:45+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-18T01:03:21.476251+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.271995,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "c48f46059d6b2e983cc5970964eba04078f2d40e1ff79271f7b94efc0e676702",
+    "body": "Bots forget faster than people Memory cuts off after minutes Hydrolix promises longer recall Searchable archives added to AI Agents tag and retrieve events Mimics brain's hippocampal function AI now remembers, searches, learns Never miss hidden threats again",
+    "text": "Hydrolix wants to give AI security agents a longer, searchable memory Bots forget faster than people Memory cuts off after minutes Hydrolix promises longer recall Searchable archives added to AI Agents tag and retrieve events Mimics brain's hippocampal function AI now remembers, searches, learns Never miss hidden threats again"
   }
 ]
