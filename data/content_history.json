@@ -4847,5 +4847,21 @@
     "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
     "body": "Bots forget faster than people Memory cuts off after minutes Hydrolix promises longer recall Searchable archives added to AI Agents tag and retrieve events Mimics brain's hippocampal function AI now remembers, searches, learns Never miss hidden threats again",
     "text": "Hydrolix wants to give AI security agents a longer, searchable memory Bots forget faster than people Memory cuts off after minutes Hydrolix promises longer recall Searchable archives added to AI Agents tag and retrieve events Mimics brain's hippocampal function AI now remembers, searches, learns Never miss hidden threats again"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "878e0cbcceb55429b49cfa19006e8a546a157bddd2f350c178e78d3e18e76be0",
+    "title": "Anthropic debates whether AI chatbot might deserve rights",
+    "body": "Only humans get rights? Surveys say otherwise Bots feel like family We project feelings onto bots Brain reads patterns as intent Anthropic ties rights to agency It's empathy, not consciousness Cared for, rights granted",
+    "text": "Anthropic debates whether AI chatbot might deserve rights Only humans get rights? Surveys say otherwise Bots feel like family We project feelings onto bots Brain reads patterns as intent Anthropic ties rights to agency It's empathy, not consciousness Cared for, rights granted"
   }
 ]

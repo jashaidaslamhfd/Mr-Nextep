@@ -21198,5 +21198,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-18T06:28:13.508834+00:00",
+    "status": "pending",
+    "topic": "Anthropic debates whether AI chatbot might deserve rights",
+    "title": "Anthropic debates whether AI chatbot might deserve rights",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "2d57cd182c2aa188110403d1484c27cc801825841a4926e768616e7ffcddf009",
+      "cd30a49168a45aa835e502dd2b0a1885bddba971ab6006229383b74221011b1c",
+      "446a654fccd35883bdd252423c021f6edbd428cd9d0312bcf06b2b11a2b5c059",
+      "fe6082832c268ff31e16799c255706988d63ab4a7f7d3f87701cf7dcd0c83606",
+      "cc9af455968750e5f9c0a7cedf4fc8f67e0854444b871a06f5ee2aa0f276e3ab",
+      "b88fea848a26305114c17337a294aa105e5cbe847c465205caf7f6ab9104a984",
+      "ae91106a1cb183eb829afe35125f6ba72f4b680d8620b87a2feeb4141d73693b",
+      "909e1486201af89e190fd0200646641e85c19f2f181b6034867c127e64924e9b"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 92
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Anthropic debates whether AI chatbot might deserve rights",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWlHanY2NElKbU1RaVdkVW12OXFubGxiYmdHQlBaNE1uN1FKUnFidmhsekdXbjZ0aC1ubmJBd3B2RTZ0QUZ0N2UtYzRUWGxDdk1BWmJ2bWpQTVJHbi1HMjR6M3diX3dLNnV2b20tREh3cElzdzJ2dHJoMjlKaUI2UHVuYUQ?oc=5",
+      "published_at": "2026-12-18T05:10:52+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-18T06:25:54.848515+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "878e0cbcceb55429b49cfa19006e8a546a157bddd2f350c178e78d3e18e76be0",
+    "body": "Only humans get rights? Surveys say otherwise Bots feel like family We project feelings onto bots Brain reads patterns as intent Anthropic ties rights to agency It's empathy, not consciousness Cared for, rights granted",
+    "text": "Anthropic debates whether AI chatbot might deserve rights Only humans get rights? Surveys say otherwise Bots feel like family We project feelings onto bots Brain reads patterns as intent Anthropic ties rights to agency It's empathy, not consciousness Cared for, rights granted"
   }
 ]
