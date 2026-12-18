@@ -21298,5 +21298,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-18T20:58:34.728290+00:00",
+    "status": "pending",
+    "topic": "Disney Picks Up Character.AI Technology as Chatbot Startup Sells Assets",
+    "title": "Disney Picks Up Character.AI Technology as Chatbot Startup Sells Assets",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "592db2152a5b23af59d9c1f8d6167abf707e3702b5c51bedd98191dc01673823",
+      "ebab6c0e5a1665453adaa52a7de34ef22543d6c7efd8bf75c7b7162dac37a213",
+      "15dd5df9436852a60e41f0ae84ad411d4cfd467df9f1cbbed40ce237650f635a",
+      "721350f24987e9b2091d9c543bb43d15632ff907bb640d931d3ae68e94fdeaa5",
+      "10c87761b388fd1b7df2f982183be3fc6a9f106cc191807147bc4d2139074cc6",
+      "7df82a35a2505538b0a7a83c679b8c082681b15689235f5f413d28e957ba55b1",
+      "536ea54de635edee790c2ad181743a20c9544817413b9a76516364135ea327a0",
+      "19752cc2f19e849fef75b274cf20248f5e562b9631b3d420a1a70b27859188fb"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-4",
+      "topic": "Disney Picks Up Character.AI Technology as Chatbot Startup Sells Assets",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX05qekt2TFltUXN2dVpDOVRaSWNkT1hUQVlramdLUDg5aWtnVnVpWk9PQmR4ZmJBaTJ2WENJbFJsTnhzMkYzRFNocUdRNXZmMlBKb3ZFM3JiMURFQUt5a3ZVbGQtLU5aRnBqSlBRM0ZveEd1X2ZpOXpVRUhJWnN6ZWEycU8wWkFEVmhHSExhanNsX0E3WmsxN21zRjBkZUFPR2F1X041VlY4T3dLZkFCZXFXQWdTbl84eldSQVVCSHY1WWhHYnVrRTJ0dExPTlJX?oc=5",
+      "published_at": "2026-12-18T20:41:58+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "e810c02792fbf579cb7c44ef187f8fd671298474a32365f48c576d43f23c3a2f",
+    "body": "Mickey suggests your snack choice He replies in classic Disney style Voice sounds surprisingly human Disney just bought Character.AI's brain AI predicts what characters would say Trained on millions of fan conversations Bot mimics personality, not real magic That’s why Disney feels truly listening",
+    "text": "Disney Picks Up Character.AI Technology as Chatbot Startup Sells Assets Mickey suggests your snack choice He replies in classic Disney style Voice sounds surprisingly human Disney just bought Character.AI's brain AI predicts what characters would say Trained on millions of fan conversations Bot mimics personality, not real magic That’s why Disney feels truly listening"
   }
 ]

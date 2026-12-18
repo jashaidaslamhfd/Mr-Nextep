@@ -4863,5 +4863,21 @@
     "title": "Anthropic debates whether AI chatbot might deserve rights",
     "body": "Only humans get rights? Surveys say otherwise Bots feel like family We project feelings onto bots Brain reads patterns as intent Anthropic ties rights to agency It's empathy, not consciousness Cared for, rights granted",
     "text": "Anthropic debates whether AI chatbot might deserve rights Only humans get rights? Surveys say otherwise Bots feel like family We project feelings onto bots Brain reads patterns as intent Anthropic ties rights to agency It's empathy, not consciousness Cared for, rights granted"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "e810c02792fbf579cb7c44ef187f8fd671298474a32365f48c576d43f23c3a2f",
+    "title": "Disney Picks Up Character.AI Technology as Chatbot Startup Sells Assets",
+    "body": "Mickey suggests your snack choice He replies in classic Disney style Voice sounds surprisingly human Disney just bought Character.AI's brain AI predicts what characters would say Trained on millions of fan conversations Bot mimics personality, not real magic That’s why Disney feels truly listening",
+    "text": "Disney Picks Up Character.AI Technology as Chatbot Startup Sells Assets Mickey suggests your snack choice He replies in classic Disney style Voice sounds surprisingly human Disney just bought Character.AI's brain AI predicts what characters would say Trained on millions of fan conversations Bot mimics personality, not real magic That’s why Disney feels truly listening"
   }
 ]

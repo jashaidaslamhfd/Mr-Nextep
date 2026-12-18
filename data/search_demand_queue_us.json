@@ -1,195 +1,195 @@
 {
   "source": "Google Trends US + US AI/science/psychology RSS",
-  "mined_at": "2026-12-18T06:25:54.848515+00:00",
+  "mined_at": "2026-12-18T20:55:30.998547+00:00",
   "topics": [
     {
       "series_number": "TREND-1",
       "topic": "Anthropic debates whether AI chatbot might deserve rights",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWlHanY2NElKbU1RaVdkVW12OXFubGxiYmdHQlBaNE1uN1FKUnFidmhsekdXbjZ0aC1ubmJBd3B2RTZ0QUZ0N2UtYzRUWGxDdk1BWmJ2bWpQTVJHbi1HMjR6M3diX3dLNnV2b20tREh3cElzdzJ2dHJoMjlKaUI2UHVuYUQ?oc=5",
-      "published_at": "2026-12-18T05:10:52+00:00",
+      "published_at": "2026-12-18T05:21:05+00:00",
       "trend_score": 13,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-2",
-      "topic": "AI Brain Fry and People Falling in Love With Chatbots",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUmg5UV9DdjVxN3c3azR6dk9vQ0tBME5aQ1JudlYtYXEtZlZ2SnF6bXM1TlBNNU5ucEtFT2hDdXpWdllFcFpsaVM0LTJ3TldNV2xZa040VWpGVXRNM2tNdGRqMVlxVGJiS0x4eUZmX1JpbmJSd3IzT2hieXZ6LTNnUEZYc20?oc=5",
-      "published_at": "2026-12-17T20:56:39+00:00",
-      "trend_score": 13,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
-    },
-    {
-      "series_number": "TREND-3",
       "topic": "Anthropic Adds Live Translation And More Voice Controls To Its AI Chatbot",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOElyTm5qU3YxbUNhQzYxZDl3ZmNHckZ2VmdEbTY1TThNSjF4RjVtOS1MYnU3a3Z5bTQwdEpzQUlFRzZaSW5SQXZjUFFveW9WT21MSHFna2gxRkdzQVFZc0FLYk9EWUt4NVZ4VnBwRGdkeTNGWEczWXRuMzZmRGlULUVtSnpfazNUN0lMYkI2OTN3dFpNWUg4eVhVY1lkQXA2bWJYZkgxNWhyYjQ?oc=5",
       "published_at": "2026-12-17T19:05:41+00:00",
       "trend_score": 13,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
-      "series_number": "TREND-4",
+      "series_number": "TREND-3",
       "topic": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5",
       "published_at": "2026-12-16T13:00:03+00:00",
       "trend_score": 13,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
+    },
+    {
+      "series_number": "TREND-4",
+      "topic": "Disney Picks Up Character.AI Technology as Chatbot Startup Sells Assets",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX05qekt2TFltUXN2dVpDOVRaSWNkT1hUQVlramdLUDg5aWtnVnVpWk9PQmR4ZmJBaTJ2WENJbFJsTnhzMkYzRFNocUdRNXZmMlBKb3ZFM3JiMURFQUt5a3ZVbGQtLU5aRnBqSlBRM0ZveEd1X2ZpOXpVRUhJWnN6ZWEycU8wWkFEVmhHSExhanNsX0E3WmsxN21zRjBkZUFPR2F1X041VlY4T3dLZkFCZXFXQWdTbl84eldSQVVCSHY1WWhHYnVrRTJ0dExPTlJX?oc=5",
+      "published_at": "2026-12-18T20:41:58+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-5",
-      "topic": "anthropic ceo frontier ai risks",
-      "source": "google_trends_us",
-      "source_url": "https://trends.google.com/trending/rss?geo=US",
-      "published_at": "2026-12-18T06:10:00+00:00",
-      "trend_score": 10,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "topic": "LG's next gaming monitor comes with an AI chatbot that can see your screen",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGFrS1c5bVBySnYwYm9jaGk1Y3NOQzJ5SnVxX0FDUmwzbXpQN3locGdaRFVNZlhuZno5VjIwLXFqVWRNdUUyVnI2VXlKdmJwQmxLaXlmT3ZpVzE0NjhSVHVFTnRhLTJpaXlrWlU0ODBTc1NnMDZIU01YLWs3WGlBVUFrTi1rYkowX3VtczRrREw4M1locGc?oc=5",
+      "published_at": "2026-12-18T19:08:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-6",
-      "topic": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+      "topic": "CarPlay upgrades keep coming with these 10 AI chatbot apps",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM1hfY0ZxR1ZfVkx0Qk1aX2ZHWWFqSWs0WnpRTkNycXE4REg5RV9EMG1tSnNpNW56dURYZUk5Qk54S0N5M3dQRldDNkdaN3NENHdnckFIZ25jMjAyZXFUWHNyWDdwb2NlUDFGdHdZYlNNM3htanU5WnQ3ZjBnM1V3b0hKMS1xOUU4Z2xoYWdKT203bG9NdS1iRjE2MDcyeGlVcFp0U1lxSElUUEF6MEdkUjV4Umo1SVJacVFia1NtUU5jZFE3MUcxaDlad1lJeXpzZi00SXNWdGljcVJWcld3?oc=5",
-      "published_at": "2026-12-18T05:31:19+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ma0t3Z3ZHWVZocnRJNmZvdmdBdjE1c2luN2doWkw3NTZGQjZFS3V2cmgwU2J2WHc3US1lUDd3RHJ6LXBKNWY0Yl8xenBPOEE3Z2JaLUprUGdBSl9EcGp5RU96VG9NR1Vsai1n?oc=5",
+      "published_at": "2026-12-18T18:07:00+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-7",
-      "topic": "NIST seeks evidence to shape forensic AI deepfake evaluation",
+      "topic": "Retailers are pulling AI chatbot toys after testing yields sex talk, directions on finding knives",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12T3ROLXMxZXQ5NUhwVjlxenRwU1VLdFlBZXU4LUFFSURZdGRsMUhzUmswVG1QMlQ1Nm10UUlVNTg3VTdkUVplYjNfSkdaLW1pa1dubXhZLWlETXhFTll2LXg1c0V4MUY5dGhkR0ZoMzBFWnM4UnRBOVJaUjh5ZVk?oc=5",
-      "published_at": "2026-12-18T05:09:31+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UMERFMVlXR3FfVG9wcEs0MDFHbWliTDBFSWhramFzNEoyZmQzeThPRUF1M2dwWFBRcnVkNnI5MHZGM1dwSDRGaUhQdTJKbVBuZjZuWFNUM3Y4a1lrWGJsM2xKa2o1eHcwZUt6ZHYzZjJENzBPbXVtdlp3OA?oc=5",
+      "published_at": "2026-12-18T17:00:37+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-8",
-      "topic": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+      "topic": "Which AI models mimic human behavior the most? And why do they do it?",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQUklnZVRaS08xSXhEcTlCTHl5UVNmWkdSMWJVWDYwdlRySnhQekFMWmVoQUppNHYtRGlSU0V3c09pc0xkVGxZVVVmRExxMzlzOEVhRUIwc3dCR19iTWRlT21jSmVfZEpjUFZabHhsOGo4dVJtSTVsX2ozUWtYWXZJaDZ2TENXZ2hPVTFWM193U2ZEcXM5bVpiVEpQSGlJWmRrMkx3YVlZbUs1S201NllSb3MtdnFoN0hLMnJkNGc1QTJEZ1h4ZVh0T1RNdnNDdExBdkVNX002U1ZIY3ZxVGVvWUJwT09UN3FXcVlBRVhnaHZyWm1GcEVCRVNXQzV3eGdacUpCQy1SOTczeGEtQkZnNEY3ckM1R0x5d1Mw?oc=5",
-      "published_at": "2026-12-18T05:01:07+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVUwxMWJfRjF1NzBicmJJSklfTDA4SERiWEVHbUZQNTJRUFZvLTZ0SjYyTzJOQzFZWVFYNkM3MFV1RzU3NW9WQ2g4RHRnZ0o4Mk5SOXI1TmRFMzh2Q241QkE2R3RXRXZkME9aSk5NR0FfRU9jVzRqWjZqNzdqQ3R3QjU0bm9xbFpQYWpkdC13?oc=5",
+      "published_at": "2026-12-18T16:31:06+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-9",
-      "topic": "Google ignored internal safety warnings before launching AI chatbot for children",
+      "topic": "Micron slides as investors weigh AI memory boom against NAND softness and rising costs",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOWRIcDNrYXpuREhKd09vTFNleGVqVmRoUWlfel9MQ1J6aHZZVWNURkFQZG41MDFNLXdTa19WZ091Vi1UVW5pdnVpVm1PRFFnV0ZxNGxrZGx4SHBmRWpIRU9UVVFLTnVNOTBJWnp1S3otRXlPdFVoYmRjWEZEUXFzS3ZrWXBrVVQyUmp4Z1NLVFpBbF9ONHZiZ055UTgzUHhud0gySlY0dDFEUXFUWUlIRUJSTTBRU183UnptOUp5Y1ZFQWFXbVREZF85akVDWlVH?oc=5",
-      "published_at": "2026-12-18T02:56:34+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaUFCU3J4QW01STAtdV9wSkdYaUFaNkpqR2RhaElrVWlFaXBrS1F5UXV0aGZ5YTd3QWFHV1hyc3pYRGswZkhQbEFyb0xYamVfdHpuOWcxQlp3UDM2bTdVQ0VuRlQ3WXpFLXRnNlRyX2pRelRzVm8tVnRkYnp4MW00d0FPQjFuV0lCbzl0MVE0R0JTRUpGZDhmNjBIWFdlSmM3RmJORGJIS0t6dFFEd2s3eWZqdFVtR2tBQ2lxLURNOWI5RFR6aXFYcmdyUkJxTlF3R1NfenRRdTRLRTlaVXFSREhKUHlRS19rRkZCblhB?oc=5",
+      "published_at": "2026-12-18T15:57:00+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-10",
-      "topic": "KB Securities Says 2028 Memory Oversupply Fears Are Premature as AI Memory Demand Intensifies",
+      "topic": "Anthropic & OpenAI",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOeDJ2NDREMnVjYno5czJmY2dCY1JqY0pMaUpvVVZqdTl3NkdSQTNVaWEwX19KcFg0VXUxYjRBZ0xXXzVFdl9vYl9nV1FZRUlOdEs4ME5aODVRTnRBbVFPcXpaVVhjci1BNjRibHBDYVF3cnFU?oc=5",
-      "published_at": "2026-12-18T02:27:35+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUZ3UFF4ZFJELVZZYy1Ma0p5UGg1b1FtT1dDQlJCMEQzN1gyb0xGT2xwY21tQ01kcU8zcDR5dTFhR1ppbUJqdEZ5SllKeWh2eTF4dFVQTnpLUnhwMHFGTDNZOWtCYXc1VG9fVlZTT09ZZks5Z3NmN29JNk9wSE80SDN4Tk5wTDFKVEx4dlRmMnlvRFUtSkFhM09OMFphSVU0YUdnc1p2ZURzVWg3d0E?oc=5",
+      "published_at": "2026-12-18T15:00:00+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-11",
-      "topic": "Micron Q1 Revenue Jumps 366% YoY to $63.6B on AI Memory Demand, Guides Q2 Above $68B",
+      "topic": "Global Sanitation Services Launches Redesigned Website and Introduces New AI Chatbot",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNejJ3aVZqVmR3dE1TYzVpZy1sTnBkRTBXOW5fV3NLdTNGZVZFMWwtUUlCM0ZGNXd4MTFBTDNRbGtHOHpoQ01WQ2prYlZYZk03bS0tNHRVRDZSclpGSFlfT0FxSHB1QktyRmZmbDI0OTRab0tCYy16bzNVNE9LaW8ySS1GOWFsVWh0UWxoUHN3ZlpjTmx3N2o2bmFrS2ZPTThFZUZCcEdKckE5QQ?oc=5",
-      "published_at": "2026-12-18T01:57:24+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcVNaVHFHQ19oanN0QzF5dHlfVlVPMGxNVzE5TWdGaDZXVkZrcElOTGUzOGdmQVVsakVLQlFLQWpMM2QySHJFQzIzRmN4VWtZTGJPaFl3VHRYYWVrVy1UWS1KeUh0dHRLZ195RDFPLUxqRDZkTmZLNnZwN1RCM3RMN3BMWkU4eUJjNHFxNS1PX2FMMUh3TUpOM25aN3lNNkplbzl2ZVRFQzJiWl9YblhfN2twU1NOTFNxdm1udjBtLWJJbHBMSHRodmhqVHFuMS1tOVVnMjhRQWQ?oc=5",
+      "published_at": "2026-12-18T13:40:03+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-12",
-      "topic": "Micron Profit Soars 800% to Record $47.2 Billion as AI Memory Demand Fuels Growth",
+      "topic": "Brain Co. Hits US$1bn as Kleiner Perkins Backs AI Agents",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95SG1UUzhncF95NkhMenBmcHRneERuVmtGb2pCREVsa19LNHotWnc3T0VaQWtTdGpXd01vZUVBV0tfTnpQT3Nud0FzR2k1NWZLWm1CU2xnbklwSDJPQ2xWQg?oc=5",
-      "published_at": "2026-12-18T01:39:51+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXdYRk5zb1R0WjBXOHJwTlZNUWpSdWhOTGxNa0pzQWhXaXVRUHItdjNwTW11Q1pNb2FnTGc4Ry14WUIxVjdaZ2hPSG5MaGRvbkZxRXVTQVJXVlZrcmNTRmNpVndHZ0lQSkE3QjM1UDRZZkhSRGQtYktNSHBsOTZyT0JjYV9CRFF5RS1OdHRnWWFURmM0ZkQzOVlxS211cTdZ?oc=5",
+      "published_at": "2026-12-18T13:30:00+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-13",
-      "topic": "North Texas Democrat would create the Texas Department of Artificial Intelligence; files nearly a dozen AI",
+      "topic": "Chinese AI hyperscalers seek to reduce memory purchases under long",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdHp2NEhZT3NEUHVfaXE2ZFpVbzVtREdDZWwyaS1uTl84QkZqTk9aYU5fakxHejR1RjJhdGpKREJUaFV4NFNlVmlDSzYtS3UzWFZnQjBPQ0N2UmxiZWxTRGROUnVsWVVQMnZPOHowWkVSWTJsMlZINFpma0k3ZWIzR0IyVmpRZkJ1c253QzRXMHZrM1FmTlBNWGM1bnNGSFd3Qy00U0ZFZ2M3RG9jVUdrYWNFdDhMN01fbEE5cGJZQzdSSnNWNkRWSkJ1T2c4NjN0WVNBNktrMGw5WFZIZTI5TGZLS2FqQ1Fxb2o0eTA3Z01lcElvekExclg5SVpBOUVTcEVya3drSFhDMDBnekhB?oc=5",
-      "published_at": "2026-12-18T01:27:55+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPNi1icXFBMXNhRU9yTm90bzZRdzg5UDJCOV9PNjRtakhQYVVETzc4b0hyWGIySkxIV05zMURYOF9sRUdhSmJkSkN3TWdLYWl5Qno5N0swM3RVdnl4LWI1OVB3MDN4dVJYX2N4OThXZjV2bFgwaEJlNG9kYjFJVkFnS3lUMkc3ZWF4QlhWOFV4X1cwRVkyc2diNjcta1NkcDJUdWV1YXI5X2dCbFJiZGJVMUhMMTlucHBTVTlFNVlJQXU0bjRTaTQ4aXNyN1MtalhsRV9DOEVTTXJGTXFjeHY4aEg4dzBaV2EyRmtPN1F5OEVUMnVqNlNHbWtseVd2eU55X0tjRmVzOHJTY1Yza25uT25ldUxtTm1wNUU4ZVNHa3dYdU91SXpYQWdn?oc=5",
+      "published_at": "2026-12-18T12:30:00+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-14",
-      "topic": "Legislation Introduced to Ensure Extensive Safeguards Around AI Chatbot Usage in Delaware",
+      "topic": "Micron plans $25 billion AI memory chip packaging plant in New York",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRUVGRUJZQy1BY0tFOFFEd2RTdlUwcEwwdGlwWU1rTTkyTk9MUTFxNEd4NTlUejRlcEpMZi1yZU9FeDJDcE9vaHByUTQ2WFlqTVp2LVZDVUY0MlZDT2t5ZHFHTUdnY2RoTm1YNGpHamRHWUtnN3dMSTcxd3BJVDMtYlJTLVl5cmdRbHQ3SmRmclpUT0tEVGpCY0JVbU5TUEo0a3oyU3UtN2M2Rm5wTnR1Ug?oc=5",
-      "published_at": "2026-12-17T23:02:48+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lVTAxbHZvZUVLWGJubjRyTi1IeGc3VHpRUFpWNm5lcm9ReDQ1NFB2U2NQTDBMZEpLdFBiQm13c0d1bUg0LXdBWnY3MFpOdzl2TmlMSUZlcjV0cTl6TklpMXVFWFVSVzdzcTZRaHhycWNTRW1iZEhfRW1yRk4?oc=5",
+      "published_at": "2026-12-18T12:29:04+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-15",
-      "topic": "Micron sees memory shortages intensifying despite AI financing concerns",
+      "topic": "Memory shortage threatens Huawei\u2019s AI chip ambitions",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDI4eXNKS2FuTlB1TGQxVHowX1lxOVlpa2hBaXpydmFWT19pc0ozRmNpZTZQa2htVUx3VGNtcnZsM3czajhhQkZFRkFHdHcxSWNWT1JxZHdXYURWWTdNYV9adGEtZlBJT0xzYThPM1REMnFoN0hIUTdUdXFGOFEyV0Y5V1hUcEhZZUoyb0Z0OUEyZHV5ZWFrdy1rNk9VOXJJNF9ibUx2djZtbXYwQlVtTXNILW4?oc=5",
-      "published_at": "2026-12-17T22:24:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYmtJR3pqUHlFYkMzY1FKY2RxOVZXa3dXVUxEQ1VlT3VKRnU5V0FNQ3Zhc0ZHbGtOWkVWVEJxdWVyWWtYaDFERHJwYnFKcE1UdXJDUE91RTNmSi1ObTVqTlZGbmVmaUJ0OU45U044Vmp2b2tPeHlnc3ZpbzVzX2haZndOV3pwNk5iNVFrdWdCNmtVRXltcEhGLUdvcVluS1BVbTdCVENR?oc=5",
+      "published_at": "2026-12-18T11:41:39+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-16",
-      "topic": "Micron Posts Record Quarter as AI Demand Lifts Memory Sales",
+      "topic": "Delaware Lawmakers Propose AI Chatbot Safeguards",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmdPV3E5dmZlM1JNamlDRGtIc0JXZ1NNOURpeHBjYWViem94ZTdFN2toSGJrNEFDclBaOE9jUzNuVVVnQVNtNXBkRWlNM0lKS0JBVEU2LUhpU2F6NlE1eXNCODdXeGNJOHdMcHdIUkRQLWcwRl9xM1R4eU1NcERBRmwzQTRsUUo0?oc=5",
-      "published_at": "2026-12-17T21:28:08+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdDFMY3Zmdk85NmF3aVZlYTBwSHhDNjl3RlZkelotbVJfVkYtZUxPR1JGaGdsUG9BWEtxQXNEa3hGcW5FZUhQTlFEb2RTakZ3YW95cm1EMWxIX3VJS1VTUktrcnFYRGUzUjNnZ1g4WjlHNFFrT09nYnR6OV9CeEN2cFQ4RDEzTFBFSTFGYThHZDFjWFk1OFhzSHZDSzVpM1FEYnJYOUwtQWJTZ01NbVl4VUF5bkdLMy1WUkRiUmpsRFVhcjlKT3c?oc=5",
+      "published_at": "2026-12-18T11:30:00+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-17",
-      "topic": "Assembly AI Chatbot Bill Passes 55",
+      "topic": "Micron Unveils $25 Billion AI Memory Project With Wolfspeed",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lVXM1dVJlYXJvLTBKSVkwd2U0amwwYU56b2VXNHZtV3ZuYTJhWk9zdTA2Q1JPTk4xWEhZbE14S0FJVGRRaVVEc0w2WlNBTzNmOTg1bXFGNl9QUQ?oc=5",
-      "published_at": "2026-12-17T21:05:14+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0NGQlJ1dlc0aDBybTdnaUUzNDVBb2wyZkcwUGdRRGltRlBkT0RVbWpGNVdIZW81UGpYcjR6LU1BOHF3UHZHd210dkJPNzJnS2t5MElBMGtlZl9sMGpHY3FGejljNExoYWJIc0p6UjlnNUVOZ0JaOWpDZWkxTjh5MlViVUV6dkR2a2gwQ2RGUFpmdDhTSkNTT0pCMEFXWlNkRkU0VkZtbWJtVEQyYkdmY1lRMzRORkkydXc?oc=5",
+      "published_at": "2026-12-18T09:41:34+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-18",
-      "topic": "G20 calls AI 'Super Intelligence' out of respect for the US presidency",
+      "topic": "AI chatbot toys pulled by Amazon after sex talk and Epstein chat",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT1VfQTZWRy1lWVNUamtlZ3BYR1BPNFZuVmpYMm9xZUdNQnV6ZXo3b29UVDcwSGp6dnhzN1R4aUdrd3RlWFFuUVhkanlEQXM3WlZhSXV4Tkk0VUdVdXJibWRmNm14VmI5NDAxcTdSZUhFNk13UTBWZUR6X0FVcDZWVi1mQUJQcjQwY2dKZk9Jaw?oc=5",
-      "published_at": "2026-12-17T21:00:41+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUw4dlRYa1lFUEhmNEhyUk9DaWlRZ2JUdXYyZkxIb0RKMFdYYmI4RjJibzFPMEdYR2lXX3V1QS1lUEh0Ri1GWm9mNVlTdnQ4R3pCZjlpWHFGbFMtUEJTdk5scHZOWlJzY1VVZHJXNUFXRmJsQUhQTUFhZ0V4TXBzSWhkYVJhbW51?oc=5",
+      "published_at": "2026-12-18T09:09:59+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-19",
-      "topic": "VM memory tiering stretches DRAM amid cost spikes, variable AI needs",
+      "topic": "Anthropic offers $100m in grants to test AI",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTdTSHNpbkc3eFFOOGV6d0NrdVVVdm5wWHAyWHZsUlV2bXVpZnZvT05velhTRVVGODlrLTFlNkhSdXJ5bHo4c3lKQWlfWnVFSzBwcWNuZGc0M0JYZHFDZ2JaX19IR2dCdGhMU1ZHYzQ4WW1IZlFxYThLZHFCWXM3R2NYbTRwRnRkVVB3NWFDVzNxbVNiMXRaUlZJbWJJdDlwZjBwWVJTNnNJSW8?oc=5",
-      "published_at": "2026-12-17T19:06:19+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
+      "published_at": "2026-12-18T07:06:04+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-20",
-      "topic": "What do you know about what your AI chatbot knows?",
+      "topic": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZHZqRVlGWVZzUEhGVGNTT1VKQmoxdlFnb0w4Sm1zbW5hSExiNnh1VHN5MHIxMTVtOWltMUl3NkFiVEJYMnl1ZC1SdnViM2ZUZGw1SS1LLUE2d2hJaVozUV93TVFBWjE0MG9nbmtNcF9PNXpGbWp5SXhjVlNiS1JLRzB1WdIBgwFBVV95cUxNVmJoeTNoSEpWaFJJUk1XdXlJcDhIUE1pR1BfZUhldWt1aVNmOGRMN19SOERYTUZQd1RDVFNYZmp0Y1JFa0lWbEpqWEhPNEpnOWxRejFjZ0Q1RTI5dWxnVXlXYlN6RTRVT1R6ckJfTWdLYkZ1ekZMNTNybFh5TGhUcG43RQ?oc=5",
-      "published_at": "2026-12-17T18:49:13+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn?oc=5",
+      "published_at": "2026-12-18T05:01:00+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-21",
-      "topic": "OpenAI wants Washington to create a new federal AI regulator",
+      "topic": "North Texas Democrat would create the Texas Department of Artificial Intelligence; files nearly a dozen AI",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQekJJQzIyc2NzdGZCZ2xQTHVTU2ZQYVlBLW1wYmZUWXFqY3pUYUh2MGlpYnRhWXZ0Y3pQamNXQ3ZXX1NRbmp2c2I0Vno5YTRjYmZIcUoyekRSZzc2OXp0X3NRWkU3bnNoR0M4Qi1hcWFRMGFUd0xTektDUENzeWJVcHFSYUJndGdOQ1JBZllmVnFnZGMxSk9EU2cwQUxIaU9TVEFHeTFaSGV4LVhHTy05eTJyWnE1V1phWHhSei1jYml5azdlSXYxZkJhaTNQRU9QSndacmxVWkJCY1lNc3dYamZLZHRYZC1JRE9hNWlLcy12eTFkTmRr?oc=5",
-      "published_at": "2026-12-17T18:33:22+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdHp2NEhZT3NEUHVfaXE2ZFpVbzVtREdDZWwyaS1uTl84QkZqTk9aYU5fakxHejR1RjJhdGpKREJUaFV4NFNlVmlDSzYtS3UzWFZnQjBPQ0N2UmxiZWxTRGROUnVsWVVQMnZPOHowWkVSWTJsMlZINFpma0k3ZWIzR0IyVmpRZkJ1c253QzRXMHZrM1FmTlBNWGM1bnNGSFd3Qy00U0ZFZ2M3RG9jVUdrYWNFdDhMN01fbEE5cGJZQzdSSnNWNkRWSkJ1T2c4NjN0WVNBNktrMGw5WFZIZTI5TGZLS2FqQ1Fxb2o0eTA3Z01lcElvekExclg5SVpBOUVTcEVya3drSFhDMDBnekhB?oc=5",
+      "published_at": "2026-12-18T01:33:20+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-22",
@@ -198,79 +198,79 @@
       "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU2dpYWFqckZKd0lOVWkxVVhmWktGd0VqcXpybXpIbGplaEZDR2loa1gzeGpJZWxIZXZWRFVzX0dHUWw0YndxWXhWQmlqeUNURHhiYVN0dVpuZEhKa1d2Rlpra2xubGJJMWhZcTEwTEY1bXByN3FCMWUwMGFMcWJMV1BfNzYxZUhnaWl0bzFld3FEdW1TVnFJNDBRWi03R0ZBMmtyaw?oc=5",
       "published_at": "2026-12-17T17:59:00+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-23",
-      "topic": "Micron Plans $25 Billion US Plant to Package AI Memory",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU28zNFBHTFh5T2trVFU1dmNWeGE3bFQ3WUMxRlUtRDNkdHFEcTRvNHI3MGFKNUdfclhaclREc3lueUlya2I5ZExpdmluT0dVTjZkT3AtSEpUa3M4QngyX1JGcHhZQ1pZYVpDR1ZQeXo4Rjk3cEQyUlQtYXZ4N240Z2Vrc1RUMUJvREJ2TUJlSVlQbndQeWk4YmN2dw?oc=5",
-      "published_at": "2026-12-17T15:34:37+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
-    },
-    {
-      "series_number": "TREND-24",
       "topic": "China\u2019s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5",
       "published_at": "2026-12-17T13:27:00+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
-      "series_number": "TREND-25",
-      "topic": "AWS, Ramp and Cross River Move AI Beyond the Finance Chatbot",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTFJd0ZQUV9HRkRFZ1pIb09ZdVgyNVFiYjVDSjBoZk5JS2VreUV4V1FTTDktaFVENFVOSG5LYnhhNnRBMjJCM193enRtWFBQbGVZbnF0Tmg0T3YwVzhvMkNVRldFc2F0MVRqQXBNd0pOUlRMUXNTM2MxYXpITzNpZEpiN0JjQlVZUnZaZnF0VG5YNi1wSGRva3Rrbm9xc3NhLVFSYnNpbnNKdDkzWk9kMDRPQ3JJZFBF?oc=5",
-      "published_at": "2026-12-17T09:06:46+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
-    },
-    {
-      "series_number": "TREND-26",
-      "topic": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORmpXbXpybzdKb0N6RU95N0tQcnhXUHNDc3JKU196TjZmWTdTZm1GMlJLM3JLa3hfOVJUcnNEMmFBNVZuNHBTamJnWmFZRjRXNWl2NzRzNEx6ME9HMlVVallRRkdTYm9KZHViVDJtaFhIQ0E2Wkx2Zzd1cnNQOHlxNnBPcFNIRVNOTS1sWVd3?oc=5",
-      "published_at": "2026-12-17T06:00:00+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
-    },
-    {
-      "series_number": "TREND-27",
-      "topic": "AI chatbot may help with technologist onboarding",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlFjamhTcUZFM0QxX0duTXcxZmxKVXZVSklsRy1DeGN2NjNZUG5oUDBpbE5TaWVXWURKWHE2amRBS1dWLW0wN1ZEeENNNjBzMUlEZ2dqWEdTVnJmM1BScndkUEszM25JTmg0TDdJWFNxSG1WclRQR0tGOFFVdTFMcFdnc1hoczdjbUpwaGxKLWRjYkhWcGh6V3VmT0xCTmlKNENnRklBUlRpLUk0dnJtZW9Rdm1DaTQ?oc=5",
-      "published_at": "2026-12-17T03:26:28+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
-    },
-    {
-      "series_number": "TREND-28",
-      "topic": "Character.ai Chatbot Platform Cleared for Bankruptcy Sale",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0pRT19hNEFvaEpoOEpEQ0Jidm0xTnNMNXBaTm9sREdvSjI0SzVycERVVTVtS01mRXBod0J2SWdmaV9tVEpWQ1JWSDEtdktLWFpYYndSbFhWaGxXNWNuemdjTTVCTlhKN0s0ZGJ6a1I2WTBuRFNwMGlfOVA1NVRIdkxlQjZ2Q24yWU1xSmQ2LUlHeURxbTJEMXVkNjFkeEhjeF9B?oc=5",
-      "published_at": "2026-12-16T23:58:00+00:00",
-      "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
-    },
-    {
-      "series_number": "TREND-29",
+      "series_number": "TREND-24",
       "topic": "'Deepfake' among 100 new AI terms developed for BSL users",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pa1VMOU1GX1FpbFRwU21FTTgtcDlBUDBwMFkzZzIybW5TTVdpV0J2bjcxMjVqSjFQNVo5d2lnRVpOV2tQYjRDcEhWTExGNFJGWDBhT0NJQ1R0M00?oc=5",
       "published_at": "2026-12-16T06:21:05+00:00",
       "trend_score": 9,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
+    },
+    {
+      "series_number": "TREND-25",
+      "topic": "Is \u2018Skilled\u2019 AI Work Being Outsourced?",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa3JkRWNKNVlpM3I3V2JFRXVVOGxYTFFMdlhOS21ZZUJiOUtrbnBJZ3M0SDZTeVgwelE5a1pQVlJCcGJPUFlJc2J0ajF6dUpadGZHb1MwTXBfbGhRTUhEbjJTc2o2ck9Qekl6VEgtTC1OdGRHUVA3ZENNYmszQWhlZkVvU1hEVjVYeXZVWk9n?oc=5",
+      "published_at": "2026-12-18T20:44:49+00:00",
+      "trend_score": 5,
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
+    },
+    {
+      "series_number": "TREND-26",
+      "topic": "Major U.S. Retailers Pull AI Toys After Consumer Tests Yield Sex Talk and Dangerous Advice",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeXFGSGxvUlpmVXdVbVBObmlwZ2tBTGZIeXN4R1g0aERsbkhSdUxSdXBfQmpmTldkR3RUcHNaWkxxd0VWTkhqZzd6M0tKUjhrc2swa0gxRVVPM3JHYm9jdnoxV05RejViWlQ5dnExTU1LRnliNnhVRkFlVnZreWpJbXNub3gtcHRkbmhNU2xuc1M3MWpydWdxUDN0eHI0NGtDSjh2UkpxYWt2NGpsTDZOaFI4bjlMek44d1pOdnpn?oc=5",
+      "published_at": "2026-12-18T20:41:38+00:00",
+      "trend_score": 5,
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
+    },
+    {
+      "series_number": "TREND-27",
+      "topic": "Internet Governance Forum closes with call for inclusive, accountable AI",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zbXpZSGJaaC0wWlZiMVlRUGtwbkNPQUhZWGZJczh5cnVaU2lBQ3NXZEJCbHBsQlRfdFVydlZHQlBuZ082OWM3TzJreVk4enJYeHI1Q05Jbw?oc=5",
+      "published_at": "2026-12-18T20:37:08+00:00",
+      "trend_score": 5,
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
+    },
+    {
+      "series_number": "TREND-28",
+      "topic": "York Students Explore Readiness for Artificial Intelligence",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5",
+      "published_at": "2026-12-18T20:35:57+00:00",
+      "trend_score": 5,
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
+    },
+    {
+      "series_number": "TREND-29",
+      "topic": "This Year\u2019s Biggest News Stories, From Artificial Intelligence to the Iran War to America\u2019s 250th, as Told by WSJ",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5",
+      "published_at": "2026-12-18T20:04:00+00:00",
+      "trend_score": 5,
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     },
     {
       "series_number": "TREND-30",
-      "topic": "Maine lawmakers race to rein in AI before it pulls further ahead of government",
+      "topic": "States Take AI Companies to Court, Citing \u2018Threat to Humanity\u2019",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZTNQci1Pc1didWlKZDd0WHM3aTFKNHh4dGFWOXJDNGljTU1lWEpNYUdWTURJbXB4STdJWWtmRjhVZEU0SmpPSENtcW0yem1pNkJoRVBqM3d4UXozckhqYllDblg4aVEtbmlfYkVwQXJxZnhqMjVWemhTZ2UySUN6SDY0dS1YcmR3bFJPZ0ZxTEtuQ1ltb2wwNVc0TmZZOHBTLWJONmpBSHNxN1A1M3dvLTJsaV9ERF9FekE?oc=5",
-      "published_at": "2026-12-18T06:00:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU1pLLUZKa25CV3VleDVJWjAyNWdpQ3IxSFQwd3paR1Mtb2dWR19GM21yRkRTY1c0V21lQXhMTTV3bmNhTEZuZFlzUFNua3BKRzRFZU1tNmtGYlBUcmNocWdlM2JIN0JsTVNla0pUNnhXTEFRcjVqNEgxUWkzODRUX2JRLTN1T19weER1VGZua3hOeHdPenI2RlIwbnhYbDdXVmw5d2UyS19NZ180aGc?oc=5",
+      "published_at": "2026-12-18T19:52:27+00:00",
       "trend_score": 5,
-      "fetched_at": "2026-12-18T06:25:54.848515+00:00"
+      "fetched_at": "2026-12-18T20:55:30.998547+00:00"
     }
   ],
   "source_errors": []
