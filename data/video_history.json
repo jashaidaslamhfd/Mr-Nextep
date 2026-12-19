@@ -21398,5 +21398,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-19T00:59:19.682212+00:00",
+    "status": "pending",
+    "topic": "LG's next gaming monitor comes with an AI chatbot that can see your screen",
+    "title": "LG's next gaming monitor comes with an AI chatbot that can see your screen",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "db9a5f833d72b0c98e5836d755303f8d4e5ff9fe4cb3018fda0c23a0f4ef1613",
+      "a4bed0d462423dc9ce446b0d48719558ab81a7aea76245b4e1b54c77511112ea",
+      "15d0a99f58234ffc54695b25a888fe87be3f33482856f6967d416594968c8883",
+      "3b7ede7c684f012fcc6f00d36d102152681d8101a78f0c9954b8fc3c03adf20c",
+      "166e4f79c1c3ff7e95aa0dbd1c0e28f634412891b7b349299112974767046abb",
+      "4f1dd9a680252d0e3167333ec9aa8726e7ca4e6cee6d7b986caa632aa6a48f40",
+      "d45854d409ce4c215daae6eed2bc5ba1b81b4f34d561f3464ed956ab47862995",
+      "448148a88f334c789ebe831f9583575d85a141c2c1478a9e3543d2a92e8510d8"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 92
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-5",
+      "topic": "LG's next gaming monitor comes with an AI chatbot that can see your screen",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGFrS1c5bVBySnYwYm9jaGk1Y3NOQzJ5SnVxX0FDUmwzbXpQN3locGdaRFVNZlhuZno5VjIwLXFqVWRNdUUyVnI2VXlKdmJwQmxLaXlmT3ZpVzE0NjhSVHVFTnRhLTJpaXlrWlU0ODBTc1NnMDZIU01YLWs3WGlBVUFrTi1rYkowX3VtczRrREw4M1locGc?oc=5",
+      "published_at": "2026-12-18T19:08:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-19T00:56:28.693940+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "bebcdd63d4ec5d06244cafe54b9798d3fc9ab5a8f157cdbbfb8828afc7d13916",
+    "body": "Monitor watching your gameplay? Chat assistant lives on screen Built‑in vision scans every frame Identifies health, enemies, scores instantly Offers tips like a coach Reads pixels, not thoughts Creates trust through illusion It watches your screen, not you",
+    "text": "LG's next gaming monitor comes with an AI chatbot that can see your screen Monitor watching your gameplay? Chat assistant lives on screen Built‑in vision scans every frame Identifies health, enemies, scores instantly Offers tips like a coach Reads pixels, not thoughts Creates trust through illusion It watches your screen, not you"
   }
 ]

@@ -4879,5 +4879,21 @@
     "title": "Disney Picks Up Character.AI Technology as Chatbot Startup Sells Assets",
     "body": "Mickey suggests your snack choice He replies in classic Disney style Voice sounds surprisingly human Disney just bought Character.AI's brain AI predicts what characters would say Trained on millions of fan conversations Bot mimics personality, not real magic That’s why Disney feels truly listening",
     "text": "Disney Picks Up Character.AI Technology as Chatbot Startup Sells Assets Mickey suggests your snack choice He replies in classic Disney style Voice sounds surprisingly human Disney just bought Character.AI's brain AI predicts what characters would say Trained on millions of fan conversations Bot mimics personality, not real magic That’s why Disney feels truly listening"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "bebcdd63d4ec5d06244cafe54b9798d3fc9ab5a8f157cdbbfb8828afc7d13916",
+    "title": "LG's next gaming monitor comes with an AI chatbot that can see your screen",
+    "body": "Monitor watching your gameplay? Chat assistant lives on screen Built‑in vision scans every frame Identifies health, enemies, scores instantly Offers tips like a coach Reads pixels, not thoughts Creates trust through illusion It watches your screen, not you",
+    "text": "LG's next gaming monitor comes with an AI chatbot that can see your screen Monitor watching your gameplay? Chat assistant lives on screen Built‑in vision scans every frame Identifies health, enemies, scores instantly Offers tips like a coach Reads pixels, not thoughts Creates trust through illusion It watches your screen, not you"
   }
 ]
