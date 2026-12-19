@@ -21598,5 +21598,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-19T20:03:36.814748+00:00",
+    "status": "pending",
+    "topic": "Artificial Intelligence (AI) data centres are capturing much attention",
+    "title": "Artificial Intelligence (AI) data centres are capturing much attention",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "090c2cc2250faf62aa5897c0d95b65d09dea9ffb60654f268479a2d21f02e504",
+      "532486b4e8b4c9027ff7621b5ebd46836e1b7bcd8a233d0b0aaad584bd14600d",
+      "40fceff0dedef652dca669432a2806688f24cf2bdd0ff53a08cfd3803f9c139d",
+      "7f29c41f101c2c8f9364b70303212e809eb27b97fd7a57740cbac5b51d29fd07",
+      "1718b1bc9aaea506a66cb97725758f24b3e48108cd1cf43831e14e75db85fe52",
+      "e6eddfe67621ee84154af00f7182437948f7680d57335429b958f3cd8eaa02fe",
+      "20ff7c5119e476d47fa397b3ac6d27a337848732eeebbc54224dfb8ab0261bce",
+      "26aeb72dbceb767f62ce3ecaa0d9d7284b0c67aa3ba0209bb2cb5d689b0f14ac"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 92
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Artificial Intelligence (AI) data centres are capturing much attention",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEh0SklfSUlDSnphZUw1ckUzMFpmWktBSEVMNEZoUzdILUJIbkxCY1Y5QUdVZUdCN1k4bXhab21qWEVzV0t6YU9ySkRYWEs0aWR4ejRvYkw0UmR6bS0xclVjRGdDQlRaZDl4LV9EMjV4cVEyS0pfZGNmQXJQM2FVUXR2NjRpdXJSdzRxSFpwNVVZT1FLT0h6SlNFZ011SVlzZ0FHT2JJM2dXVGV3dk1vYWotQWs5U3pDY09SaFNn?oc=5",
+      "published_at": "2026-12-19T19:02:01+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-19T20:01:24.772231+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "ae27b026a4653ea3299aba65b77a764da3723ddbccf6584d4a7a7273199a7eac",
+    "body": "Server hum feels like thinking Whirr signals hidden processing Brain links noise to purpose Noise boosts perceived competence Hum quietly builds trust Idle servers still seem active Illusion stems from sound Hum tricks us into smartness",
+    "text": "Artificial Intelligence (AI) data centres are capturing much attention Server hum feels like thinking Whirr signals hidden processing Brain links noise to purpose Noise boosts perceived competence Hum quietly builds trust Idle servers still seem active Illusion stems from sound Hum tricks us into smartness"
   }
 ]
