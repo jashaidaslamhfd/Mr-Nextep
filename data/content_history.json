@@ -4959,5 +4959,21 @@
     "title": "OpenAI says researchers often can't track key decisions made by AI tools",
     "body": "AI built, decisions invisible OpenAI admits research blind spots Simple outputs hide complex layers Models predict, not explain We trust AI, even wrong Confidence based on probability only Probing tools still leave gaps Creators can't see inside AI",
     "text": "OpenAI says researchers often can't track key decisions made by AI tools AI built, decisions invisible OpenAI admits research blind spots Simple outputs hide complex layers Models predict, not explain We trust AI, even wrong Confidence based on probability only Probing tools still leave gaps Creators can't see inside AI"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "76db78c8cc84cdc457387cdd7a76ad703f79ae4355ab6a97663e984e010cd4a9",
+    "title": "Bun 1.5 ships AOT compiler; Claude Code drops 40% memory, CPU",
+    "body": "Fan screaming during AI coding CPU gauge plummets instantly Memory bar halves in seconds Running Bun's AOT compilation Code becomes native machine instructions Interpreter overhead disappears 40% resource reduction achieved Quiet fan, same powerful AI",
+    "text": "Bun 1.5 ships AOT compiler; Claude Code drops 40% memory, CPU Fan screaming during AI coding CPU gauge plummets instantly Memory bar halves in seconds Running Bun's AOT compilation Code becomes native machine instructions Interpreter overhead disappears 40% resource reduction achieved Quiet fan, same powerful AI"
   }
 ]
