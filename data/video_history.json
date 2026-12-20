@@ -21901,7 +21901,7 @@
   },
   {
     "created_at": "2026-12-20T20:27:09.414870+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Bun 1.5 ships AOT compiler; Claude Code drops 40% memory, CPU",
     "title": "Bun 1.5 ships AOT compiler; Claude Code drops 40% memory, CPU",
     "video_path": "output/mr_nextep_short.mp4",
@@ -21983,6 +21983,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "76db78c8cc84cdc457387cdd7a76ad703f79ae4355ab6a97663e984e010cd4a9",
     "body": "Fan screaming during AI coding CPU gauge plummets instantly Memory bar halves in seconds Running Bun's AOT compilation Code becomes native machine instructions Interpreter overhead disappears 40% resource reduction achieved Quiet fan, same powerful AI",
-    "text": "Bun 1.5 ships AOT compiler; Claude Code drops 40% memory, CPU Fan screaming during AI coding CPU gauge plummets instantly Memory bar halves in seconds Running Bun's AOT compilation Code becomes native machine instructions Interpreter overhead disappears 40% resource reduction achieved Quiet fan, same powerful AI"
+    "text": "Bun 1.5 ships AOT compiler; Claude Code drops 40% memory, CPU Fan screaming during AI coding CPU gauge plummets instantly Memory bar halves in seconds Running Bun's AOT compilation Code becomes native machine instructions Interpreter overhead disappears 40% resource reduction achieved Quiet fan, same powerful AI",
+    "youtube_video_id": "gWkS1bVyA0Q",
+    "url": "https://youtu.be/gWkS1bVyA0Q",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
