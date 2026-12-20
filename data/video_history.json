@@ -21698,5 +21698,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-20T00:15:53.764269+00:00",
+    "status": "pending",
+    "topic": "Boss Pressures Employees to Achieve AI Chatbot's Predictions, Freaks Out When Employees Don't Meet the Predictions",
+    "title": "Boss Pressures Employees to Achieve AI Chatbot's Predictions, Freaks Out When Employees Don't Meet the Predictions",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "756c4c0ba2a31139f95222923a82cf84ac9fd4c7d38e78c77f619103358d77e5",
+      "270854a72ac1ede377a286745ef102223475d585bca2ae05910ed4ab1c949f37",
+      "bf4fabc82bfe71c0bd030bd9fc280a50b9c7e5e4747efd15c47639d2a631d9fc",
+      "8ae5dec8db449f44064ee622735d016e074da4901d9e8417d5cf3798703c5ff7",
+      "ec4bfd9ca036e5d544c79bb9b7dbee8fa059d59884f6d2e9fdb84942c1ee9f2b",
+      "51660ee4e6d6777c7a79c2b8c4e75e31b91aa3326cd92977fe42ba7cd6b88b5e",
+      "ba56c1e8265b997f0b79e50491965e0d724704466b37d0291a4dddb1d36fcf94",
+      "a1155aa6da39c756229ae1643ea609915e72c22a03a480bcf95fd1bd8fb1a140"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-5",
+      "topic": "Boss Pressures Employees to Achieve AI Chatbot's Predictions, Freaks Out When Employees Don't Meet the Predictions",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbWhzMWEzcE90ZldjUlpBb2Voam12Qk83OFpXMVQzSDNzdnFRTmdJZXlDalp3Yy1rNlNpVEh3V3pudVNydW1RTUliSG9HR3g4WFd1STY3VDV4cmM4Y1pDMjQ1NHA2VF9mbGhMOUotU1h6XzdQUTYwVTZDcVBEMXRyZTNwMTlqWW10M1RTbzRhc3doR2lDR1VndDNZUjVNTDh2RkVPRmRMNE9NRnVDQ1lGQTR3?oc=5",
+      "published_at": "2026-12-19T18:15:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-20T00:13:28.349420+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "aff87ae8d72a7ba1620a206ed67904fa295c345da7ba0fb22b7d73fb0fbdf0c4",
+    "body": "Boss demands AI’s sales prediction Team rushes to hit target Forecast was just a guess Confidence sways our decisions Shaky data feels certain Brain treats AI like expert Managers push impossible employee goals Stress rises, AI stays mute",
+    "text": "Boss Pressures Employees to Achieve AI Chatbot's Predictions, Freaks Out When Employees Don't Meet the Predictions Boss demands AI’s sales prediction Team rushes to hit target Forecast was just a guess Confidence sways our decisions Shaky data feels certain Brain treats AI like expert Managers push impossible employee goals Stress rises, AI stays mute"
   }
 ]
