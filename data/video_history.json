@@ -21798,5 +21798,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-20T06:04:37.476106+00:00",
+    "status": "pending",
+    "topic": "OpenAI says researchers often can't track key decisions made by AI tools",
+    "title": "OpenAI says researchers often can't track key decisions made by AI tools",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "ad7fed7acf5a585e6159761fedf921bd845e45027cb214f1eb762dfa451c9fb5",
+      "42e6ad0d5c0b5450b7cbe88f8de05a2dac71d744d24dc33e579c31d00d0a3101",
+      "32d88833028056ac03ac9a28c78d941947f10b7217e19e8c12dff98ed1a0b504",
+      "d225cf7459dc1754e01fe620e99226ed838f9aab99659b317e64ac7feef91800",
+      "0f74ed809ae741234472ca714ef992aba02a5005aaebf63d54b538968aa893b4",
+      "ba7e57725e449a9cfd955296d5c594fa5952fb7cb3f40d133b4f736e800c6785",
+      "981fa94d36dbecb8609090a16a58e378c1f08995ad252118c7bdb3aae4f94e5f",
+      "df9b4d5c916f59107888b479afc2265db71055a12da80a97a94abb45af865902"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-3",
+      "topic": "OpenAI says researchers often can't track key decisions made by AI tools",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMjVKdkxRZGFHUzRvQ01zMWRFZkpPbkVsZWFaeHRGYXpZb05mSkNpcUVNTXhPS1JkeklFT3JUenNlRzN5RmFnNGNqVWVBVnloNXRFTXdJSkFGSWU4ZXdSTkVMUHF4OVpXLUdDTUpkM3hBSm1LQ1JmRDZWdmFEYlVNZTh2Zlk1SmdleXhmWXB3N2p1RGFaY2tQVC1NYWU1SnhFTno5NXR4WWowTFZtWHZ4RFVmVkxPeFpJTnZ2Z0hDUW5tYmQxb0psRjlHSGNOVVotTVI4dWtZRHlwZjVHNXI2cnlhVzI0UHVISFZXT3JvQU9HWVHSAfgBQVVfeXFMTVlQWkxnRXNFSHRodVZDRHFQM0FJY1AyenNmYlUyMEhDd1ppRk1CUi1vT0xuSVZUb0dzdmdhRkNGYVZGREpJeDk4NG1BNVIyRTdmNTJ0bXpXUmNXbHBkOG5rc0xaaWtJY1VOcF93alp4dWh4cGwyQm0teXY4blI0RWtMc0NqREw3eG1QRHcyVHlLa2RTTXB6SThFZmVrZkJTeUMxS1JqdHh2WXZIVHBmUGNkOXQ5Ml90NTg1QlRJQkV0VFJrbHRKZk9VZGhMa09OQXhoaGZrMTU5cjduYkthSV9GSVRnQmhST08ydWRsdXR6a1ZnbTYwaUU?oc=5",
+      "published_at": "2026-12-20T04:19:25+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-20T06:02:03.017751+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.267007,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "971b84a0e32f163caaad25ba37a9118d431c23abf22b73aa6276f9d96e1a4196",
+    "body": "AI built, decisions invisible OpenAI admits research blind spots Simple outputs hide complex layers Models predict, not explain We trust AI, even wrong Confidence based on probability only Probing tools still leave gaps Creators can't see inside AI",
+    "text": "OpenAI says researchers often can't track key decisions made by AI tools AI built, decisions invisible OpenAI admits research blind spots Simple outputs hide complex layers Models predict, not explain We trust AI, even wrong Confidence based on probability only Probing tools still leave gaps Creators can't see inside AI"
   }
 ]

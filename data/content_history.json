@@ -4943,5 +4943,21 @@
     "title": "Boss Pressures Employees to Achieve AI Chatbot's Predictions, Freaks Out When Employees Don't Meet the Predictions",
     "body": "Boss demands AI’s sales prediction Team rushes to hit target Forecast was just a guess Confidence sways our decisions Shaky data feels certain Brain treats AI like expert Managers push impossible employee goals Stress rises, AI stays mute",
     "text": "Boss Pressures Employees to Achieve AI Chatbot's Predictions, Freaks Out When Employees Don't Meet the Predictions Boss demands AI’s sales prediction Team rushes to hit target Forecast was just a guess Confidence sways our decisions Shaky data feels certain Brain treats AI like expert Managers push impossible employee goals Stress rises, AI stays mute"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "971b84a0e32f163caaad25ba37a9118d431c23abf22b73aa6276f9d96e1a4196",
+    "title": "OpenAI says researchers often can't track key decisions made by AI tools",
+    "body": "AI built, decisions invisible OpenAI admits research blind spots Simple outputs hide complex layers Models predict, not explain We trust AI, even wrong Confidence based on probability only Probing tools still leave gaps Creators can't see inside AI",
+    "text": "OpenAI says researchers often can't track key decisions made by AI tools AI built, decisions invisible OpenAI admits research blind spots Simple outputs hide complex layers Models predict, not explain We trust AI, even wrong Confidence based on probability only Probing tools still leave gaps Creators can't see inside AI"
   }
 ]
