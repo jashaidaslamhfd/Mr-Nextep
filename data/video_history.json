@@ -22001,7 +22001,7 @@
   },
   {
     "created_at": "2026-12-21T00:50:45.712507+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Why Amazon, Walmart, and Macy’s Are Pulling Some AI Chatbot Toys for Kids",
     "title": "Why Amazon, Walmart, and Macy’s Are Pulling Some AI Chatbot Toys for Kids",
     "video_path": "output/mr_nextep_short.mp4",
@@ -22083,6 +22083,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "a16e4fab9c4992107231c82f4bd4849a28fbfff60c7addf53591c452180a5ecd",
     "body": "Talking teddy asked my name Friendly voice, hidden recorder Parents discovered stored chats Data could be sold Kids can't differentiate bots Regulators call it violation Retailers removed chat toys Now it's just plastic",
-    "text": "Why Amazon, Walmart, and Macy’s Are Pulling Some AI Chatbot Toys for Kids Talking teddy asked my name Friendly voice, hidden recorder Parents discovered stored chats Data could be sold Kids can't differentiate bots Regulators call it violation Retailers removed chat toys Now it's just plastic"
+    "text": "Why Amazon, Walmart, and Macy’s Are Pulling Some AI Chatbot Toys for Kids Talking teddy asked my name Friendly voice, hidden recorder Parents discovered stored chats Data could be sold Kids can't differentiate bots Regulators call it violation Retailers removed chat toys Now it's just plastic",
+    "youtube_video_id": "iqW7j3FGmuE",
+    "url": "https://youtu.be/iqW7j3FGmuE",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
