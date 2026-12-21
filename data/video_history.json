@@ -21998,5 +21998,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-21T00:50:45.712507+00:00",
+    "status": "pending",
+    "topic": "Why Amazon, Walmart, and Macy’s Are Pulling Some AI Chatbot Toys for Kids",
+    "title": "Why Amazon, Walmart, and Macy’s Are Pulling Some AI Chatbot Toys for Kids",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "126ebb51f181e8732a908047dad60484482a5e59d85d2154ed65d75f004137ed",
+      "5513ef1c8ea2f251fab9567c3041a9c7c2df8c195d71c136503abc06466dc4a3",
+      "cb26d4f408ce5d17bba03a5bc29faa9b5bce4ab13b41331f25bf8d4f2d7d5ae2",
+      "d67c018f41659bb51747ffc15e26eef394d9c1346e7d73d43ffdc846546c9f97",
+      "88285e8b9cf59579be9696057112d9918698b8d0a94acddb1d5d3f8fa6099ae3",
+      "61278af7d8e6fb228ea8b43da1a5dfcbd12aff941f7940e006f6e80dba959c4e",
+      "2708a3d2a4e4b3007790f3cd1ee5c44a67504feaf631d13325b9d796265315e3",
+      "ea8f17fc7572a6f314c60608af967056567024362b8ab298597425594b380dd9"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "Why Amazon, Walmart, and Macy’s Are Pulling Some AI Chatbot Toys for Kids",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNczR5OG1UbGdNdGRtYWdheXUwM1MxVnk4SU5qcHZpeFc2dWpSTXY1SlBqRXlOTHFqbWRtb24xLUtmS3JLNktHblpsLXFIQzlwaXBaZjZpazd5RjFybEM1OXdsalg3ZkZmcnVzcGg4aklleWxtSTlreGhBaDZBYy10UXhkOVdqMFktZVE1YUVwZjFWcVgtRTVSN0prb0FhZ3VQR2h0N2VR?oc=5",
+      "published_at": "2026-12-20T16:45:58+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-21T00:48:40.690352+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "a16e4fab9c4992107231c82f4bd4849a28fbfff60c7addf53591c452180a5ecd",
+    "body": "Talking teddy asked my name Friendly voice, hidden recorder Parents discovered stored chats Data could be sold Kids can't differentiate bots Regulators call it violation Retailers removed chat toys Now it's just plastic",
+    "text": "Why Amazon, Walmart, and Macy’s Are Pulling Some AI Chatbot Toys for Kids Talking teddy asked my name Friendly voice, hidden recorder Parents discovered stored chats Data could be sold Kids can't differentiate bots Regulators call it violation Retailers removed chat toys Now it's just plastic"
   }
 ]

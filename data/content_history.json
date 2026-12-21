@@ -4975,5 +4975,21 @@
     "title": "Bun 1.5 ships AOT compiler; Claude Code drops 40% memory, CPU",
     "body": "Fan screaming during AI coding CPU gauge plummets instantly Memory bar halves in seconds Running Bun's AOT compilation Code becomes native machine instructions Interpreter overhead disappears 40% resource reduction achieved Quiet fan, same powerful AI",
     "text": "Bun 1.5 ships AOT compiler; Claude Code drops 40% memory, CPU Fan screaming during AI coding CPU gauge plummets instantly Memory bar halves in seconds Running Bun's AOT compilation Code becomes native machine instructions Interpreter overhead disappears 40% resource reduction achieved Quiet fan, same powerful AI"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "a16e4fab9c4992107231c82f4bd4849a28fbfff60c7addf53591c452180a5ecd",
+    "title": "Why Amazon, Walmart, and Macy’s Are Pulling Some AI Chatbot Toys for Kids",
+    "body": "Talking teddy asked my name Friendly voice, hidden recorder Parents discovered stored chats Data could be sold Kids can't differentiate bots Regulators call it violation Retailers removed chat toys Now it's just plastic",
+    "text": "Why Amazon, Walmart, and Macy’s Are Pulling Some AI Chatbot Toys for Kids Talking teddy asked my name Friendly voice, hidden recorder Parents discovered stored chats Data could be sold Kids can't differentiate bots Regulators call it violation Retailers removed chat toys Now it's just plastic"
   }
 ]
