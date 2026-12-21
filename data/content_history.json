@@ -5007,5 +5007,21 @@
     "title": "The AI revolution reaching inside the brain",
     "body": "AI hearing silent thoughts? Brain waves become AI whispers Training AI on neural patterns Predicting words before you say them Imagined speech creates unique spikes Deep learning decodes, not sorcery Devices turn thoughts into typed words Your mind reflected, not hijacked",
     "text": "The AI revolution reaching inside the brain AI hearing silent thoughts? Brain waves become AI whispers Training AI on neural patterns Predicting words before you say them Imagined speech creates unique spikes Deep learning decodes, not sorcery Devices turn thoughts into typed words Your mind reflected, not hijacked"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "aab42bbe5698eedd9e2bec049e512b36de5bc583a746e99eb4f4e88ec74c70f3",
+    "title": "OpenAI and Anthropic Pitch Paid Access to Unreleased AI Models",
+    "body": "Paying for invisible AI? They promise power behind contracts Scarcity makes us overvalue mystery Sealed offers boost perceived worth Unreleased models often fall short Companies lock in early adopters Fear of missing out drives sales You pay, hoping unseen wins",
+    "text": "OpenAI and Anthropic Pitch Paid Access to Unreleased AI Models Paying for invisible AI? They promise power behind contracts Scarcity makes us overvalue mystery Sealed offers boost perceived worth Unreleased models often fall short Companies lock in early adopters Fear of missing out drives sales You pay, hoping unseen wins"
   }
 ]
