@@ -4991,5 +4991,21 @@
     "title": "Why Amazon, Walmart, and Macy’s Are Pulling Some AI Chatbot Toys for Kids",
     "body": "Talking teddy asked my name Friendly voice, hidden recorder Parents discovered stored chats Data could be sold Kids can't differentiate bots Regulators call it violation Retailers removed chat toys Now it's just plastic",
     "text": "Why Amazon, Walmart, and Macy’s Are Pulling Some AI Chatbot Toys for Kids Talking teddy asked my name Friendly voice, hidden recorder Parents discovered stored chats Data could be sold Kids can't differentiate bots Regulators call it violation Retailers removed chat toys Now it's just plastic"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "2 similar past video(s) retained 48%, at or above the 30% floor",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": 0.47995,
+      "neighbours_considered": 2
+    },
+    "fingerprint": "97eddad8ae9f6fc75e659f15c042e72ea926ae00b928fc2a0878fa6114cb16b0",
+    "title": "The AI revolution reaching inside the brain",
+    "body": "AI hearing silent thoughts? Brain waves become AI whispers Training AI on neural patterns Predicting words before you say them Imagined speech creates unique spikes Deep learning decodes, not sorcery Devices turn thoughts into typed words Your mind reflected, not hijacked",
+    "text": "The AI revolution reaching inside the brain AI hearing silent thoughts? Brain waves become AI whispers Training AI on neural patterns Predicting words before you say them Imagined speech creates unique spikes Deep learning decodes, not sorcery Devices turn thoughts into typed words Your mind reflected, not hijacked"
   }
 ]

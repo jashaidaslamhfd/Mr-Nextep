@@ -22098,5 +22098,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-21T07:07:37.481644+00:00",
+    "status": "pending",
+    "topic": "The AI revolution reaching inside the brain",
+    "title": "The AI revolution reaching inside the brain",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "a600ab35c7129d96e0633bb3fc4255fe9d72919ad99625c84882ad7ea9d3b52f",
+      "42c12d265ca7dc795f44e16d960c4617c63c1d077d738d6d3ebb005b5f28b775",
+      "68beec8b4da7b8709851a68eb8786dcbe3d5034c4c39865699281defc261001b",
+      "5396452895589182711519aff36bcf1b36b74a208811aeb102690e3aee0b55bb",
+      "d4f18dfb5e27619b801a0af7577c80e17870556f427c6a175612ad928bd5279a",
+      "f70692c7244055a82d94fca02622851dab71c1205b5a1a6cd2d2ad9abd6d29fc",
+      "671b229f8f6d1c5af2691573d5c4fb7c2f58a4a5c7cfcc030020e52a1313271a",
+      "1ee0cd214265f8500bae7decd3ac58f9c5371f14eeeed06b0fc7972a997ac2d3"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "2 similar past video(s) retained 48%, at or above the 30% floor",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": 0.47995,
+      "neighbours_considered": 2
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 79
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 79
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 74
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "The AI revolution reaching inside the brain",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUU5fVFhzWDhDQVBpN2dlU2dFRG5oX1dKVHVVVHVZeXZWdVhOLXBvRTctU0dTSEVERDJDLTF4MkU5M25FTzA4QnRDVHBkY0FRRE54ejVTaERReEJpOFpmWEM4amdBbkFmTFQ5WGVNRnFPMVdKbHBzeEYyNW9TR2R1SFZyLXRGVEwyNkMxWmdXX1QtdG1XR0VTa3ZXRUZfOGtzSEVmdFhYTEN6NloybGY1WTE4M2M?oc=5",
+      "published_at": "2026-12-21T06:56:35+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-21T07:04:58.506804+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "97eddad8ae9f6fc75e659f15c042e72ea926ae00b928fc2a0878fa6114cb16b0",
+    "body": "AI hearing silent thoughts? Brain waves become AI whispers Training AI on neural patterns Predicting words before you say them Imagined speech creates unique spikes Deep learning decodes, not sorcery Devices turn thoughts into typed words Your mind reflected, not hijacked",
+    "text": "The AI revolution reaching inside the brain AI hearing silent thoughts? Brain waves become AI whispers Training AI on neural patterns Predicting words before you say them Imagined speech creates unique spikes Deep learning decodes, not sorcery Devices turn thoughts into typed words Your mind reflected, not hijacked"
   }
 ]
