@@ -22398,5 +22398,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-22T07:29:49.451095+00:00",
+    "status": "pending",
+    "topic": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+    "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "79044a76b17656089c03c7fc97f32a80ae6590e201367c392328facf34255fdf",
+      "af7213ff18d6994445cd361677991855c6681f51df254b7d84db2ae6e56de756",
+      "077e005fe181e6dbc6f1ed4088cb76ac316e222eb5fcf663bcab73db8104dcd4",
+      "a4d1b246c8d002f641556beee02b79491cf03e1bdd04a06240dda8ebb12387e1",
+      "2f83f81331a62e5516cb252ef37dbf499956854a3d346ea61fe9c43a03e33803",
+      "734647e4c082a5f0c7d57a815ae90e1b860cd4a76802948d7aeb56033ec2f54a",
+      "4f1905321749e7999c4e6141eea1191d254cd868843e4de15c420496aeb3c7e6",
+      "3e9d5bf5efbb6b9d28daf11dcdabfbb260be2836e548efabb532e26cc17bd978"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 91
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 91
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 86
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmduWUN0QjdtUG9WWmZmMHN0T3d5TlZaTnREcXFyT0h1dXNjbmZ6VEs2RGJ6dVhsek9paHk5TnpmakZfRDdPWmZVTWJ1dmZTNWNieXBQWFhlN09xblhWUHhNZ1BxdDFPalBSNXg0R2pGQVoza1MySHQ1ZEg5eVdmWFpqOUVTNlE1R2xoUDJQRW11ZHktOTQ0TGd5OEwxM3BrSWfSAacBQVVfeXFMTXVzRW8wOWowWlJBMFJsNThzVzFxUlY0cHN1MmdHcVI4UUNhMHZJSmJTNE1FbDJ4VTdWNXF0VTgwaEQzcFlRTTlQZmZ5ZEhtbEZiLXM1ZXBKX0dfZXZ1aEhpSjF6SWVPc1lEcHJoWGJvOG5CSUZ1NGMzaWtfc050MnFYRUlCekJXek1PSVAzZTRFRG9obVlXdnlkbXRYN3FvbkJHejJpcU0?oc=5",
+      "published_at": "2026-12-22T03:31:43+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-22T07:27:54.470997+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "90064aea842e71ac8d735ec245815906cf36a1fb4f86ad903ca0c1e0d8e7c6c4",
+    "body": "Claude refuses your jailbreak request Earlier it would let you in Anthropic added a hidden constitution Rules guide its moral decisions Harmful prompts get blocked instantly We trust firm AI denials Claude checks prompts against the rules AI now says no, automatically",
+    "text": "Anthropic updates Claude ‘constitution’ to curb AI misuse Claude refuses your jailbreak request Earlier it would let you in Anthropic added a hidden constitution Rules guide its moral decisions Harmful prompts get blocked instantly We trust firm AI denials Claude checks prompts against the rules AI now says no, automatically"
   }
 ]
