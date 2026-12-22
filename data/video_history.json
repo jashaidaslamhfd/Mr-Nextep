@@ -22501,7 +22501,7 @@
   },
   {
     "created_at": "2026-12-22T21:52:03.709807+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
     "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
     "video_path": "output/mr_nextep_short.mp4",
@@ -22583,6 +22583,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "91062589db86f156a6ec1cd44761b6e5bee59a9a3777a2852df64c6632ee844f",
     "body": "Boss email looks too perfect It wasn't really from them AI now writes flawless phishing Mimics your personal writing style Tested on millions across the web Predicts words that fool you Models guess next token, not intent That email could be AI",
-    "text": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities Boss email looks too perfect It wasn't really from them AI now writes flawless phishing Mimics your personal writing style Tested on millions across the web Predicts words that fool you Models guess next token, not intent That email could be AI"
+    "text": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities Boss email looks too perfect It wasn't really from them AI now writes flawless phishing Mimics your personal writing style Tested on millions across the web Predicts words that fool you Models guess next token, not intent That email could be AI",
+    "youtube_video_id": "zCA7L7Z_-o0",
+    "url": "https://youtu.be/zCA7L7Z_-o0",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
