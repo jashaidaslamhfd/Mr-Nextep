@@ -22298,5 +22298,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-22T02:59:05.396558+00:00",
+    "status": "pending",
+    "topic": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism",
+    "title": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "e0392ed84faeb707e9a007220204093f44499f1ff8f71ff351f7b7243376c89a",
+      "c49af7c3f1155cbcd855f2753bf1bcb629e78c81f133e4d0cc6d67b46c429eb3",
+      "3a834db92ec84b6a7141c52691c149284a9ec8a635388b6c0a8a671985205107",
+      "2e461b0bf767d4a5b4448ed830e014669d786054fbf1598691c95cf93bf0384c",
+      "fa33f5c4f67e944f174b769ab501df3829cbe1670c10a61f67395c7feff429c5",
+      "c871ce25eedde9b29e649560945c65c5cbef9b084e9c8a3641829b9c495bfb7a",
+      "4c627dbc6f89c214346e237451d2651e2a349d685967cd31a8637fee6cf851d1",
+      "59531192df3166523912676d6ffa013dca20d0d587a2aa34b8e68cc8f51b65e6"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSFVkN0p4VFZsX2ZDQzFVaDR2UHQ4cmxQS2RtYWZRd0hhMlZZSHlPMkdHdFZFMnhlZGZDWjJoSVhmZ2p6Ujl0czcwekJjTkRPTGw1elJjZW0xSzc0R3B3NVEwc1dJdmtoRHAzVXA4eG02RWdjU3BIMW1lVUhhNDNKSDVvb3p5TU1uV0FkZEwxeWluLWtZVmVOTE41TmpUZHVsRXpneGJUci1aRHlIQXFQTjRHSm93LWZBTFE5Yw?oc=5",
+      "published_at": "2026-12-21T19:30:44+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-22T02:55:57.256027+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "96d280a4bd9969563ab4b2079c589ad91e281b8f3ab5cf765c1e6ad074f737a8",
+    "body": "Claude got tighter, but grew bigger Anthropic released fresh, unrestricted model Critics screamed, yet performance skyrocketed Broader data fuels the boost Users trust answers, ignore hidden flaws Models guess patterns, not reality Less guardrails, faster gap-filling Restrictions actually amplified Claude's core",
+    "text": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism Claude got tighter, but grew bigger Anthropic released fresh, unrestricted model Critics screamed, yet performance skyrocketed Broader data fuels the boost Users trust answers, ignore hidden flaws Models guess patterns, not reality Less guardrails, faster gap-filling Restrictions actually amplified Claude's core"
   }
 ]
