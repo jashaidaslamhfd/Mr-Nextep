@@ -22698,5 +22698,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-23T07:04:58.363415+00:00",
+    "status": "pending",
+    "topic": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+    "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "84810d493132568395bec0cfd92a09f1f011a205c00c02a60ae8648af52d86a7",
+      "116d0e46ef28123cfa78b3dcae8b28dcf1e69aa4594b3b0df794a47422c43c07",
+      "31d44a5cdc8d1c8c565ea789e47896809980ff6eefeab9bcc0a9d7420048d763",
+      "d0d37ffb4bcce5186cceb0a60903c0e710646aea2136a942d6a4d98034fb40d6",
+      "d5f890e409cb33be1bcd967d31d8ee96effa5c3fc8f77f2a536a48a17e4b1247",
+      "98447a7b9145591cdd08e6a5797fddca4fab8ffc49e61dc085e28db4b6e32948",
+      "26b77f2dd8536d56d97843af95bf7fb5f3b489dadd0e771f49b63037edd9a48b",
+      "b57fd560b292156745132da63de658ff7c8b38bce807364a4cbc6744c4622fb8"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51c3JaUTR5azM0T0R5RDRBLU5GTk9pOU0zeGs1aHpyaU1qekxKOXNDQzVsNHF2NFRIbTFQNk1abzM4ak9keDFmTEdsR1djWmNQdVNKa21EUWtHRF82SlYwQ3hrd2hfOEtIRXZiYVU2Z09GaU54dG1tWdIBfkFVX3lxTE5tRk9lRF85VEdDQ3JsRDRGTEJrbERUTjY2UXhzN1pELUxUay1JelpmalBrQ3RFTWtXMTA1NnhNU29jbjZybjBTZzJYYVpIYWFFXy1iQnJFM29lakozNXZQM2tBSWVQZkItaGZ5Q1dnNU9RR1pabnFtVnI1QklXQQ?oc=5",
+      "published_at": "2026-12-23T04:18:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-23T07:02:12.754542+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 1,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.267007,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "0355b736817b5c44f4eaee094e437dfc1b585768e6fb56e5dc6dfd3a849d09c8",
+    "body": "AI wedding fooled the internet OpenAI called it a research demo We thought AI could feel love Humanizing AI triggers blind trust Even false AI facts feel true Stories make machines feel like friends Narratives light up reward centers Fake wedding fuels risky overconfidence",
+    "text": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say AI wedding fooled the internet OpenAI called it a research demo We thought AI could feel love Humanizing AI triggers blind trust Even false AI facts feel true Stories make machines feel like friends Narratives light up reward centers Fake wedding fuels risky overconfidence"
   }
 ]
