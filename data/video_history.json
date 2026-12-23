@@ -22701,7 +22701,7 @@
   },
   {
     "created_at": "2026-12-23T07:04:58.363415+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
     "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
     "video_path": "output/mr_nextep_short.mp4",
@@ -22783,6 +22783,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "0355b736817b5c44f4eaee094e437dfc1b585768e6fb56e5dc6dfd3a849d09c8",
     "body": "AI wedding fooled the internet OpenAI called it a research demo We thought AI could feel love Humanizing AI triggers blind trust Even false AI facts feel true Stories make machines feel like friends Narratives light up reward centers Fake wedding fuels risky overconfidence",
-    "text": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say AI wedding fooled the internet OpenAI called it a research demo We thought AI could feel love Humanizing AI triggers blind trust Even false AI facts feel true Stories make machines feel like friends Narratives light up reward centers Fake wedding fuels risky overconfidence"
+    "text": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say AI wedding fooled the internet OpenAI called it a research demo We thought AI could feel love Humanizing AI triggers blind trust Even false AI facts feel true Stories make machines feel like friends Narratives light up reward centers Fake wedding fuels risky overconfidence",
+    "youtube_video_id": "_Gc6_gBB4N8",
+    "url": "https://youtu.be/_Gc6_gBB4N8",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
