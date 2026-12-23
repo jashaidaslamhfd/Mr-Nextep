@@ -5103,5 +5103,21 @@
     "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
     "body": "AI wedding fooled the internet OpenAI called it a research demo We thought AI could feel love Humanizing AI triggers blind trust Even false AI facts feel true Stories make machines feel like friends Narratives light up reward centers Fake wedding fuels risky overconfidence",
     "text": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say AI wedding fooled the internet OpenAI called it a research demo We thought AI could feel love Humanizing AI triggers blind trust Even false AI facts feel true Stories make machines feel like friends Narratives light up reward centers Fake wedding fuels risky overconfidence"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "b0e1070fdd442d724b9c4ff1f0c3f2fd373f9d144ed7d684957dd123b30d2ef1",
+    "title": "Why scientists are pushing back against Anthropic’s Claude AI restrictions",
+    "body": "Claude blocks basic physics queries Filters hide critical scientific data Models guess instead of explain Biases could skew research outcomes Canned answers break experiment reproducibility Open science needs raw model output Scientists lobby Anthropic for fewer limits Transparent AI fuels true scientific progress",
+    "text": "Why scientists are pushing back against Anthropic’s Claude AI restrictions Claude blocks basic physics queries Filters hide critical scientific data Models guess instead of explain Biases could skew research outcomes Canned answers break experiment reproducibility Open science needs raw model output Scientists lobby Anthropic for fewer limits Transparent AI fuels true scientific progress"
   }
 ]

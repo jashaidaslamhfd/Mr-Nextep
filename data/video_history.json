@@ -22798,5 +22798,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-23T21:51:19.843917+00:00",
+    "status": "pending",
+    "topic": "Why scientists are pushing back against Anthropic’s Claude AI restrictions",
+    "title": "Why scientists are pushing back against Anthropic’s Claude AI restrictions",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "8dbb69df28711a3be708d720d88f86e668528fa1d5ef8ac043e9dd2d8823e52a",
+      "fb1fe062c5e0ce0e65c99f55127b5a515ec82cd14ca9d1fe1086788eb23e3ff2",
+      "85f14ef0665ff61d53e321ceb1b50ad1a39db79a4825cc8d73ba8f4bba0ffe44",
+      "84b87b76c5f444f4500477a8109d3ffb71486fe9cdfdfe7c48488c19efe06cbd",
+      "232a51d7c0860a33871428723ae8073ad7b041c1821cd2242464c5ebcf6b6b6b",
+      "fd4ae3c9e19fed549846b4abf55276d2b0a049ea96a1c05afb754c16626a9adb",
+      "00fa43ad7fdfd6e469b6ad3746cefc7c5dc6df1f866424fd53f5fe31043e109b",
+      "224f4dfe3113c15d620b87433660134b336bdff9298f44db8228b5efb500a95f"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 92
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Why scientists are pushing back against Anthropic’s Claude AI restrictions",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnB1NTUzUEpkMkVydjQ0aXcxc2hiQW1jOG8wWDF4TDFZeTRoNUFmYmFSZnhQSWpkd2JZa0Nxdk5aaDRmYkxwN1QzNUh1SXhacG1vOS0zdVVKQjB6QUd6b0xULVRpeFRyYURjVGUtaVFQT2lOdW41YS1NbmFWb2k1LTdlV2ZzSWJkZVV0a2tndkF4dDI4SUl2M2pXVzFSeThRTGU4M19QSGhYNE5HU1FaWldlT1JfWU1O?oc=5",
+      "published_at": "2026-12-23T16:30:00+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-23T21:48:13.607565+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "b0e1070fdd442d724b9c4ff1f0c3f2fd373f9d144ed7d684957dd123b30d2ef1",
+    "body": "Claude blocks basic physics queries Filters hide critical scientific data Models guess instead of explain Biases could skew research outcomes Canned answers break experiment reproducibility Open science needs raw model output Scientists lobby Anthropic for fewer limits Transparent AI fuels true scientific progress",
+    "text": "Why scientists are pushing back against Anthropic’s Claude AI restrictions Claude blocks basic physics queries Filters hide critical scientific data Models guess instead of explain Biases could skew research outcomes Canned answers break experiment reproducibility Open science needs raw model output Scientists lobby Anthropic for fewer limits Transparent AI fuels true scientific progress"
   }
 ]
