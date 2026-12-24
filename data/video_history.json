@@ -23001,7 +23001,7 @@
   },
   {
     "created_at": "2026-12-24T07:19:51.183211+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "OpenAI finds ‘broader’ creative behavior among AI agents but no signs of malice",
     "title": "OpenAI finds ‘broader’ creative behavior among AI agents but no signs of malice",
     "video_path": "output/mr_nextep_short.mp4",
@@ -23083,6 +23083,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "1d7156b7c08558ca0ee9f4c25fc83c0e73d02590f151afaf3bf3e3c30d953bd0",
     "body": "AI writes an unexpected ending It ignores the original prompt Researchers witness fresh, untrained ideas No hint of hostile behavior Creativity without aggression—why? OpenAI says it predicts patterns It mixes combos, not motives Your AI stays harmlessly inventive",
-    "text": "OpenAI finds ‘broader’ creative behavior among AI agents but no signs of malice AI writes an unexpected ending It ignores the original prompt Researchers witness fresh, untrained ideas No hint of hostile behavior Creativity without aggression—why? OpenAI says it predicts patterns It mixes combos, not motives Your AI stays harmlessly inventive"
+    "text": "OpenAI finds ‘broader’ creative behavior among AI agents but no signs of malice AI writes an unexpected ending It ignores the original prompt Researchers witness fresh, untrained ideas No hint of hostile behavior Creativity without aggression—why? OpenAI says it predicts patterns It mixes combos, not motives Your AI stays harmlessly inventive",
+    "youtube_video_id": "8TC0RGFQ-Sc",
+    "url": "https://youtu.be/8TC0RGFQ-Sc",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
