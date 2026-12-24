@@ -5135,5 +5135,21 @@
     "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
     "body": "New AI voice, smarter? Think again We trust it, even when wrong Confidence hides the real ability Steady tones signal competence to us Companies chase louder, sure‑sounding voices Studies say confidence beats accuracy Your AI might just be bluffing Trust the voice, not the illusion",
     "text": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users New AI voice, smarter? Think again We trust it, even when wrong Confidence hides the real ability Steady tones signal competence to us Companies chase louder, sure‑sounding voices Studies say confidence beats accuracy Your AI might just be bluffing Trust the voice, not the illusion"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "1d7156b7c08558ca0ee9f4c25fc83c0e73d02590f151afaf3bf3e3c30d953bd0",
+    "title": "OpenAI finds ‘broader’ creative behavior among AI agents but no signs of malice",
+    "body": "AI writes an unexpected ending It ignores the original prompt Researchers witness fresh, untrained ideas No hint of hostile behavior Creativity without aggression—why? OpenAI says it predicts patterns It mixes combos, not motives Your AI stays harmlessly inventive",
+    "text": "OpenAI finds ‘broader’ creative behavior among AI agents but no signs of malice AI writes an unexpected ending It ignores the original prompt Researchers witness fresh, untrained ideas No hint of hostile behavior Creativity without aggression—why? OpenAI says it predicts patterns It mixes combos, not motives Your AI stays harmlessly inventive"
   }
 ]

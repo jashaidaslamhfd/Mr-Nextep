@@ -22998,5 +22998,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-24T07:19:51.183211+00:00",
+    "status": "pending",
+    "topic": "OpenAI finds ‘broader’ creative behavior among AI agents but no signs of malice",
+    "title": "OpenAI finds ‘broader’ creative behavior among AI agents but no signs of malice",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "f4dea60ecebeee0020b48f9f5095204d6df7ea957582e86b992cdfe1d1b8fdb8",
+      "333e80b967a18e9d55b89a15e819efe4906626357fc97d63837c6a9324daf10f",
+      "4a0fad6dc1e3c285eba0ec5bf0cfe241278384609c0d5a4eae7ce28e1a497b50",
+      "ca8f7c998a9a129cd6204c45012fd836a8691d4c323d1a81f117625cc44694dc",
+      "b497e7fe9fb8855f1a74ebf00b8f57dce8a4cb0a25a6a0c04333e0ab25fc2383",
+      "3fb94bb0cf3ae4af318fe3a78e890dc76029c225b4af08b674cafcdcbc3582f1",
+      "a7d2157dbcd0212a8bb2201835beb2a49b876c6a39203ea15ece81ddc255c38a",
+      "0d1bebc5ca985eff4ac0eee746541b4370b2c0550fb8181f4cacd19be5099e9e"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "OpenAI finds ‘broader’ creative behavior among AI agents but no signs of malice",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaE5qajJEcENEWGs1OC1Ydm1Fc0JnWFpQSmg2VUJsQVQtZkxZZUF0OXdUbkFNakQ5RW1RNERSX05fMm1CRE50S21YdEctcHo0RXV0WnpjdWVwOGszMExJZXBMVjFYOTdWTERScE1qSmNVYkRRakg1NDZTSFFtUnlJRTNOcHVlZHFnUDA5OXhpNkdsNmNpM2Fqb25zMnI0UFVTUk5yRWkxVURNTThjOWtj?oc=5",
+      "published_at": "2026-12-24T04:08:17+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-24T07:16:42.007255+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "1d7156b7c08558ca0ee9f4c25fc83c0e73d02590f151afaf3bf3e3c30d953bd0",
+    "body": "AI writes an unexpected ending It ignores the original prompt Researchers witness fresh, untrained ideas No hint of hostile behavior Creativity without aggression—why? OpenAI says it predicts patterns It mixes combos, not motives Your AI stays harmlessly inventive",
+    "text": "OpenAI finds ‘broader’ creative behavior among AI agents but no signs of malice AI writes an unexpected ending It ignores the original prompt Researchers witness fresh, untrained ideas No hint of hostile behavior Creativity without aggression—why? OpenAI says it predicts patterns It mixes combos, not motives Your AI stays harmlessly inventive"
   }
 ]
