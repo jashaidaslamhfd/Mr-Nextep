@@ -5183,5 +5183,21 @@
     "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
     "body": "AI ETFs aren’t just code This fund actually stores memories Backing brain‑like chip makers Chips rewire synapses, not software Hardware outpaces hype now Growth expected by 2027 $5k could double quickly Your portfolio remembers tomorrow",
     "text": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027. AI ETFs aren’t just code This fund actually stores memories Backing brain‑like chip makers Chips rewire synapses, not software Hardware outpaces hype now Growth expected by 2027 $5k could double quickly Your portfolio remembers tomorrow"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "f07c4981c06090ff9897d1cb3954fb488ceaf28aca845d388fc2edbb21c81b76",
+    "title": "Should you trust medical advice from an AI chatbot?",
+    "body": "Chatbot instantly prescribes ibuprofen AI gives quick medical advice Confidence feels oddly reassuring But it has no credentials Confidence hijacks our trust system It predicts authoritative sounding words We trust, even when wrong Next symptom still gets confident reply",
+    "text": "Should you trust medical advice from an AI chatbot? Chatbot instantly prescribes ibuprofen AI gives quick medical advice Confidence feels oddly reassuring But it has no credentials Confidence hijacks our trust system It predicts authoritative sounding words We trust, even when wrong Next symptom still gets confident reply"
   }
 ]
