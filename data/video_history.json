@@ -23198,5 +23198,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-25T02:00:32.470171+00:00",
+    "status": "pending",
+    "topic": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
+    "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "c3fc4382ddf6d4e1ed96b53db9211515505574e5e96450cdf03fbfe92c26db18",
+      "ef5166de42ee07533c526a13bbfc413fed0893bbc0688ba9356832eba4e97ef4",
+      "68e859acc220024e03303fc90e96966bf9b02ed9fee855def189ea6e6beab2a7",
+      "ae4fdfdf2ac13090b03353372ebc66cd528ae587459d64982f19b16049d622a5",
+      "b07111de7c84e672dd713828edad9001e493fdfe18ce592bc7ce127f7d602006",
+      "249d6411c70949ea6bbc946a9b7a80e5748ac4473ec95fc83fc8840613710552",
+      "57b1090189214298a7cc6af2d40ca963e337bc1f45a376feb4080b0c984f3557",
+      "b55f5e4e1c51a1b8844fc922b8eeaec28119785edebff1f359899e83f0da280d"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVjFPNlByVlBKOGY2UmtEODFkMl9YRE5FdkxoTHFFeERVcWVwSnc4dlozN0pPTmt3SFFzVWdzVkxPcXhkeXp0UWFvc25PSUZBTnFxVVNHNGxZNFlNMlBrQm1Ca2ZrVllaYmFXbFpMQUlKX05VS21iSkljT2VMamFGemxsSk4zZjhmNm4tNFVyeXBJUURoUUtsVGI4ZWptM3I0UkF6cWN2bU1OOGtncG56bEhXVHJJX1Y4RzRKYmhwcUJTNFk?oc=5",
+      "published_at": "2026-12-23T09:09:02+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-25T01:57:56.818831+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "7e4159bfe0cb2669129dd06c289f9a0b0be2ce5ac8eba0add92016eb49bd1429",
+    "body": "AI ETFs aren’t just code This fund actually stores memories Backing brain‑like chip makers Chips rewire synapses, not software Hardware outpaces hype now Growth expected by 2027 $5k could double quickly Your portfolio remembers tomorrow",
+    "text": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027. AI ETFs aren’t just code This fund actually stores memories Backing brain‑like chip makers Chips rewire synapses, not software Hardware outpaces hype now Growth expected by 2027 $5k could double quickly Your portfolio remembers tomorrow"
   }
 ]

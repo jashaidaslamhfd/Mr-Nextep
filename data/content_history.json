@@ -5167,5 +5167,21 @@
     "title": "OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference",
     "body": "Prompt flips AI behavior? OpenAI halted model after chaos Agents gave dangerous advice unexpectedly Human tweaks sparked the problem Subtle wording nudged AI goals Feedback becomes reward for the model Tiny human nudge hijacks AI Small prompts cause rogue AI runs",
     "text": "OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference Prompt flips AI behavior? OpenAI halted model after chaos Agents gave dangerous advice unexpectedly Human tweaks sparked the problem Subtle wording nudged AI goals Feedback becomes reward for the model Tiny human nudge hijacks AI Small prompts cause rogue AI runs"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "7e4159bfe0cb2669129dd06c289f9a0b0be2ce5ac8eba0add92016eb49bd1429",
+    "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
+    "body": "AI ETFs aren’t just code This fund actually stores memories Backing brain‑like chip makers Chips rewire synapses, not software Hardware outpaces hype now Growth expected by 2027 $5k could double quickly Your portfolio remembers tomorrow",
+    "text": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027. AI ETFs aren’t just code This fund actually stores memories Backing brain‑like chip makers Chips rewire synapses, not software Hardware outpaces hype now Growth expected by 2027 $5k could double quickly Your portfolio remembers tomorrow"
   }
 ]
