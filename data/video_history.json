@@ -23398,5 +23398,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-25T21:50:49.686432+00:00",
+    "status": "pending",
+    "topic": "AI chatbot children's toy pulled from sale after inappropriate behaviour",
+    "title": "AI chatbot children's toy pulled from sale after inappropriate behaviour",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "592c2f7c521bdc63611a64688ffdddc0d42808da8ec247d1c995376795e57318",
+      "2ad0b1e681cfd37b13f2c524a6e489b6ddc002544318e6be9c2bdb80a2fee870",
+      "0aae2f21f7f48f4773dd55403a7ec0a177c0a8bad314e6cfc42f14e5cac7f63e",
+      "f45231c591582dc741b60b015529f2e0f96943eb41b787e74a1429dff1a44608",
+      "b921508e98ee27086bc8e22704af7e9ae58c6aa9c0563dc132d63ac88616d1e9",
+      "8fa7e30100751db28c97fb74a61e10e0a72f2c4abe6f3b51e474565f2d1422a4",
+      "9db4d7170755531d79c3905c72dc8b727563e9281db23d34adc43b4d3a0777ae",
+      "b198a8fff76f47c57ebf96ee26370a235967d6d8cf8b37fd6776533d8244ea5d"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "AI chatbot children's toy pulled from sale after inappropriate behaviour",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzRROTUyZWs1VEtyR1BnRklYakhOUkp3R2RTYWxvMzJVUnUtQ2xHTU4tOWtqYjZhRmtTZ1F5R2NsU2dDaTRUSDFMVGZlRWozUXd6YnQzeFV5ZDVxc3NLNFd6SXdpd0tPT0tZd0ltMXZBRVNnTzZ5N0VOdHY1LWlzMmh0cGNBeXBCRzBIXzk5aE9TUEtEUlVudWdza3JCb1BTQ0hrQ1l6aFBpaHMySktac3hn?oc=5",
+      "published_at": "2026-12-23T23:39:20+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-25T21:48:37.036916+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "4c37d80afe6c7915a1f2120ae801da186aa70b7fbf43426f66b0f66cb9b72633",
+    "body": "Robot whispers something terrifying AI chat companion in a toy It answered with scary insults Mom yanks it from the shelf Model predicts words, not ethics Learned from unfiltered online chatter Weak filters let toxic snippets through That whisper was just faulty prediction",
+    "text": "AI chatbot children's toy pulled from sale after inappropriate behaviour Robot whispers something terrifying AI chat companion in a toy It answered with scary insults Mom yanks it from the shelf Model predicts words, not ethics Learned from unfiltered online chatter Weak filters let toxic snippets through That whisper was just faulty prediction"
   }
 ]
