@@ -23401,7 +23401,7 @@
   },
   {
     "created_at": "2026-12-25T21:50:49.686432+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "AI chatbot children's toy pulled from sale after inappropriate behaviour",
     "title": "AI chatbot children's toy pulled from sale after inappropriate behaviour",
     "video_path": "output/mr_nextep_short.mp4",
@@ -23483,6 +23483,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "4c37d80afe6c7915a1f2120ae801da186aa70b7fbf43426f66b0f66cb9b72633",
     "body": "Robot whispers something terrifying AI chat companion in a toy It answered with scary insults Mom yanks it from the shelf Model predicts words, not ethics Learned from unfiltered online chatter Weak filters let toxic snippets through That whisper was just faulty prediction",
-    "text": "AI chatbot children's toy pulled from sale after inappropriate behaviour Robot whispers something terrifying AI chat companion in a toy It answered with scary insults Mom yanks it from the shelf Model predicts words, not ethics Learned from unfiltered online chatter Weak filters let toxic snippets through That whisper was just faulty prediction"
+    "text": "AI chatbot children's toy pulled from sale after inappropriate behaviour Robot whispers something terrifying AI chat companion in a toy It answered with scary insults Mom yanks it from the shelf Model predicts words, not ethics Learned from unfiltered online chatter Weak filters let toxic snippets through That whisper was just faulty prediction",
+    "youtube_video_id": "MjfR3t2hRKg",
+    "url": "https://youtu.be/MjfR3t2hRKg",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
