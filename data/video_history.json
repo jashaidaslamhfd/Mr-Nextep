@@ -23301,7 +23301,7 @@
   },
   {
     "created_at": "2026-12-25T07:36:46.343458+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Should you trust medical advice from an AI chatbot?",
     "title": "Should you trust medical advice from an AI chatbot?",
     "video_path": "output/mr_nextep_short.mp4",
@@ -23383,6 +23383,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "f07c4981c06090ff9897d1cb3954fb488ceaf28aca845d388fc2edbb21c81b76",
     "body": "Chatbot instantly prescribes ibuprofen AI gives quick medical advice Confidence feels oddly reassuring But it has no credentials Confidence hijacks our trust system It predicts authoritative sounding words We trust, even when wrong Next symptom still gets confident reply",
-    "text": "Should you trust medical advice from an AI chatbot? Chatbot instantly prescribes ibuprofen AI gives quick medical advice Confidence feels oddly reassuring But it has no credentials Confidence hijacks our trust system It predicts authoritative sounding words We trust, even when wrong Next symptom still gets confident reply"
+    "text": "Should you trust medical advice from an AI chatbot? Chatbot instantly prescribes ibuprofen AI gives quick medical advice Confidence feels oddly reassuring But it has no credentials Confidence hijacks our trust system It predicts authoritative sounding words We trust, even when wrong Next symptom still gets confident reply",
+    "youtube_video_id": "SEBke4QtxS0",
+    "url": "https://youtu.be/SEBke4QtxS0",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
