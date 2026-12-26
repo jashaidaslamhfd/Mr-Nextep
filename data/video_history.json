@@ -23698,5 +23698,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-26T20:40:38.844510+00:00",
+    "status": "pending",
+    "topic": "Memory Will Lead AI In 2027",
+    "title": "Memory Will Lead AI In 2027",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "bdeb88c0697e2917394a54c74f052060e2b1d8ed126cace52ce9b8d928b9ec10",
+      "c414f6b91715e05f93b8dc0e5244fbeb7fd1214a0b06dc930242583570efea9d",
+      "623f5fd7d2d74b837441561d74426a04f0f1afa25c688413f9ee94918b9bb264",
+      "4d88388bd71bdc54e0d683eb68a294bbf05d7bdad1af7ff75874c958264acdd4",
+      "404c7684d24a3d9cc1f9d16d1f29ca88fb7f9c7be73a8015e27905ded2fc655a",
+      "ff73b612e46e55a42cacffdcd079ec5bf6db3963d87cec694e17f1726d5326c8",
+      "7de341bea34d7376cc319926092dbe815dc4cd3e9fae5a63117d6f35c72783d4",
+      "d98f7a85a9a617d5cb41454a57a560e45117ee1a76a2732d4f84f901f59f7ebe"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 79
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 79
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 74
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "Memory Will Lead AI In 2027",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdWtnRFE1TEUwaXh4T0hYanNtcVB6V2JtNVBHMVJCeWFRWm82T2wzMzdwT3Bua3BqX0xraVU4SmpWR3h1OUFfR2FwU1Z3eG9pTXFkT0hEVWpORXdOVUNWQTN6ck9FTjdCb0J2RExJbElyYTY2NzZPVU1yY3huYmpXaTNYWXpDdS1URk9MWlFlbFU1ZFZNUGxXS05GUUVOZkIyZnc?oc=5",
+      "published_at": "2026-12-26T10:33:18+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-26T20:37:45.308586+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "5f218c76cc64ab2c0ddccd9ce2e421dfec0b87cc67092b0a91e79b4074530fbd",
+    "body": "Phone mentions your dog unexpectedly AI recalling past conversation No human brain involved It stores tiny memory snapshots Snapshots guide next-word prediction 2027 adds episodic replay AI pulls past details instantly Feels like real memory",
+    "text": "Memory Will Lead AI In 2027 Phone mentions your dog unexpectedly AI recalling past conversation No human brain involved It stores tiny memory snapshots Snapshots guide next-word prediction 2027 adds episodic replay AI pulls past details instantly Feels like real memory"
   }
 ]
