@@ -5231,5 +5231,21 @@
     "title": "Korean Utilities Cash In as AI Memory Crunch Turns Scrap PCs Into Assets",
     "body": "Junk PCs suddenly worth thousands Korean utilities start buying old computers They strip out memory chips AI needs massive VRAM to learn New AI models exceed hardware limits Power grids turn e-waste into profit Memory chips become AI’s new gold Your old laptop could earn cash",
     "text": "Korean Utilities Cash In as AI Memory Crunch Turns Scrap PCs Into Assets Junk PCs suddenly worth thousands Korean utilities start buying old computers They strip out memory chips AI needs massive VRAM to learn New AI models exceed hardware limits Power grids turn e-waste into profit Memory chips become AI’s new gold Your old laptop could earn cash"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "5d98e43972d5c917d7a0e5db194f4b1fc697d61b371f406b2594c23ddeb07f75",
+    "title": "ChatGPT, Gemini, and Claude.. an artificial intelligence trio dominating the digital landscape",
+    "body": "Gemini beats ChatGPT at basics Three chat AIs dominate online All sound overly confident Confidence comes from probabilities We trust wrong answers Models predict next word Confidence is a mirage Gemini can outshine ChatGPT",
+    "text": "ChatGPT, Gemini, and Claude.. an artificial intelligence trio dominating the digital landscape Gemini beats ChatGPT at basics Three chat AIs dominate online All sound overly confident Confidence comes from probabilities We trust wrong answers Models predict next word Confidence is a mirage Gemini can outshine ChatGPT"
   }
 ]

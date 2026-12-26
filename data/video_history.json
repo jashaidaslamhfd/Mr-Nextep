@@ -23598,5 +23598,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-26T07:10:58.269667+00:00",
+    "status": "pending",
+    "topic": "ChatGPT, Gemini, and Claude.. an artificial intelligence trio dominating the digital landscape",
+    "title": "ChatGPT, Gemini, and Claude.. an artificial intelligence trio dominating the digital landscape",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "b4dbb6b402e187ea45fe715e87e7bc779c9b3917bf87805c8afddc926d76b277",
+      "2d658af5cb6150fca7bbb375d78a134b1a466743e0e82630b6f02794181306a7",
+      "23c576917792da28f8f379160614465ee6150dd3c6253189c4fadec056038d11",
+      "356d39359e74aea662f836492823915d15d22b1a342f6554cf2cd7ef1d3c4756",
+      "0aed3d2c7bfaf288d658996f301f454afdfc612b0345a663f223298f6c206ff2",
+      "ed87a7f5da36fde79ea8cbd7364b29c11bd429dfec7bbbae47d474efa3b23907",
+      "bc8efdc7764087621c4a5a9e1dea1cc9c4ac5dea0bbc71818465f1138c8cea75",
+      "016894b149bb0ed9ce1e64ed5b6e14522972692ce1ac131b3eb2dd090899f140"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "ChatGPT, Gemini, and Claude.. an artificial intelligence trio dominating the digital landscape",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLTlZU2VvU0plcW9rN2RMcHZITzJnUWJ0NWRfV1FfTTdWMG9oTGtWSV94QnJfd01ERjVrOUlQV0FrUmR3OHM3YmhNV2J4cjFVUzZhYms5eEZqdHByOUpFblVPQXVyQ0lNcDM4SmNfWGY1TFV0ZEZrWmlmVVRyNHZMdm40WkhHNklBTkVtRU1jNHp1NlJvZ0h6aVpSZ0Z5YXJsemVDYUp4eHV5aGlrajhXVkZuNmNZRUppVlhPT0hXMnkyclRBTlJpRFJxVTctX21zVVhRdzRid2dmWGtKSER0bVVXQy1yZ0NtVFRLc0JB?oc=5",
+      "published_at": "2026-12-26T05:08:52+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-26T07:08:25.910478+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "5d98e43972d5c917d7a0e5db194f4b1fc697d61b371f406b2594c23ddeb07f75",
+    "body": "Gemini beats ChatGPT at basics Three chat AIs dominate online All sound overly confident Confidence comes from probabilities We trust wrong answers Models predict next word Confidence is a mirage Gemini can outshine ChatGPT",
+    "text": "ChatGPT, Gemini, and Claude.. an artificial intelligence trio dominating the digital landscape Gemini beats ChatGPT at basics Three chat AIs dominate online All sound overly confident Confidence comes from probabilities We trust wrong answers Models predict next word Confidence is a mirage Gemini can outshine ChatGPT"
   }
 ]
