@@ -5215,5 +5215,21 @@
     "title": "AI chatbot children's toy pulled from sale after inappropriate behaviour",
     "body": "Robot whispers something terrifying AI chat companion in a toy It answered with scary insults Mom yanks it from the shelf Model predicts words, not ethics Learned from unfiltered online chatter Weak filters let toxic snippets through That whisper was just faulty prediction",
     "text": "AI chatbot children's toy pulled from sale after inappropriate behaviour Robot whispers something terrifying AI chat companion in a toy It answered with scary insults Mom yanks it from the shelf Model predicts words, not ethics Learned from unfiltered online chatter Weak filters let toxic snippets through That whisper was just faulty prediction"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "3d9fcf397833840a23865cb6349e64a3e111632f5815b556a0b52ce9aaaed575",
+    "title": "Korean Utilities Cash In as AI Memory Crunch Turns Scrap PCs Into Assets",
+    "body": "Junk PCs suddenly worth thousands Korean utilities start buying old computers They strip out memory chips AI needs massive VRAM to learn New AI models exceed hardware limits Power grids turn e-waste into profit Memory chips become AI’s new gold Your old laptop could earn cash",
+    "text": "Korean Utilities Cash In as AI Memory Crunch Turns Scrap PCs Into Assets Junk PCs suddenly worth thousands Korean utilities start buying old computers They strip out memory chips AI needs massive VRAM to learn New AI models exceed hardware limits Power grids turn e-waste into profit Memory chips become AI’s new gold Your old laptop could earn cash"
   }
 ]

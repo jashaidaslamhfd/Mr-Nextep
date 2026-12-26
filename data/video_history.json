@@ -23498,5 +23498,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-26T01:55:36.732593+00:00",
+    "status": "pending",
+    "topic": "Korean Utilities Cash In as AI Memory Crunch Turns Scrap PCs Into Assets",
+    "title": "Korean Utilities Cash In as AI Memory Crunch Turns Scrap PCs Into Assets",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "11b1f50510a3c9bae96ae5384d6514fbc8f9082107537035ee05da49f29b2f78",
+      "9906794fa45838174bfc23b8263261debd287694227f85cf6a23de3115808009",
+      "81be57a56467d3a26f1de6c3d3110b8c553d4579112be2cbc0a17ad8152e9171",
+      "20a26cb5f69dd286be2b9410589879e9ba5a08c10af4789cc0287e51f03e8d8a",
+      "766f96ad817c666478f904b6a0561771c35b0ab47e9d866c60d1a331c16827f0",
+      "6aae14b53c084a6907396c807d354b0c8d6f645595092346f721b6a947c59739",
+      "b995565a938925e91c01ee436fbc8ab10a96d1bc72dd9253b245ad6a54b6b421",
+      "f0ecf53f61a92131076e223669b16812a082e9070056909963a3dca28be14a51"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-4",
+      "topic": "Korean Utilities Cash In as AI Memory Crunch Turns Scrap PCs Into Assets",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OOXJYanNrTll4aXRyaUtEYlNwR3FncVhVVWF3S0E2WjdqYWt6X3dleXNqWWR0RVZPdjFwZWVvX1BqQkxzcnBjSkVhTTRzeVBoME9RWnIxT0Jna0JuODZINDQ5UTlUNE13S0RJcGFoSENmc2NSTUE?oc=5",
+      "published_at": "2026-12-25T21:25:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-26T01:53:06.936194+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "3d9fcf397833840a23865cb6349e64a3e111632f5815b556a0b52ce9aaaed575",
+    "body": "Junk PCs suddenly worth thousands Korean utilities start buying old computers They strip out memory chips AI needs massive VRAM to learn New AI models exceed hardware limits Power grids turn e-waste into profit Memory chips become AI’s new gold Your old laptop could earn cash",
+    "text": "Korean Utilities Cash In as AI Memory Crunch Turns Scrap PCs Into Assets Junk PCs suddenly worth thousands Korean utilities start buying old computers They strip out memory chips AI needs massive VRAM to learn New AI models exceed hardware limits Power grids turn e-waste into profit Memory chips become AI’s new gold Your old laptop could earn cash"
   }
 ]
