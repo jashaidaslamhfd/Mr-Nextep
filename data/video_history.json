@@ -23601,7 +23601,7 @@
   },
   {
     "created_at": "2026-12-26T07:10:58.269667+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "ChatGPT, Gemini, and Claude.. an artificial intelligence trio dominating the digital landscape",
     "title": "ChatGPT, Gemini, and Claude.. an artificial intelligence trio dominating the digital landscape",
     "video_path": "output/mr_nextep_short.mp4",
@@ -23683,6 +23683,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "5d98e43972d5c917d7a0e5db194f4b1fc697d61b371f406b2594c23ddeb07f75",
     "body": "Gemini beats ChatGPT at basics Three chat AIs dominate online All sound overly confident Confidence comes from probabilities We trust wrong answers Models predict next word Confidence is a mirage Gemini can outshine ChatGPT",
-    "text": "ChatGPT, Gemini, and Claude.. an artificial intelligence trio dominating the digital landscape Gemini beats ChatGPT at basics Three chat AIs dominate online All sound overly confident Confidence comes from probabilities We trust wrong answers Models predict next word Confidence is a mirage Gemini can outshine ChatGPT"
+    "text": "ChatGPT, Gemini, and Claude.. an artificial intelligence trio dominating the digital landscape Gemini beats ChatGPT at basics Three chat AIs dominate online All sound overly confident Confidence comes from probabilities We trust wrong answers Models predict next word Confidence is a mirage Gemini can outshine ChatGPT",
+    "youtube_video_id": "-arOrf-3RVs",
+    "url": "https://youtu.be/-arOrf-3RVs",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
