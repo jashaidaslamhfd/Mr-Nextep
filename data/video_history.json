@@ -23898,5 +23898,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-27T07:02:07.587180+00:00",
+    "status": "pending",
+    "topic": "LARS Cuts AI Training Memory on Small Devices",
+    "title": "LARS Cuts AI Training Memory on Small Devices",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "7b0179a9abe2355a62c54e735f7d53ee57667739a88c41ee214f9aaae7fe167e",
+      "c0615fbeeeff2bdc22ee02ffca972076fbfc7bdf6fa9cae2c212ffcc5cb73754",
+      "8f4bc486831b0d6566564ffb03b4fd94214f8c41dfe21f96819575cb46ae0bdf",
+      "27704ca772f34326d56b04273c4aecde2cbcf91e2a8378f8261d92b6228ad5d4",
+      "65bd95cf7dcf445989680edf4b5f9f093829f45905acd650ceee9d1237af4c19",
+      "57b9c4244b806f777d832ebf965e7ee73edd6313d217caa27d76189f5294b041",
+      "2b183f5f3087cb3654359e5624c1f074b74597de9a5c32277390fe0ace5bcfbc",
+      "f267ce6502a5ce9a5aad43feb494e8e87a32541375c872315855bf6e39cf5a4c"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 91
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 91
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 86
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "LARS Cuts AI Training Memory on Small Devices",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeGZuSTFsQk5RMHMyV3lfeE1NTEtPR19NUkttYjdqYzRzZzdhZmZFZERGX2JpSF9CSUcyWGt2SWNGNlc0aUNNVDdlVjZ3NGduZ2VfampzYUZ6YW5qSXhGekdfWnJkRUMxbFJ5N3d0b1NaU2tmTVQyLXJGZnBGOGJrZktB?oc=5",
+      "published_at": "2026-12-27T06:00:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-27T06:59:56.585359+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.267007,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "670c90064493a0426e99f3cbee66abf50712b74b576031413a39d95568c40026",
+    "body": "Phone learning GPT? Impossible? LARS trims gradient memory load Models now fit in RAM Each layer gets its own rate Training stays stable, no overflow Standard training would crash fast AI learning mimics brain efficiency Your phone can train itself",
+    "text": "LARS Cuts AI Training Memory on Small Devices Phone learning GPT? Impossible? LARS trims gradient memory load Models now fit in RAM Each layer gets its own rate Training stays stable, no overflow Standard training would crash fast AI learning mimics brain efficiency Your phone can train itself"
   }
 ]
