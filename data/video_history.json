@@ -23998,5 +23998,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-27T21:16:29.121875+00:00",
+    "status": "pending",
+    "topic": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
+    "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "86d0ef99ed1905e3051e5fcbad95117dfcd6c9db915889dd06439b951ec8e228",
+      "ce6a9e8020108c1c7aa60515ff4a695349abbfd40b41b6fd8439496fc3ff403c",
+      "9eb76a9e9584953fa74d358b81e1c53a05474dde7fb3b4ce45d4355c5fddd25f",
+      "1d2cd94cc3b5339d315e41569537afdb0467c3da0c3d9863ba64ec69c158aade",
+      "65fc74e1e77c618ab40e56632589c332d97ace5b4357189086dde47e15c8420d",
+      "edda6009e3f5746064c1367d27bd444ccb3b70c359185326e013cf349964f66e",
+      "3eef0a06f49e48bada4d7e318bc4fc37f2165a0afd5392cc1f48045e69f6f052",
+      "d3ef91887f50273fe1d8d82e665ccfba79784ab4a740362b7f1ebe7fb155677c"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "general_science",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN05mUFdPSlM5ME1CNG1aLVAwdjhnWDNPY2l2RUFmTi1QQmp5ekRaeFJ3NkhOYzdrX2R3YXlpaFh3ZWVVWFlpNVNMWFZJUS1xQ1gzakJoU2lOWlpaOS1wSWRSVXN6a3hOeWtxMWRycHlYV2tBeER2bXNnTEJzT2FmaU9IS1FQQzlqQzlINTVsdVdiaEVOMDNtSHQ0QmJIbmwySFd0SXpPemxXeFBSZGJV?oc=5",
+      "published_at": "2026-12-27T19:34:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-27T21:14:14.358720+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 1,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.269002,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "4f83a977ec40a5ababa59e38275f1d770afd204fa28c5964d04481b2e7be65e0",
+    "body": "Gemini refuses my secret message Google bans crypto work on Gemini Anthropic, OpenAI also restrict encryption Why hide encryption from AI still? Fear AI could crack our keys Training on crypto shows risky patterns Limiting exposure protects users—for now Your secret stays safe from Gemini",
+    "text": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI Gemini refuses my secret message Google bans crypto work on Gemini Anthropic, OpenAI also restrict encryption Why hide encryption from AI still? Fear AI could crack our keys Training on crypto shows risky patterns Limiting exposure protects users—for now Your secret stays safe from Gemini"
   }
 ]
