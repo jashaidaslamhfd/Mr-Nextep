@@ -23801,7 +23801,7 @@
   },
   {
     "created_at": "2026-12-27T01:06:58.294447+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Claude Reportedly Removed Protein Data From Biology AI Model",
     "title": "Claude Reportedly Removed Protein Data From Biology AI Model",
     "video_path": "output/mr_nextep_short.mp4",
@@ -23883,6 +23883,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "8225c4fab13f3c06028dda0132c3de5af053cca6040fe2a4961a85e0f4535910",
     "body": "More data should always help? Claude removed protein sequences. Researchers feared AI hallucinations. Protein patterns tangled its language. Removing them sharpened predictions. AI now focuses on structure. Treats proteins like grammar rules. Less biology, more accurate insight.",
-    "text": "Claude Reportedly Removed Protein Data From Biology AI Model More data should always help? Claude removed protein sequences. Researchers feared AI hallucinations. Protein patterns tangled its language. Removing them sharpened predictions. AI now focuses on structure. Treats proteins like grammar rules. Less biology, more accurate insight."
+    "text": "Claude Reportedly Removed Protein Data From Biology AI Model More data should always help? Claude removed protein sequences. Researchers feared AI hallucinations. Protein patterns tangled its language. Removing them sharpened predictions. AI now focuses on structure. Treats proteins like grammar rules. Less biology, more accurate insight.",
+    "youtube_video_id": "Tja2fD4q7uA",
+    "url": "https://youtu.be/Tja2fD4q7uA",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
