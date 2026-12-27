@@ -23798,5 +23798,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-27T01:06:58.294447+00:00",
+    "status": "pending",
+    "topic": "Claude Reportedly Removed Protein Data From Biology AI Model",
+    "title": "Claude Reportedly Removed Protein Data From Biology AI Model",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "f57290188a2308db221fa62baf4d6c7186738f6fc5ede246decd07165cd087ea",
+      "541300326901105a801d5dc922ff4ddc16cedd7fb3bef37b12373604f9d5977a",
+      "0774ebb10ad89081f0aca69de3d89fbd170bfaba8e889da3411492054301338c",
+      "47bb8c3882a8d47fc9bda6c98a0aa5c9209894d886db794937f345e853da81d5",
+      "0e076452a266b74d9d9d2b1dd832e2b0eb972711c08180175474cdb18c6cbfae",
+      "2348263f042b7eab1bdcc3191d19faad25266633a55a1607e2b8fabcf8284aa2",
+      "2a30b9ac571dc48eba77c26f847b34f9c0aa1562c24161bdff512e44140e8782",
+      "42b749834c47bce32ab4ed46ee9fa9debce668a88a0c5cac93d1448676198c3e"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 92
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-3",
+      "topic": "Claude Reportedly Removed Protein Data From Biology AI Model",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUDFuaHFveUl3Y1FTby00d0ZrTkhLbUt5YmktZW5lX0Rrc3BYTjNvRXdHR2QyeWlrRnZQdGxycHJFSTR1bGhXRGRlUkJlSGZzVG5hWDFFWDdCQlRKaWtGRF93RmlvYXlvUnRUbmdERk9sYmNrWGNjcnllTUk2UFlzelBEX1hIZWNaTndHLU11ZXJKMlJyMTRPMnVyZmc4cXFQZ19VNy1ac1lmWjBDVllRX1RqWkM1VWhQRHhralJfaWh1Ui0ycGUyWVd2ZmJjNG4tX2M4?oc=5",
+      "published_at": "2026-12-26T10:00:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-27T01:04:39.967007+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266667,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "8225c4fab13f3c06028dda0132c3de5af053cca6040fe2a4961a85e0f4535910",
+    "body": "More data should always help? Claude removed protein sequences. Researchers feared AI hallucinations. Protein patterns tangled its language. Removing them sharpened predictions. AI now focuses on structure. Treats proteins like grammar rules. Less biology, more accurate insight.",
+    "text": "Claude Reportedly Removed Protein Data From Biology AI Model More data should always help? Claude removed protein sequences. Researchers feared AI hallucinations. Protein patterns tangled its language. Removing them sharpened predictions. AI now focuses on structure. Treats proteins like grammar rules. Less biology, more accurate insight."
   }
 ]

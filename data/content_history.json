@@ -5263,5 +5263,21 @@
     "title": "Memory Will Lead AI In 2027",
     "body": "Phone mentions your dog unexpectedly AI recalling past conversation No human brain involved It stores tiny memory snapshots Snapshots guide next-word prediction 2027 adds episodic replay AI pulls past details instantly Feels like real memory",
     "text": "Memory Will Lead AI In 2027 Phone mentions your dog unexpectedly AI recalling past conversation No human brain involved It stores tiny memory snapshots Snapshots guide next-word prediction 2027 adds episodic replay AI pulls past details instantly Feels like real memory"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "8225c4fab13f3c06028dda0132c3de5af053cca6040fe2a4961a85e0f4535910",
+    "title": "Claude Reportedly Removed Protein Data From Biology AI Model",
+    "body": "More data should always help? Claude removed protein sequences. Researchers feared AI hallucinations. Protein patterns tangled its language. Removing them sharpened predictions. AI now focuses on structure. Treats proteins like grammar rules. Less biology, more accurate insight.",
+    "text": "Claude Reportedly Removed Protein Data From Biology AI Model More data should always help? Claude removed protein sequences. Researchers feared AI hallucinations. Protein patterns tangled its language. Removing them sharpened predictions. AI now focuses on structure. Treats proteins like grammar rules. Less biology, more accurate insight."
   }
 ]
