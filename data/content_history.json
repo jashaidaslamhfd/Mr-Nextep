@@ -5327,5 +5327,21 @@
     "title": "I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings",
     "body": "AI guessed my hidden hobby Three AI assistants, one query ChatGPT guessed rock climbing hobby Gemini guessed vintage comic collection Claude claimed I never mentioned it AI guessed personal detail unexpectedly AI uses prompt patterns to guess Privacy settings stopped AI guesses",
     "text": "I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings AI guessed my hidden hobby Three AI assistants, one query ChatGPT guessed rock climbing hobby Gemini guessed vintage comic collection Claude claimed I never mentioned it AI guessed personal detail unexpectedly AI uses prompt patterns to guess Privacy settings stopped AI guesses"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "32a3e7a710db45055f0b1739d933f2db95e7cbcf615ff4f57e72582cc284d0c8",
+    "title": "MacPaw spent $1 million on AI models in 2026. 98% of the company's code is already written by artificial intelligence",
+    "body": "AI writes everything—still million spent Training models eats massive compute Data cleaning and prompting required Engineers manually review every line Mistakes cause costly downtime Fine‑tuning adds reliability, costs Million dollars powers AI infrastructure Without spend, AI code fails",
+    "text": "MacPaw spent $1 million on AI models in 2026. 98% of the company's code is already written by artificial intelligence AI writes everything—still million spent Training models eats massive compute Data cleaning and prompting required Engineers manually review every line Mistakes cause costly downtime Fine‑tuning adds reliability, costs Million dollars powers AI infrastructure Without spend, AI code fails"
   }
 ]
