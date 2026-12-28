@@ -24098,5 +24098,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-28T01:48:26.106749+00:00",
+    "status": "pending",
+    "topic": "I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings",
+    "title": "I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "10a86b94b54cab6f5b431c6cc10f8d0fa29a6c4aef86f594061df24a6c751b7e",
+      "85f03969d85875db98f802a0d5503a259a6b24d8c5b6c090c69fac29b7388774",
+      "d7da8398e775b82cdfa0c93576a9992800abc4254167a85f59f6c468f5a99324",
+      "494e2810972659cdecdfaa26d2361667bd8a7e40e7036e4cae2761548d783786",
+      "949080f720d153f952cef7e351aba42c02ac78f045c61c9771a6aa64d4779e45",
+      "c6d83e6402de5b905f3a8b7fbe5e34f76acfa05cb671f9f9e1741d32082db9d8",
+      "4abeccd12b535f7fe2171bd1ed3e5265d907f1eccc8e18223891d6c3a6440c59",
+      "8d954e4f4615f43cd4e17a1f0c0133b04585dbfefc788cb8a671fe120fd73733"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "general_science",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUENyM3NPMWpldS1BbDBIRnZHUkNiQk1mZGd2RGZRd1FVZjZncEhHdkZ0UnhMdkNwTDlhRFBrc3RPZzYtUGJERWZia2ZRam9RUGUzdElJYjVMMUlDTWJ0b2lRdnFfYjJtdWYtTzlXNVJsMnhXSlBoRWI0R3ZuTGRpRVJ3Qk40SjlwOHNmWEZLenlZQlZ3NnRQQkFTZVRETWxOaTUzWlIybVVPMndQTjdxbXVZVjhHT0p0azZIRm9abVJjVkxj?oc=5",
+      "published_at": "2026-12-27T14:30:10+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-28T01:45:34.070309+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.271995,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "6fc05a44f6e57c22edcc17354409f48f2c37611ac9888b1c960b64fd2059ea47",
+    "body": "AI guessed my hidden hobby Three AI assistants, one query ChatGPT guessed rock climbing hobby Gemini guessed vintage comic collection Claude claimed I never mentioned it AI guessed personal detail unexpectedly AI uses prompt patterns to guess Privacy settings stopped AI guesses",
+    "text": "I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings AI guessed my hidden hobby Three AI assistants, one query ChatGPT guessed rock climbing hobby Gemini guessed vintage comic collection Claude claimed I never mentioned it AI guessed personal detail unexpectedly AI uses prompt patterns to guess Privacy settings stopped AI guesses"
   }
 ]
