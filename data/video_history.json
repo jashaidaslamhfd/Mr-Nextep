@@ -24598,5 +24598,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-29T22:37:26.534455+00:00",
+    "status": "pending",
+    "topic": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "8c2dc8ba8a55376d37cd9ff28e0f6f4f865ee68321a72248baabc4438a683318",
+      "dabd7a8ccecc86a7d91e439cff410f23b3888019c429001ea4d8e50335ed2c76",
+      "7ef0bcdeaf0d52569154132deaf946ad23c7a2b676c1ce5af3f8bfa0039747d6",
+      "9dfe4e53a9e1acd5c46e16a0f2b310e62e80264a602f7cfe6f878a00e26883b5",
+      "c58dddb8e38e5d3486e2f1f6992eb171da229f428331ec6ef8f13eff2a3f71e7",
+      "4377d1f97515e60b2fecb72fc13618ba12610ecbcfa79a9050c53adc262ba26d",
+      "945a29e8ab2dd6265c8c6881fc1179949d69d24121202b52a27f3fe0d95a5877",
+      "2d6c422d18b0ce5d2873365fecd691714c3b76c77dc8bacc7c6c7639b5710021"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcWgwWGx2LWJ6MEI5X2NHMEkyMW9kWFZhUExqVmloWk42eUU3RHJqTU1CeTgtZXl4dmEweFpZZTFuYU9zdXRvRXpEeE5sRTBMVlhEX0lzd1FjbE51dVczc3hhbWFPRXR1eUN6Ql8yX1p4cFdvblNWTXRiYWxfbnFkS1JLdV8tLXpmR1dwTGhvMnhSeFU4YXVFNnBaR002ek5GaUhNNS13MmhRQ0hNVG1kWWM0VlF5clE1dEdXTzR2U3hFcUVCVF9RUUpadEw2LU1YNnhPMEpXQXJWYmJIVVpzRmxkWFY0RkpndGtRUDJNN0xKMTg?oc=5",
+      "published_at": "2026-12-29T22:11:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-29T22:34:41.518186+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "84451b8dead84a142861c724ba4cbc24d611f69e9a74eb137233b3828b28f520",
+    "body": "Robotic AI? Yet award‑winning debut Manuscript largely written by ChatGPT Judges praised depth, unaware of AI AI studied hundreds of prize winners Readers now doubt every new bestseller Models predict words, not meaning Prize honored style, not writer Robot fooled us with human prose",
+    "text": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI Robotic AI? Yet award‑winning debut Manuscript largely written by ChatGPT Judges praised depth, unaware of AI AI studied hundreds of prize winners Readers now doubt every new bestseller Models predict words, not meaning Prize honored style, not writer Robot fooled us with human prose"
   }
 ]
