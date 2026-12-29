@@ -24601,7 +24601,7 @@
   },
   {
     "created_at": "2026-12-29T22:37:26.534455+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
     "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
     "video_path": "output/mr_nextep_short.mp4",
@@ -24683,6 +24683,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "84451b8dead84a142861c724ba4cbc24d611f69e9a74eb137233b3828b28f520",
     "body": "Robotic AI? Yet award‑winning debut Manuscript largely written by ChatGPT Judges praised depth, unaware of AI AI studied hundreds of prize winners Readers now doubt every new bestseller Models predict words, not meaning Prize honored style, not writer Robot fooled us with human prose",
-    "text": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI Robotic AI? Yet award‑winning debut Manuscript largely written by ChatGPT Judges praised depth, unaware of AI AI studied hundreds of prize winners Readers now doubt every new bestseller Models predict words, not meaning Prize honored style, not writer Robot fooled us with human prose"
+    "text": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI Robotic AI? Yet award‑winning debut Manuscript largely written by ChatGPT Judges praised depth, unaware of AI AI studied hundreds of prize winners Readers now doubt every new bestseller Models predict words, not meaning Prize honored style, not writer Robot fooled us with human prose",
+    "youtube_video_id": "xQFYQfhUwSQ",
+    "url": "https://youtu.be/xQFYQfhUwSQ",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
