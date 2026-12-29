@@ -5343,5 +5343,21 @@
     "title": "MacPaw spent $1 million on AI models in 2026. 98% of the company's code is already written by artificial intelligence",
     "body": "AI writes everything—still million spent Training models eats massive compute Data cleaning and prompting required Engineers manually review every line Mistakes cause costly downtime Fine‑tuning adds reliability, costs Million dollars powers AI infrastructure Without spend, AI code fails",
     "text": "MacPaw spent $1 million on AI models in 2026. 98% of the company's code is already written by artificial intelligence AI writes everything—still million spent Training models eats massive compute Data cleaning and prompting required Engineers manually review every line Mistakes cause costly downtime Fine‑tuning adds reliability, costs Million dollars powers AI infrastructure Without spend, AI code fails"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "6bf5e0d84441a0610bd9cf458e53bd115b5c81cf4f2c3d3ac6f9cdadc3b1cf71",
+    "title": "Emotiv Plans Brain",
+    "body": "No surgery needed to think Emotiv’s cap reads your brain Signals captured right from your scalp Algorithms turn waves into words Your mind can type emails Just a comfy headset, no implants Huge data trains the translation Thoughts become your game controller",
+    "text": "Emotiv Plans Brain No surgery needed to think Emotiv’s cap reads your brain Signals captured right from your scalp Algorithms turn waves into words Your mind can type emails Just a comfy headset, no implants Huge data trains the translation Thoughts become your game controller"
   }
 ]

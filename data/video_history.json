@@ -24298,5 +24298,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-29T00:53:19.126960+00:00",
+    "status": "pending",
+    "topic": "Emotiv Plans Brain",
+    "title": "Emotiv Plans Brain",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "1885f63a64b459a7b14023d4cf4b16b7396f97f14494e85391bf42a3724958a8",
+      "aae4e6d0acbf1c9402dc38f2bc267db6fdaadc4423ea80d5c9a25a66dcf59d57",
+      "f0d1a56eaa6dff88cb9be3c8c764588884ef346155a49d1cec3904bd8b8837c5",
+      "f80c03c01f57580a05169de6f4c72a71c57ceaceea152a7e0ae283df4a19e225",
+      "4a4286186b58292b3f1f75413ba630e9a69165ae8dea36bed924538abe964651",
+      "614543b741e81b7965f36f5d5771f47626f6c7866d78ec98b506589d8f437644",
+      "a098a160847c18bc33e18760e92829541e5678545dde992056bbbee68da625da",
+      "1fdcb87094d3b692d7f8efe109686fd9612a786e4aa2bc0800f77ab0ba64b33c"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "brain_behavior",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 73
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 73
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 68
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-14",
+      "topic": "Emotiv Plans Brain",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQzB1d1d0UV84b1BSTHFtc01EY2tpVWpqX2doSG0tc0R0eFhrMW5kalV0Y19Vdk9SOGFxOXVFUFJRMG13dTlyY3d6MTYwRC1fR2tadXpudTQxdjFtdTdsNGJVMTdvVTVJRDN6Z3JVT2p2UGZSMjBKQmtYOGxZOU5JMzFpZFk0Z1J2?oc=5",
+      "published_at": "2026-12-28T22:12:05+00:00",
+      "trend_score": 5,
+      "fetched_at": "2026-12-29T00:50:55.520237+00:00",
+      "growth_score": 46.24,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 5/100.",
+        "Similar measured videos retained 50%; channel median 38%.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 22.666016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "6bf5e0d84441a0610bd9cf458e53bd115b5c81cf4f2c3d3ac6f9cdadc3b1cf71",
+    "body": "No surgery needed to think Emotiv’s cap reads your brain Signals captured right from your scalp Algorithms turn waves into words Your mind can type emails Just a comfy headset, no implants Huge data trains the translation Thoughts become your game controller",
+    "text": "Emotiv Plans Brain No surgery needed to think Emotiv’s cap reads your brain Signals captured right from your scalp Algorithms turn waves into words Your mind can type emails Just a comfy headset, no implants Huge data trains the translation Thoughts become your game controller"
   }
 ]
