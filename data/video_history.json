@@ -24398,5 +24398,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-29T04:04:49.997762+00:00",
+    "status": "pending",
+    "topic": "Former AI Czar David Sacks Calls on Lawmakers to Check Anthropic's Power",
+    "title": "Former AI Czar David Sacks Calls on Lawmakers to Check Anthropic's Power",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "6b4cad05725c668b1ff3568b6c1abea0d528022afe544619d3973c92f982fd7e",
+      "45125fe848feecfdf35091875d8acebdb1e52fb711e6e9f8de66418434539177",
+      "24f2bb354400d407c22a95eddcfc8d0a089dac6d925b8d6f8bdcdc5121aad1d1",
+      "5dbe003b137094127a39710f30d159a6a0df7d0b0e26f17a26caa2af3ef7708d",
+      "cdb918f3f57a0cfd4647661ce909a08d8d7560978b307a6f1d6a1471a4d2645c",
+      "26bdb1eae53ac82c0dacd701a977370efe3a729d1353da5ef7424cfec14be8b8",
+      "527879a9b768c910dd525530e93b17f3871e411beb82d9bd7eefb8af31956779",
+      "f60b4fe833d3b53ab64be2ef0f12160e43529fadc03a75ff3a1cc47c362e0f9f"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Former AI Czar David Sacks Calls on Lawmakers to Check Anthropic's Power",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlFmZEV4NDlLU3JtN0U2VFgyMTU0UXVmUGJHRnNjb25QZ2Eya2RDbXpjNFJjdjdJSXV1MXZ0UFF5SWFZOG5Bemd2dHZEUmx4RUlBRGtnWWx1dHd1YjNWQjYzN3JKUHhnTFdWX2prT0FZMDBZMzFCZjQxQzBoZG1JMVdaZVVHcmhPdjRPUHpQWm91QWxMT29WOV8yV3dRNkRGdXc?oc=5",
+      "published_at": "2026-12-28T22:30:07+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-29T04:02:52.896161+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266667,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "67e147aa60c0978580695ac3e0efa7eaa7f615f11fa98cf4f7ed08325cf7b803",
+    "body": "Anthropic could control every answer David Sacks warns Congress today He says their models dominate They own advanced safety tools Tools decide which content you see One firm filtering spreads bias Lawmakers could demand transparent audits Who watches the watchers now?",
+    "text": "Former AI Czar David Sacks Calls on Lawmakers to Check Anthropic's Power Anthropic could control every answer David Sacks warns Congress today He says their models dominate They own advanced safety tools Tools decide which content you see One firm filtering spreads bias Lawmakers could demand transparent audits Who watches the watchers now?"
   }
 ]

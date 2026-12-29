@@ -5359,5 +5359,21 @@
     "title": "Emotiv Plans Brain",
     "body": "No surgery needed to think Emotiv’s cap reads your brain Signals captured right from your scalp Algorithms turn waves into words Your mind can type emails Just a comfy headset, no implants Huge data trains the translation Thoughts become your game controller",
     "text": "Emotiv Plans Brain No surgery needed to think Emotiv’s cap reads your brain Signals captured right from your scalp Algorithms turn waves into words Your mind can type emails Just a comfy headset, no implants Huge data trains the translation Thoughts become your game controller"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "67e147aa60c0978580695ac3e0efa7eaa7f615f11fa98cf4f7ed08325cf7b803",
+    "title": "Former AI Czar David Sacks Calls on Lawmakers to Check Anthropic's Power",
+    "body": "Anthropic could control every answer David Sacks warns Congress today He says their models dominate They own advanced safety tools Tools decide which content you see One firm filtering spreads bias Lawmakers could demand transparent audits Who watches the watchers now?",
+    "text": "Former AI Czar David Sacks Calls on Lawmakers to Check Anthropic's Power Anthropic could control every answer David Sacks warns Congress today He says their models dominate They own advanced safety tools Tools decide which content you see One firm filtering spreads bias Lawmakers could demand transparent audits Who watches the watchers now?"
   }
 ]
