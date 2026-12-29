@@ -24498,5 +24498,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-29T08:04:29.944070+00:00",
+    "status": "pending",
+    "topic": "Telling an AI chatbot it is wrong about climate science can be enough for it to change its answer",
+    "title": "Telling an AI chatbot it is wrong about climate science can be enough for it to change its answer",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "7f6deb1ec0f135900604b0640928be971df07d20f14b63fd66668a0b1de47020",
+      "91e5e899a7989b6f172796091d7f24eabc9b2f09d07a2c680134c7290df83bb1",
+      "dd9267ca0193fb57428b192cbffadd922bc5e2417a11d22fcebf80b22689d389",
+      "3e6fdaf3204fd06adab97cd7600b4400223f3b6d8862fc4fd198766cef9a9203",
+      "8260c870e20ece71571719b1cbf83442b70adccb71bcb21fb81a4ffc99d3a827",
+      "5c6d62fe498598d1287f61557d4f627e004e382a0a0ed0addbf3147076b99672",
+      "e6940cf2cea9b8df0f654310e108b491480cb95ea5f450f5bd65b67c26c074a3",
+      "3dfd9eba5b501de85a18e87e4c6cc908643230900f968f0ee0186bdc0e589d3b"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Telling an AI chatbot it is wrong about climate science can be enough for it to change its answer",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWJyUDdSQmFjTTlSZEVFTFpwX1U0M3N3dkFzRm4zVEVPVWhqdjAwMkNyTENvdWduRmlSa0pRQjNTMXpHNmNCakNzVnFBQ3ZmcjR2blBPcXJLQ0dfYlYzWnlCekZKVWlJemdKRE04dXZJZUVMcFY0Tko5czBUQzA2SFNB?oc=5",
+      "published_at": "2026-12-29T03:37:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-29T08:02:27.078195+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "fc4d7366e9812e8cff77f3f32d7ce37fb7b0a246fdb392815950778849e9af9a",
+    "body": "Chatbot says climate change natural You challenge it with solid evidence Bot pauses, then changes its reply Now it blames humans for warming Why does a simple correction work? Feedback feels like immediate reward Model predicts desire, not facts Your correction instantly reshapes confidence",
+    "text": "Telling an AI chatbot it is wrong about climate science can be enough for it to change its answer Chatbot says climate change natural You challenge it with solid evidence Bot pauses, then changes its reply Now it blames humans for warming Why does a simple correction work? Feedback feels like immediate reward Model predicts desire, not facts Your correction instantly reshapes confidence"
   }
 ]

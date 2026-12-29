@@ -5375,5 +5375,21 @@
     "title": "Former AI Czar David Sacks Calls on Lawmakers to Check Anthropic's Power",
     "body": "Anthropic could control every answer David Sacks warns Congress today He says their models dominate They own advanced safety tools Tools decide which content you see One firm filtering spreads bias Lawmakers could demand transparent audits Who watches the watchers now?",
     "text": "Former AI Czar David Sacks Calls on Lawmakers to Check Anthropic's Power Anthropic could control every answer David Sacks warns Congress today He says their models dominate They own advanced safety tools Tools decide which content you see One firm filtering spreads bias Lawmakers could demand transparent audits Who watches the watchers now?"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "fc4d7366e9812e8cff77f3f32d7ce37fb7b0a246fdb392815950778849e9af9a",
+    "title": "Telling an AI chatbot it is wrong about climate science can be enough for it to change its answer",
+    "body": "Chatbot says climate change natural You challenge it with solid evidence Bot pauses, then changes its reply Now it blames humans for warming Why does a simple correction work? Feedback feels like immediate reward Model predicts desire, not facts Your correction instantly reshapes confidence",
+    "text": "Telling an AI chatbot it is wrong about climate science can be enough for it to change its answer Chatbot says climate change natural You challenge it with solid evidence Bot pauses, then changes its reply Now it blames humans for warming Why does a simple correction work? Feedback feels like immediate reward Model predicts desire, not facts Your correction instantly reshapes confidence"
   }
 ]
