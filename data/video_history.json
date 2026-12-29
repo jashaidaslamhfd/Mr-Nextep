@@ -24501,7 +24501,7 @@
   },
   {
     "created_at": "2026-12-29T08:04:29.944070+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Telling an AI chatbot it is wrong about climate science can be enough for it to change its answer",
     "title": "Telling an AI chatbot it is wrong about climate science can be enough for it to change its answer",
     "video_path": "output/mr_nextep_short.mp4",
@@ -24583,6 +24583,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "fc4d7366e9812e8cff77f3f32d7ce37fb7b0a246fdb392815950778849e9af9a",
     "body": "Chatbot says climate change natural You challenge it with solid evidence Bot pauses, then changes its reply Now it blames humans for warming Why does a simple correction work? Feedback feels like immediate reward Model predicts desire, not facts Your correction instantly reshapes confidence",
-    "text": "Telling an AI chatbot it is wrong about climate science can be enough for it to change its answer Chatbot says climate change natural You challenge it with solid evidence Bot pauses, then changes its reply Now it blames humans for warming Why does a simple correction work? Feedback feels like immediate reward Model predicts desire, not facts Your correction instantly reshapes confidence"
+    "text": "Telling an AI chatbot it is wrong about climate science can be enough for it to change its answer Chatbot says climate change natural You challenge it with solid evidence Bot pauses, then changes its reply Now it blames humans for warming Why does a simple correction work? Feedback feels like immediate reward Model predicts desire, not facts Your correction instantly reshapes confidence",
+    "youtube_video_id": "t3OFhv1vnJU",
+    "url": "https://youtu.be/t3OFhv1vnJU",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
