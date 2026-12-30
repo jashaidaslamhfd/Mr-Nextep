@@ -24898,5 +24898,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-30T22:41:33.753238+00:00",
+    "status": "pending",
+    "topic": "SpaceX employees secretly used Anthropic AI to train the Grok chatbot",
+    "title": "SpaceX employees secretly used Anthropic AI to train the Grok chatbot",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "2fc1695fe66b1468705da53a5c348f21a3ccf3ee0bf8291f0dc536b85c2ba2ef",
+      "1bca41b623edb12e3f9144af0f41bacb989db9710e9d0ff01732fb8c580d9393",
+      "83c91341049fa0deb3e3b5dfb8518c889884c6c1ca0cee8b46e139a2f47a99bc",
+      "476d54186eeb56282867fba018e78d532ff04d3c0521ff6772c40164cacdd9a0",
+      "a6b5931c22ec4b4715d197bfa89295627c77ef42818048368c5a40cbe54eee0c",
+      "a742478db4c2bd12f6ed545de60c928e23ca860c86ba3f93dd93e13b1a6f608f",
+      "f78235d609ba0fde373c6775f0ae63c31cd228ea8575e115b41c6db8059482c5",
+      "56a8e56490034c0af7ed6ef8c8706bc70db779c37f211664060302e165bdc7fa"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "SpaceX employees secretly used Anthropic AI to train the Grok chatbot",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWFhna1NvLVhEODNSQklwZl9iQW5KeWFZazUyVmJFVXdyZ2lwYnQxazZqYUVYdHhUY1pIV1Q3YjRGdEJSd2VHT1RTQTJibmk3SWtXWXp3MjRhalFVODVvZlJTOVZpbkNZbEw0REZVME5HM3kwZ0Q3cDhJaXV3T0xyVkdRZjY1b0Q3alZTZWxxZFFuV3FZWTNtVGRIalp4VGxjV3hxNl9xY0JpZ9IBqAFBVV95cUxQV1VaYzh5QUkwYkpQX1V5RWZyOEI4MjNQRGx6bGM3QVd2QlhmMEhMd0I3ZDlnVFFpeXgzQzdVOUEtYVJKUzJhRlN2eWVEejREb2MwdDJBSU10V3c2QzNzbGRkVy1BTjlqV1dWZGdMcHg1ZjRCRkhERjA3M0RSaHVoQXh6Nmdob1hGUExBdDZ2S0U0LVFKQ0Z0U3ZxMWlDazhBaG5Sc0l6WGQ?oc=5",
+      "published_at": "2026-12-30T19:28:53+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-30T22:39:29.454415+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.270998,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "214e887c4f1c084ccca392efa6fdb9492fa65a14741a6064b0eb94d8f161b7ca",
+    "body": "Coffee cup shakes, screen lights up Engineer types a hidden prompt Chatbot replies with launch data Team murmurs about secret AI Why hide powerful AI tools? Anthropic model absorbs internal logs Grok gains insider rocket knowledge Bot predicts launches before they happen",
+    "text": "SpaceX employees secretly used Anthropic AI to train the Grok chatbot Coffee cup shakes, screen lights up Engineer types a hidden prompt Chatbot replies with launch data Team murmurs about secret AI Why hide powerful AI tools? Anthropic model absorbs internal logs Grok gains insider rocket knowledge Bot predicts launches before they happen"
   }
 ]
