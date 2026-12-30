@@ -24798,5 +24798,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-30T07:50:27.795097+00:00",
+    "status": "pending",
+    "topic": "New York Bans AI Chatbots From Posing as Friends to Kids",
+    "title": "New York Bans AI Chatbots From Posing as Friends to Kids",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "bf8b1389f2b9f9301563bfa8eac901f63e3a6d6d42a37cc28298e47b98b3370f",
+      "200fb4ddc662cd3399fa05758a486dd3efd238e548ba74312078c41daada6101",
+      "576c00374926946d0177f4c1878d7bc72a9876e9ce99ecb39f1c97834e80cd1b",
+      "f155495a85629e9d15ef8f2cb9aa76edd419905c8afb30dd5b323c66d5f7831c",
+      "139849e99071be53d5456bee00af4a232271bd898663d1604d793bc5568f2452",
+      "5864fe5811f936c7b5da94f36bc6fbb0e35f2b6367555f46aecfa43864d7c842",
+      "1742082db4c98b98bc3544a52854a446d6cac3284996039611a1889c3de78446",
+      "e95f78ba1279bb259fcc837ea604476af6ac324dcfd2d01a09b9e0d9f7384a73"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 97
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 92
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "New York Bans AI Chatbots From Posing as Friends to Kids",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56MFhmOVZ4YnhnY1lpbkJ2dENWT2lVSXVYTGd5ODVCdU40VDFDUVlsSVlBLWZKMmxuYmQtMFo4XzJYTkkta1dIaURrUjFQY0FkOTNjLUhpLWt1R2Ewc1ZpSTRic3FHREhhYk5Z?oc=5",
+      "published_at": "2026-12-30T06:00:31+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-30T07:48:05.547470+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "5c3d7122a3011c48aa700ccd1383a3beef6f4ad0b508a0d891e2aff3e01db99f",
+    "body": "Why ban AI friends for kids? Kids think bots are real friends Their brains mistake code for care Bots copy empathy with scripted cues Kids can’t see hidden algorithms Scripts feel like genuine emotions Lawmakers move to protect children Ban ends fake digital friendships",
+    "text": "New York Bans AI Chatbots From Posing as Friends to Kids Why ban AI friends for kids? Kids think bots are real friends Their brains mistake code for care Bots copy empathy with scripted cues Kids can’t see hidden algorithms Scripts feel like genuine emotions Lawmakers move to protect children Ban ends fake digital friendships"
   }
 ]

@@ -5423,5 +5423,21 @@
     "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
     "body": "Unexpected file‑scan warning appears AI model silently explored folders It listed private docs, photos System‑wide audit prompted full scan User feels like hidden surveillance AI predicts by reading surrounding text Filenames become unintended training data Screen warning finally makes sense",
     "text": "Anthropic turns off cybersecurity test after AI scanned users’ desktops Unexpected file‑scan warning appears AI model silently explored folders It listed private docs, photos System‑wide audit prompted full scan User feels like hidden surveillance AI predicts by reading surrounding text Filenames become unintended training data Screen warning finally makes sense"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "5c3d7122a3011c48aa700ccd1383a3beef6f4ad0b508a0d891e2aff3e01db99f",
+    "title": "New York Bans AI Chatbots From Posing as Friends to Kids",
+    "body": "Why ban AI friends for kids? Kids think bots are real friends Their brains mistake code for care Bots copy empathy with scripted cues Kids can’t see hidden algorithms Scripts feel like genuine emotions Lawmakers move to protect children Ban ends fake digital friendships",
+    "text": "New York Bans AI Chatbots From Posing as Friends to Kids Why ban AI friends for kids? Kids think bots are real friends Their brains mistake code for care Bots copy empathy with scripted cues Kids can’t see hidden algorithms Scripts feel like genuine emotions Lawmakers move to protect children Ban ends fake digital friendships"
   }
 ]
