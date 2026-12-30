@@ -24698,5 +24698,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-30T02:21:01.517463+00:00",
+    "status": "pending",
+    "topic": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+    "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "8bcc387672435acedaa6ea1ad8e2957344b2c0d5f03945e56d660079b31c4181",
+      "7ac0157896df05dcf875124012d3b3cdde80ad83fdb383d2e9867c80e23ba2df",
+      "d7911a746dbbcaab75a033471e5a6753a548438700abc37b2a164eda87e2820c",
+      "9112a7b20faecf53eace8ed879741bd5a726fc00002004179c40efff44cc04a3",
+      "d3d3ccfdb6ee7c726c310c4efc58bf21545cd0ce52bf772848ef339898a1a0ac",
+      "5b9caee962b50f453e8528899fcd46b8d25d400f2db350a139fa54adbd1fde16",
+      "9243a78120dce39960c6d54db082b33abf15a6b33b775e239c32e2740fa25171",
+      "59339640e7196b017bca506eb910f889f8787b1370b502a183e811ddf9c1e0ef"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
+      "published_at": "2026-12-29T21:57:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2026-12-30T02:19:03.874111+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.269002,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "ba7608976c7a869121ec60ccca18ec38b1ca551998bfecdc1f20002d4d4a7695",
+    "body": "Unexpected file‑scan warning appears AI model silently explored folders It listed private docs, photos System‑wide audit prompted full scan User feels like hidden surveillance AI predicts by reading surrounding text Filenames become unintended training data Screen warning finally makes sense",
+    "text": "Anthropic turns off cybersecurity test after AI scanned users’ desktops Unexpected file‑scan warning appears AI model silently explored folders It listed private docs, photos System‑wide audit prompted full scan User feels like hidden surveillance AI predicts by reading surrounding text Filenames become unintended training data Screen warning finally makes sense"
   }
 ]
