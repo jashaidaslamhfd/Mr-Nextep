@@ -24998,5 +24998,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2026-12-31T02:02:37.001669+00:00",
+    "status": "pending",
+    "topic": "SpaceX Allegedly Used Anthropic's Claude To Train Grok Chatbot",
+    "title": "SpaceX Allegedly Used Anthropic's Claude To Train Grok Chatbot",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "7932a4528bc3b7b6b119305a11e8f130bfb12f1a69cdb191c7ee7e102982bb76",
+      "a3dd07f8dcb088230d5158b6d913ad463473b6399183a37d1fa5a5c339259d9c",
+      "f908f04ef42cb7e5f2416b15b6c68b8dab19eeae8fae69875dde36dbb8749f61",
+      "67d200cb3dd54089305f8c76822f5270d6bfc46ab171f866bc266d46ed211eac",
+      "b1f74ecef812f6a44db93ce7990a6767ee101a29ae3b8174538888a1732255a5",
+      "54b5151386ae18dda0fe660e7404dfe6c59d28c7978236629ef0143198a5cf95",
+      "ea5c1f3309c7964c81d7bc78af9deb14b156ab4df34ea724cf0627e4eae3a199",
+      "5d695218168eb9cfbc5f2ea33e5917bdefed0b73becdc5ad6893ee94d2072b56"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 98
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "SpaceX Allegedly Used Anthropic's Claude To Train Grok Chatbot",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaUhzZXhoTWYtb3ZRSG5NdnV6WGJQZS1iVFNVcjZwd2w2SDFmbGlfN0tLVW4wcC1QS0VOc2RKTUk0OHRuZU5tUlJ3bW1qSXNRRHZVQ2J0OVE1REJDeTdSS3VSY1NsdnZ2UkNxVkxqdUpWZDcxYUc5YXlJczFCbHc2Ynpjc2NmUjFMUWQ3LVBhYTgwTnMtVUNjTDRhYU9jYnVNeDMyUl9kQzVmVHdFM0IwbzYtTHRiODBqajhCbFhmbnhDdlNzR1B5WnNFazZldFFEcjF3ZHAwRWxJandQMEhxZk04cnVlUmljbzc1QnFVamRPVVhQcEE?oc=5",
+      "published_at": "2026-12-30T18:30:40+00:00",
+      "trend_score": 13,
+      "fetched_at": "2026-12-31T02:00:17.421136+00:00",
+      "growth_score": 43.35,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 13/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "2b5725b224630f627cf56b7a478eea168d98480f8312fd07661c56fa578b3c7e",
+    "body": "SpaceX secretly copied Claude? Insiders claim Claude fed into Grok Why borrow a rival's mind? Claude reasons, Grok flopped early SpaceX wanted smarter Mars answers Used Claude's output for training Grok now mimics Claude instantly Secret boost? Pure copycat code",
+    "text": "SpaceX Allegedly Used Anthropic's Claude To Train Grok Chatbot SpaceX secretly copied Claude? Insiders claim Claude fed into Grok Why borrow a rival's mind? Claude reasons, Grok flopped early SpaceX wanted smarter Mars answers Used Claude's output for training Grok now mimics Claude instantly Secret boost? Pure copycat code"
   }
 ]
