@@ -5471,5 +5471,21 @@
     "title": "SpaceX Allegedly Used Anthropic's Claude To Train Grok Chatbot",
     "body": "SpaceX secretly copied Claude? Insiders claim Claude fed into Grok Why borrow a rival's mind? Claude reasons, Grok flopped early SpaceX wanted smarter Mars answers Used Claude's output for training Grok now mimics Claude instantly Secret boost? Pure copycat code",
     "text": "SpaceX Allegedly Used Anthropic's Claude To Train Grok Chatbot SpaceX secretly copied Claude? Insiders claim Claude fed into Grok Why borrow a rival's mind? Claude reasons, Grok flopped early SpaceX wanted smarter Mars answers Used Claude's output for training Grok now mimics Claude instantly Secret boost? Pure copycat code"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "2325bb645f96d765dc96a4d70410e5e7637c4318c6068bb4e3356f8e01aec1be",
+    "title": "Generative AI certification test gains popularity as Japan lags in AI adoption",
+    "body": "Certificates rise, AI use stays low Factories still run with hands Questioning the badge's real purpose Test promises worldwide freelance work Overseas firms prize the badge Locals train for foreign clients Skill becomes export, not domestic Paradox fuels new global economy",
+    "text": "Generative AI certification test gains popularity as Japan lags in AI adoption Certificates rise, AI use stays low Factories still run with hands Questioning the badge's real purpose Test promises worldwide freelance work Overseas firms prize the badge Locals train for foreign clients Skill becomes export, not domestic Paradox fuels new global economy"
   }
 ]
