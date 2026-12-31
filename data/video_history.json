@@ -25001,7 +25001,7 @@
   },
   {
     "created_at": "2026-12-31T02:02:37.001669+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "SpaceX Allegedly Used Anthropic's Claude To Train Grok Chatbot",
     "title": "SpaceX Allegedly Used Anthropic's Claude To Train Grok Chatbot",
     "video_path": "output/mr_nextep_short.mp4",
@@ -25083,6 +25083,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "2b5725b224630f627cf56b7a478eea168d98480f8312fd07661c56fa578b3c7e",
     "body": "SpaceX secretly copied Claude? Insiders claim Claude fed into Grok Why borrow a rival's mind? Claude reasons, Grok flopped early SpaceX wanted smarter Mars answers Used Claude's output for training Grok now mimics Claude instantly Secret boost? Pure copycat code",
-    "text": "SpaceX Allegedly Used Anthropic's Claude To Train Grok Chatbot SpaceX secretly copied Claude? Insiders claim Claude fed into Grok Why borrow a rival's mind? Claude reasons, Grok flopped early SpaceX wanted smarter Mars answers Used Claude's output for training Grok now mimics Claude instantly Secret boost? Pure copycat code"
+    "text": "SpaceX Allegedly Used Anthropic's Claude To Train Grok Chatbot SpaceX secretly copied Claude? Insiders claim Claude fed into Grok Why borrow a rival's mind? Claude reasons, Grok flopped early SpaceX wanted smarter Mars answers Used Claude's output for training Grok now mimics Claude instantly Secret boost? Pure copycat code",
+    "youtube_video_id": "vv8_7EScH_I",
+    "url": "https://youtu.be/vv8_7EScH_I",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
