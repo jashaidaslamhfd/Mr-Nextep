@@ -5519,5 +5519,21 @@
     "title": "Alaska and Hawaiian Expand AI as Chatbot Resolves Nearly Half of Passenger Inquiries",
     "body": "Airline chatbot sounds human—why? Alaska and Hawaiian add AI assistants Handles almost half of all tickets Passengers trust the confident tone Confidence bias tricks our judgment AI picks likely reply, not truth Pattern matching solves routine queries That’s why it feels human",
     "text": "Alaska and Hawaiian Expand AI as Chatbot Resolves Nearly Half of Passenger Inquiries Airline chatbot sounds human—why? Alaska and Hawaiian add AI assistants Handles almost half of all tickets Passengers trust the confident tone Confidence bias tricks our judgment AI picks likely reply, not truth Pattern matching solves routine queries That’s why it feels human"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "33aac8d47a053d1899dbefbcb18885b13cfa80b31c12d2e0f8f8270796dac77b",
+    "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence",
+    "body": "Phone paints doodle instantly Zero data training claim Detailed portrait appears instantly Uses frozen pretrained model Personal tweak fine-tunes output Guides model predictions subtly High-quality art from single sketch Learned without traditional training",
+    "text": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence Phone paints doodle instantly Zero data training claim Detailed portrait appears instantly Uses frozen pretrained model Personal tweak fine-tunes output Guides model predictions subtly High-quality art from single sketch Learned without traditional training"
   }
 ]
