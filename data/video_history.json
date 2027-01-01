@@ -25498,5 +25498,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2027-01-01T22:34:06.894581+00:00",
+    "status": "pending",
+    "topic": "Used MacBook and iPhone Sales Jump as AI Memory Crunch Lifts New Prices",
+    "title": "Used MacBook and iPhone Sales Jump as AI Memory Crunch Lifts New Prices",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "9ab41493da456b412993144f2b1cef2273ed0addd8b8833f591a9d4319b2a0df",
+      "ec0508c180da9da27caa8a265c9f6049d92c89ff605090bf2252ce870ad7a64d",
+      "4cf7267cc7e330a06b9681707acbe454ba24438224c43205c414384da021d6fa",
+      "45d46891b73f28c7dfc14c77d6f4fef048d0b189ff105ccac579fb40226ac71b",
+      "e41832d77474a88b780357de551efc00e3a953bb4e200399b8bf1974b425f1ac",
+      "88642d57ac9ee6c3f66a57c6b8f713a43605ee2350c3537f8e675b33c0734398",
+      "48e0aa32358b375f9111987491a94b8f51048c625943801e3a8026286ab07c4e",
+      "5c99f3a7e229e34a43d94b0b67c19eec936a62468c66c733423bca61f915f269"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "concrete_observation",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Used MacBook and iPhone Sales Jump as AI Memory Crunch Lifts New Prices",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT19XUmk0VXJPZ2pXXzFaMkxZX09TOHB3UEtRVm9wbUFOSXh5Q0ZRajJNS0J0LVp3VDloaGM2RUl5cnZZQ2VmTDU3ODVOck9GR0tJLXlObVVPNjBvSW0yeU5pRWVRZFc4TlZKY0lOYUxKdnl0aVk2TGE5MnRwTEtxQWJrT1R1WDJ3SkRxNUJfT29vRThUbXh0Ukg1NkVHei14?oc=5",
+      "published_at": "2027-01-01T21:17:10+00:00",
+      "trend_score": 9,
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "787e21e390510a82175a9b6c069c70c3245d55ae7cbaa02491bbc5dc5a0c6e9d",
+    "body": "Your MacBook sold in minutes AI devs craving extra RAM Training models devour gigabytes Apple's memory speeds up inference Buyers hunt cheap Apple devices Supply dries, prices skyrocket Used gear now fetches premiums Your old tech's value jumps",
+    "text": "Used MacBook and iPhone Sales Jump as AI Memory Crunch Lifts New Prices Your MacBook sold in minutes AI devs craving extra RAM Training models devour gigabytes Apple's memory speeds up inference Buyers hunt cheap Apple devices Supply dries, prices skyrocket Used gear now fetches premiums Your old tech's value jumps"
   }
 ]

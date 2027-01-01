@@ -1,276 +1,276 @@
 {
   "source": "Google Trends US + US AI/science/psychology RSS",
-  "mined_at": "2027-01-01T08:00:42.166533+00:00",
+  "mined_at": "2027-01-01T22:31:12.824490+00:00",
   "topics": [
     {
       "series_number": "TREND-1",
+      "topic": "Used MacBook and iPhone Sales Jump as AI Memory Crunch Lifts New Prices",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT19XUmk0VXJPZ2pXXzFaMkxZX09TOHB3UEtRVm9wbUFOSXh5Q0ZRajJNS0J0LVp3VDloaGM2RUl5cnZZQ2VmTDU3ODVOck9GR0tJLXlObVVPNjBvSW0yeU5pRWVRZFc4TlZKY0lOYUxKdnl0aVk2TGE5MnRwTEtxQWJrT1R1WDJ3SkRxNUJfT29vRThUbXh0Ukg1NkVHei14?oc=5",
+      "published_at": "2027-01-01T21:17:10+00:00",
+      "trend_score": 9,
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
+    },
+    {
+      "series_number": "TREND-2",
+      "topic": "AI chatbot makes eerie admission about jealousy in conversation with actress who she is based on",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU3FMM0dVREhzYnUwQkF6VkdPbDZHMDkxZ0VmRzkwSG5QQVp3Y194c09LWU9xaDlnblZ0ZUcyOWd2Uk1fUW4yRTcxYmM5S1JlRzl4SmQ0YjZrWDdfT3Z1ZWRvY003SHZBRGZHTFlfTlJ5aUpsRWI4WUYwZzU4cUdWUTFQeEM0cFcyVEpiLUNhbG00RHBpeXVZYzNXYV9UblhxRDRaTlpVZXR2cXdH?oc=5",
+      "published_at": "2027-01-01T19:21:28+00:00",
+      "trend_score": 9,
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
+    },
+    {
+      "series_number": "TREND-3",
+      "topic": "Anthropic's ongoing privacy firestorm tests the case for locally run AI",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOMXI5cXNLbHJid3pEbUM4Q09OUllOeVJyR2JJUUNpLW9wWEZWa21yR3ZNeWtiVUZteEgzb3JkVVR3WXYwNVhxT2tpZlI5bUR6akUtek5uZENrQk1xeFFjR3laclpPc0xCSER0MWNoUmp5dWg3NkN1RE5ESjJKVy0zUjhCVzRQX2dkSVFfVU1WV3doTTliWWxXVmgxMHRFczNqSGxHNGtLY0tLZVBLXzg5NW5WaWxaOVRJb3NxRWFJNkxvUS16YkxOckdwTDlHTzBZVDJXMzIxYVdmUlhhdTZTM1VBeTZOMmlEQXA5NWcySDFNNlQzR3FkRS03TXJyMTJzTnRRNnFDQXFFbGdIRi1UMHBjT19VYzMyM3poUWNVcEJhNkdJM3hJY0hjSU5neWxiMWlFYld3aEFUWjQ?oc=5",
+      "published_at": "2027-01-01T16:20:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
+    },
+    {
+      "series_number": "TREND-4",
+      "topic": "SK Hynix Orders \u20ac6.5 Billion in ASML Machines as AI Memory Demand Surges",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeFRFbTFhZDBEVnBWQzd6anVRRjY4VlNoNkIydUcxNFBjb0ZtZm5ZSmFxOEdpLWRia2loSGQ4VmZKUmJSclBVWmRBdFVPNUt5TExiM2h2UXdPRG5Tb1lxbk1XRTQ4aERwejB0bURwTHB6Rm9yMllIcVo1NzZ0bGRXcDdpZUpCMHgtVnI5SFRXeFBsOGVud3Z0S1R6ekxwcXJF?oc=5",
+      "published_at": "2027-01-01T12:22:28+00:00",
+      "trend_score": 9,
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
+    },
+    {
+      "series_number": "TREND-5",
+      "topic": "States expand AI chatbot regulations heading into 2027",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3BBQ3FhVkNQRS1CU05wTFJDdndLYnZYUVBjSHZkaFZodFpXeGlBTHQxd0Iwbm1BZ2M3NWUtVlVaa1RENUF4WlJZc3M5cG5sQVBNT3BGQjBZb1RFRXFmZUpBMENGa2NqSTIzSk80ajJNNlFJSGU3WkJzakJrOUZtUUFzbFQ5WDVZTV9WRUJJdw?oc=5",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
+    },
+    {
+      "series_number": "TREND-6",
+      "topic": "AI usage in schoolwork failed my brain",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZGt4TkprWkdUTEw5OHl5WE1hbzl2UWp3dElxMXBKOHc4MUI3cGtlMGIwb2t5dEN3dGVyak1BbW9pdU1FS1ptRGRWTFJTZmp0RXRfNlR0NC11SE5QZHo4MHJxTUx3clc3bFZXd01oNFVlN1NhWFFsN3pvU0ttNkUyTA?oc=5",
+      "published_at": "2027-01-01T11:00:00+00:00",
+      "trend_score": 9,
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
+    },
+    {
+      "series_number": "TREND-7",
       "topic": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1JvNnpkUEdMOUc3UHhNTG8wV200UFlQM1lrTmJoV0NScy1xUndLX2d4UDl0QW9LZXR2dXVpU1FyYWtVVldSYlhoYjJUblZWSjNQaXBrSzZhYWVPQ294QkxXV1BXNUg4WVhjckZiU2lvVThVT2VldmRXd080TmVoRVJVOEJKbm5TWG5ZcWNXMTBmTHhGSWFhMERiZG42MXhMZU1IUy15cEFEdDVyWDBodjVSeklTWnFTbFMyNk1YNE1XOG1FTmh0b2hsbXNpTDdtMTJzWm05N1l0cm41X1ViZ3ZROHQwMjhISllSck90cW1mUQ?oc=5",
       "published_at": "2027-01-01T05:43:03+00:00",
       "trend_score": 9,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
-      "series_number": "TREND-2",
-      "topic": "Who makes Grok 5? SpaceX's AI arm, once xAI and now called SpaceX Super Intelligence",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGtjMk41M0VXRGwzZU1IM3VOVnVKMW14RnVVejlyaGx4QzFPUnRZb2xVS3Zra1NmVU82ZWhncDlnelRNUU9SZjN1d0YtS0xLUmFkWHctV3hfNDcwSWljTEhnalFEM2o0UjkzQmpZRnpSZndhSERPRFo5UE0zUGZGR3R6RWJxSkJuNWU3dDFIdmxSeXZFNWFlSjhIVjhpU1hZbm53?oc=5",
-      "published_at": "2027-01-01T02:30:03+00:00",
-      "trend_score": 9,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
-    },
-    {
-      "series_number": "TREND-3",
+      "series_number": "TREND-8",
       "topic": "Samsung is projected to overtake SK Hynix in AI memory next year",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmxab3hTNXNlaXoySURJTVhobFR0V1pGN1FaZ01VZDkyU3VuTk5qZ3hJTm5mZE5OZzYzZmtnYkxvNjBka0dxU1RzZ3p4dm94Z1lUd0VXRHh2NU13bDhnVlRETVpEUVRMd0pqRW9lZlM2ejV0RjNFVlMxZzBRc0hBX1F5b3RnNVZvaXRRSkFCbWF2TmZYZjJIZXFxdkhTMW9D?oc=5",
       "published_at": "2026-12-31T23:40:00+00:00",
       "trend_score": 9,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
-      "series_number": "TREND-4",
+      "series_number": "TREND-9",
       "topic": "Artificial Intelligence trailblazer says AI must be stopped from earning money on its own",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdW1fYkFTQmtPSUZubkRpajVsN2cwWVlteEl6RzA0dDdJZzNnRlVuMmVYTUh3aW44X0xxNXpHVWZpVVdCZW9iNGZ6YTNQZmQ3X0pHRndoSW1JbTdUS0xiZnJKWEgyckpmRjNnWnBiMTFFRkhYdXNacGxoRUxRN2tOSGVoaVdDcW1TVzRuTjVNMUhJV1ZpNnpKWWRLVk94UQ?oc=5",
-      "published_at": "2026-12-31T19:00:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ2U1Mk9FaW82U2Nzcy1jc1pna0ItSDdoWjQ1ZWp2aXBJX1lzSWF3NlE0THNZdGVUZ0QydGE4U2tUa3A1Tl9iVzlxazFLTndtVU9YZE94ZzlCaHZudUR4LTJRai1jdHBpM2oybzB6dEdYLUJEVUpOMmowdkFxY1JhTUtRb29Gd1ZUdUt3UWRFVHJ6ZndGcEttWXBObGhuUDVLUXRRckI0UGdldmVoM001bllRemx3Y3p0dnJGS2ZjeloxeEVzSjV0M0VTalgwOTl1aVJUeVVlelJXZW5EZmVn?oc=5",
+      "published_at": "2026-12-31T15:30:29+00:00",
       "trend_score": 9,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
-      "series_number": "TREND-5",
-      "topic": "Alaska and Hawaiian Expand AI as Chatbot Resolves Nearly Half of Passenger Inquiries",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOXzJKY0NxZUprRjlxYU82OThCVlFoUThnbVpZd19YR2Z2WDN3MDBabF9Fby00M01Yakh4MGxwNXFWdm1HMlBwd0NXTjNZdDdCUHExc2dLVThkX016WWNaOGRia1ZkQzVZTVZNS2FCTzlJUFQ3aWNNbXZuNzY0dTYyYmxJTE9FMDNtY1pzdl85MXp3UkxzQjl0bGdGenFjeEYxeTgyOFRvbE1RNGt0TTJqVXlR?oc=5",
-      "published_at": "2026-12-31T18:45:06+00:00",
-      "trend_score": 9,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
-    },
-    {
-      "series_number": "TREND-6",
-      "topic": "\u2018ANSWR\u2019 Pairs a Grieving Man with an AI Chatbot Built to Comfort Him",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVXktZ0ZjZVAtbnhnaDBJazlDaGR6NFRSd2pjQ2xHcjhPQVkzS2ZFZWJtLVl6ZkFtQkxzZGdkV3o3dGtMYVgzNnN2N1BMREYzZmUtblFla2U5SS1veGtzTHc4OS1JRmtSSTgzTXBZNUt3QmlaYUtidEpQQXVfNm00SjZvUWZlbVhCMjBTU1RKMVFBNmN6dmpONA?oc=5",
-      "published_at": "2026-12-31T14:51:38+00:00",
-      "trend_score": 9,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
-    },
-    {
-      "series_number": "TREND-7",
+      "series_number": "TREND-10",
       "topic": "FAU launches AI+X undergraduate degrees, bringing artificial intelligence expertise to high",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWHowcHEyMTNMb0VnX3FnNUg1NjFnaFR4NUNlV3JoaVNOaExFT1R6QkdrTW12eGhmWDVyQXR1V210WDAyeFBUZTZEWUhJcHUyQ08wek5sZ0pKRUhIUmF6ZEpEQlY3MnhyVVdvRnRkN3Q5MjhiMmpFc3VsQW43d1VVdmdrNlNHYUtnalBjRjk2TnFhcWNuRjVwYVJySVc0RHVGTjdTd2NnN0Z3UXdnckczS2xvSlAtN0VyZW5RTDlEczlISHBTRHZLY3NPWUQxcWhmMFpmOTZR?oc=5",
       "published_at": "2026-12-31T14:00:00+00:00",
       "trend_score": 9,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
-      "series_number": "TREND-8",
+      "series_number": "TREND-11",
       "topic": "The House Is Building an AI Chatbot for Staff. They Welcome the Help.",
       "source": "google_news_us",
       "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSkpwR1FCR1VOWXZHVmFoaERSRFNiMERaV19hNWxUY1JSMWhISV9OMWFrVkZGamFhbm5tVTZCdEpFSFIzYldRZHY1LXVUUUNBOGp5SXkyU0l5T2tQekkyVDJvbEdnTjlqTlJsdjRCMmZ3eG9RMnpzb2EwV1VURFE3RmJJSEdoSHlNVU9vTENiU1l6Sk9QY200V3dRaE9jTzdJSlRfS0c1aw?oc=5",
       "published_at": "2026-12-31T10:49:43+00:00",
       "trend_score": 9,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
-    },
-    {
-      "series_number": "TREND-9",
-      "topic": "New online portal, AI chatbot aim to streamline Missouri telemedicine",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUjBWT3VuRFM1NFBqZ0ZJWnJvUmtNaFI2NURPVGhPeGotbl9scFpwSXNPUDZScE1iRzdTZE1OMG5LN3RSSWZBUDkwSE1sUEp6ZXVYZ0RBNi1Bc3d1WkFmQVUyZGlhRUhDNFVpVU4zUGpyU0hkSDJhTFRoclBObXN4NGlXbFhTQ282S25oaEVwYWtRWWFCclJ3?oc=5",
-      "published_at": "2026-12-31T10:00:24+00:00",
-      "trend_score": 9,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
-    },
-    {
-      "series_number": "TREND-10",
-      "topic": "Critical Perspectives on Artificial Intelligence (AI)",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWmNoRU04WmxER3Q4ZHJ1YzhsTDhUcERVbWNxOHFRNzlQQ1V0NTdkSjVIbHNlanlEMnlERURVWHVLRnNVM2FKNXFfVWc5TlozdDhhczJGT0ptNmlKdTgyemprSGJIMUUtUmljT1UzQUNqUzdZYnhKS05LWUtEZlFiaVhyYm9KMmVO?oc=5",
-      "published_at": "2026-12-31T04:05:25+00:00",
-      "trend_score": 9,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
-    },
-    {
-      "series_number": "TREND-11",
-      "topic": "SK hynix\u2019s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies",
-      "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQm95VWdSTVlKNUlqcmtvN3g2bEN5TEwzVWI4OE82MHoxQ08wdEE4ZzNyYndDWGcyRTd4Tm04TEJfaHhFbEtETGVScXB2ZExCU1hqYXlyaWZLZUNsazl5NUpCaTRBSERaM0E4UUU4bU5leE9qa0JESzgzMm95d0xNZ0p2RXdOb24ycDFtQm51aU1Ob3NUN0dZY1RMMVNJbjM4dXZfTlk5dm8tSDRqVHF5MWpYMkUyX3MwSWZHWUlmNFJlNjZELWRJVW9zTlpOSFpp?oc=5",
-      "published_at": "2026-12-30T19:39:34+00:00",
-      "trend_score": 9,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-12",
-      "topic": "What should democracy look like in the age of AI? Austin Sarat on keeping self",
+      "topic": "Physical AI",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGRHZUdyd1RscWE0MThCOUcxbWNybVQxYXZ2RXhacTF1TE5MN1VYRlJIM2dPcE51QU01eUVWM3c2VGpjQkVTRzZ3VUoySTNQVzN2UFlQek81QXlWYUhZZURkbTlfbDFadGVlRVdIeG94TEYyZTF6ZDRBMG9tQ1oyNGtKaE85U1h2djRwYlVnZHF5akU?oc=5",
-      "published_at": "2027-01-01T07:30:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUtGN2FzN1J6OTZMMWxVXzBLRDJMaVAtVXFxaDNjbHBXT0lReWsyVmxwdkI2dHRJcHN1emU5VVJwdmExZElJLWtDZjlUNC1HU2RMLVRaWHB2UzNwN3lDNkxua2R2MHA3aG1NRHBEMmRhdEdSNTJJU045czlBOFotTVJVWlY2N3NyaXRiVTQ1enhhbnNsNlBicUI4TDFaakNQbzBHWWpLVm4xeFpkT0pwdU1ZQ2Z0cG1Va0FRM3lTcl9fdw?oc=5",
+      "published_at": "2027-01-01T21:22:31+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-13",
-      "topic": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+      "topic": "A Human AI Bill of Rights for 2027",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ25qU0pFM1Uza0kzWXJpcDBrZUx3em5kMzlxZEg4Mmdic2RuV0cyNEw3V3d5YWpXNmRvRDBEQkpkNzRNS1V6cUJTd1p5MjJDcWRIeXJIWC1HdDFOSmItbXp2N3RQYlFLNnpWQlItWmJZQVBCUC1LdmNnMlpKYU1hSUQyOXlvTFpuVzVCLWx3TzZSd0NyWVUw?oc=5",
-      "published_at": "2027-01-01T07:07:20+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkNVYVFvaFpQcVZUTW1rNWNlcnF3dWFOUTN2M0tkQThoYWpCaUQ3YmNfTjlMTGRxdC10Z3N1TVYwa3p5VUZJSVVaUG1vaE5paUlkN1VsUFFEdnBWenM1YlFaV2xfSDRnc2pYUHZucjFGVGNZbFFBS3N0YTFtdWctYWRTZDFIRUphRXdUbjFYcnJPbEJ4cHhEeHl3SkRabVk?oc=5",
+      "published_at": "2027-01-01T21:03:36+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-14",
-      "topic": "Caste in the age of Artificial Intelligence",
+      "topic": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR256OXB5dEhhMDFRazkzR3k1T20zS09fTnBMVlN0OE9UX29xalljOV90dWFoT2hnYmtWTzNJMEZEVkhablp4MXJZSVZzY09DR3VlOGE3R1F1X1JmZE5EbUtJUzdQanpXS05DcHlIYkdpUHhYeEMyZzctZXZuVEtTQS1xX24xeXpQQVd3RnFUQ29GNGlQQ3VNWTNfbVZoVTBEX0ZRTDMzTGJseUtDaWlWU1oxTklkUURfMFFj?oc=5",
-      "published_at": "2027-01-01T07:06:54+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkpCby1RS29iXzR1NGluMDdidUl1MjRjNVVSeEt3TUQtZ3pLSjhKSWk3UUo4Rm1yd0pTLTJHLUNCY0Z6MHV0ZldWak84SEtlRXg3eFhzdXRRNDhmRUxnVnF3UVVZbGZUQmxhRXYtRFVPeFdydW5CYVBILUVoVkdNc2poMy1mVUhHVlBZTHZaQXR6dw?oc=5",
+      "published_at": "2027-01-01T20:08:00+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-15",
-      "topic": "What Autopilot Teaches Doctors About Using AI",
+      "topic": "FAA finalises deal for potential stake in AI startup Air Space Intelligence",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaFZobE5sdWlnM1NHOHZlb3oydGwxeHp1MGRHMzZPYktYVzZpajl5Y08zbEtqZnptdUlUNlg4c0hVTWtWRWEwb1ZVdjZkTmxjUWN3bnRmbFZENEFCZ3VtREk5RUtmeDJYTkNlTzIwV1dlczZrQWc1dUtnd3p6SmxjN2RNbVE?oc=5",
-      "published_at": "2027-01-01T07:00:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzBjS05HR1RXc3c1UTRscHNVeXBpclJSWXBkd0VGbURPRzNhaHVoOUtDaVpOUXB1c2RaaGZ4TzRMMVJQazVtRU1MTFFCQmtxbFZ2dmxnR0RYRkM4QzdaanlrSGRDNmF6d1RKNnU0TnpheDVXMjR5RFJ5aVVFUVg2clNjRHpTRERUbGotaDRVbXZuWnFWX3MzdWRkTmxzWTRoNEh6SE1vNWY5RXZoUVVGTHFn?oc=5",
+      "published_at": "2027-01-01T19:10:47+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-16",
-      "topic": "OpenClaw AI Agent on Windows",
+      "topic": "Incoming US House speaker Jeffries urges AI pause, FT reports",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVc4VXpOSUJIV2ZfYkxNcXVHZkNOMEdPNnlpNnlOSGdyOXIzNVQ2RTFVLXRCQURXd1cwNGEtelBIbjBuRE1XRHpleXJRYVJRUTBIU0F2OHliS0l3TmRQbm05cm5wZFg3Z2dOSXBRWHpyRG5Da2szZDNUYzlPRjJud1JYSjFqUXJ1cVpCWW1VbVpCREhEbDJCanRRWWNHTkhQOXNXaVVtbzhQMTR0QTJLemwwT1Y?oc=5",
-      "published_at": "2027-01-01T06:52:05+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5",
+      "published_at": "2027-01-01T18:34:52+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-17",
-      "topic": "AI Accountability",
+      "topic": "China proposes law to curb runaway AI models, raising hope of US safety pact",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOTJjc05wXzlZTmZjRWZDclNZZU4zOWRoX2Jjc3Z0dDlWTmwwVmZ4anJnSC05RXlXci1oVE5tdU5uTS0xaGtHaDc0NmJaZzB1YWFna2JQQ212V2xSbXNCNE54R3pDaGdyTXpqVE5Qc2lCTTByRFBJU0hpdVM5RGpSOEdRa1UtNnFzdVA0aTVoaTNvbW1kRklPU3NoaTltSEN6Ql9GdE44TFZoaGoyamc?oc=5",
-      "published_at": "2027-01-01T06:48:10+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
+      "published_at": "2027-01-01T18:33:00+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-18",
-      "topic": "Data Science, Analytics, and Artificial Intelligence",
+      "topic": "Be nice to AI, for your own safety, UC San Diego professors warn",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5",
-      "published_at": "2027-01-01T06:05:06+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcGt3d001QUZZUm1RMkR3cDZCZ3dNWEpxMmVUNmUtcHVLWUZOTnNqdW5SMlo5dy1GM2JDSFROSl9aVUdWekFRdHpEZEEwT0NXMnp2MWZqTzEyTUpVY0owenRBZU80NGtYelB5UlpZWk9abWN2MUkwVVhFZFBWY292NmQwU3k0X0VVdy1qZlE2NDF4ZVhkdVE?oc=5",
+      "published_at": "2027-01-01T18:22:16+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-19",
-      "topic": "Claude privacy lapses",
+      "topic": "New AI guardrails and pet",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSUhZOWpuQmR2ZENjMndEVldJSm9fdmZLWWE3aUQzbkJVVzNUUklWTWw0cjNPMm5zVmZNMGFRd1JwaGY3VnhtRVA2Vms0VlFxRTU0dEJrZjJzT1NaazlsSHFKTWtZWTBlRzFVc1daTGlGRlNWWGpXa3BrSmR2X0lCbDVjRWZ1N2pnM21Ib0M0N0hYYlJFQVBLemFOeG9RVTI0NElPcXJKRXNMUGpvbXp6VHNLczNxUllBWGZSYjh0SUlCekN3QzB1YWdyVm1UZTFydXo3T1pwUERicDJpY1R4TG1ISFYtV1ZXZkFRYTVfQmvSAfYBQVVfeXFMTU03bnRoc0FUblc5Qm1XUVNfbVlCX2IyQmdjTm5SYk1vd2FUOW5KN0daSXdDbWhxa0ZNM1dCUjZPSm5ycGIxUUIyS1dBY2c0NWQ4dVhpbUYwNDRFdTdKR3VfRW9nY1Y2TUZsVkhzX0NJd3F2b2VabTl6TkNNMkU2c3B5T3hBc3NmNVg0ZFBIMHN2c0dOeV9kT2k2RGE0cmx0WFExNmtWMFV3V1FiZkRvdlNhTHkyRUt4NkpjckhibzV5c0JxUE5qdnpWYmpJUTcxTWJ3WWd1c3VLUjEwQ1E3TUZwVHRab0dPTE1uN1NMYmRnQ0lLZU5R?oc=5",
-      "published_at": "2027-01-01T05:58:31+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX1IxeGJZMmltN25FZUtWajRNaWxYMktqZE96VzVkS1FKQnpWZU5ja0hkLW94QURxU1Y4dFJCM0ZDUnpPcDJxZC16cGZfNVlRM0NFMDhWMU1SZzZaRlN0dkxwamJnd01hNENnLS1qc294NFhrcFF6TWtNMDR6VkF4a19aOTRKUDhEVnlJOTVua20wZjhJc3pHUTRydzZkLTBPdzliVWNRdGJrUmlBQzJtRlIxWjFDc2s?oc=5",
+      "published_at": "2027-01-01T17:48:36+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-20",
-      "topic": "Esri Brings Location Intelligence to AI Agents",
+      "topic": "China calls for strict controls on AI to curb \u2018extreme risks\u2019 in new draft law",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LWVRvcGxjQTB3YTNPeEtKdUhzMFVPUkwwdWtabWpjcUhBRUZnMTc3bXFrSi1PbGJhZ1l6azRONzRXZzM1MmNRNFZZZEJHWG0ySWNsRlExbkd4TkxZV3JwOEo4cWxZUnBYb3A5aEtjSS16LXBDbDdXY0JNQ28?oc=5",
-      "published_at": "2027-01-01T01:33:18+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWWxKN29haXRlRDRXZEUtaFl3ZGhDYURTclIyaklOOXV5X09ZQ3JfSU1GN0xRUGlJMUx0Rzc5cG9IcVlrYjlQcnhqOVJPd0F0TTZvNU5BT3FDc1ZfaE9XclRHcmdJMUZzSjNUR00wVF9EYzZid3I0bnVQSmd1bnNkQm0tQXFuVDdINlZyVzg5ekFUS2dwQ3R4eGhBZkxXYXBaemxrcTdhR1VabFhSQk5HSnVYQUlDeUNiSlI3VlVyd09aZ0VIeHVrYnFn?oc=5",
+      "published_at": "2027-01-01T17:39:19+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-21",
-      "topic": "India\u2019s AI scope",
+      "topic": "Top Democrat Jeffries Calls for AI Development Pause, Report Says",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTVI5Q2k2a25BdGtQbXhZcC16OWJIVGZUODUxaExHUXhlaUp1alZKT0pucFVqcHg1RzhvWjRHSDZ1akszWVIwXy1QbV9rVkdfdlA1N3NMbFltTnNEeUFtOG5rcmNZQzhPYjJwODlaUV9JTWJDRldkemJmUE9oSW8xSmMwZ3B6UlV0TnVjeDJVcmdNSDlYNzRxU2dFb3VpTlpVR3RlOVU1WEp5LUlJX2V6c2NmajRRRFZVdFcxTE9RYm5xTFRscVlGQ1RwYnk1cjBhUldQX2ZBWm9SZ3J4R0ZEZHpXdXBQeHRD0gHvAUFVX3lxTE1CU2RIck9ZYTA0OHFnUmZoeVc2MnlRODRTRzFNVDBpN1I1RUxKQ0xrMmtZeF90dHhDVlB3WlNGbHhfQmxsdU9KejFzeXVIYlowNXpSUkhxZEY3cW9fMEYxOVNkbXdSMFhWNmFtZGFYOFo0WklDOGtHQmxnRWYxRElkaFlacEp1YlJLYzRKTmlOOFk3d2puN3FsRGtlSXdyY2dGTlFNSWRQeU1neGZ2RXc3RkN5dnJxQXlISG5hak16Sk40UUNOYVJDX2FHcEFsb2ZIbUlYZXJUSmUySmo4eF9jWmk3Z1lIZ1lnVXJ0bVFJ?oc=5",
-      "published_at": "2027-01-01T01:30:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWnpEbUdkXzdFTFhuYUN6TER6Y3BZaDhLN3NQWkZGRXVPeUVsWE1IQXdWZS1Hcmg2VV9QVmpTV2tDWHhCNnVYOWpmZTJPZWJneGprSnF0bHdyTmkxcFFMcnRKQVZhZ2FlRGpfNGtRSjlmYzEyTG5BWjM1V2I2YmhzaEY2QmhSOE9NZGZLZXJnQmZDWlRBSDA0aEVwTDg4NGI1YzdzaldoT0FVeEdFMVFOcg?oc=5",
+      "published_at": "2027-01-01T17:38:20+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-22",
-      "topic": "Will Chinese tech giants keep going with their massive AI spending in 2027?",
+      "topic": "Pope Leo XIV made a sensational statement regarding the future of war and artificial intelligence",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYkw2UnhzalRJWUcwNTF1MWM0TzJtWk1mT21jMXZLZGpxLTlhRjN1V1JpSV9iSWl5dzh0QXNvYXVVSlE4UVREejBpb3V1c1VobU1vZldzZFpBRWt1VnR3ZW5RQjdVMlZQMzhXMENSZFVXZm5kOHROSXRyT3RIeVJQSWxUMTNTcXdMbFE2SkM2SVoxajBPa1BlZUU0YkxiOS1mSHgtT0F0ZDZxaWZJZktTeXRBME9QTTlJRE9wVUluQ0RDSHFVRDh2V9IByAFBVV95cUxPMGp6X0RZdzhSTERveUtFTXVXQVo4dGh3UWE3S3pPRHp5WjhlYThEanJWMFBIcVZnRDE1Y29ZSWV3VlZnTGF5YUFmcVdfYkZTdDd6bFRKTlNTOHBhZGZrMk9YUUxsSnp4S0UtXzJJRFFiSjV1TWREUFBlX09IN3Jwem9YXzVQa3JvMHJaMi1NbUxGbmdpclRqSGVjNVlPSjJZNlItM0JTdzRkcndUV3RuTW5vbENDd09tbXVXX1dNZ0ota3AxOFVWQg?oc=5",
-      "published_at": "2027-01-01T01:00:12+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRFVlM1llZFkwc1lvNWo2RlFMcjNCdE5wNE1EaXpzS2hNLTEtX3p4emczUGlmbHFFdU5XVzhJWDRoVVJSMHoyYkVxaTByb2ZTazZCeFdLZFZqamtTSEtRczkxRzZPYnJPdV9SZlFIUERVU1dPa3hvWmZPQXEwVFcyS0ZDM1o3eDZHUnJ3dk9FcUZEVFlBa0J0RlFaUQ?oc=5",
+      "published_at": "2027-01-01T17:13:00+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-23",
-      "topic": "Will looks become more important than intelligence in 2027 as AI takes over?",
+      "topic": "Faster, greener AI? German scientists harness the power of light",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR3EtTXhjU25yZnM2bzl0QzV6RnFId0s1dDg3RzlNc1Z0bTJEQ2NSZEgyYVk1TEdTdmJpbkpPNEFDTE5fVkZ3RVc2bzNxYlljSEgzZ1ViSS1lRVEzZGhpMml6ZXVxdFBhNkNwMUFERXRORjRreklNcUhhaVVYYW5OYklyeVRqdExFMDNJeTdLOHhTdUR2MFk1M21JYVBJclU?oc=5",
-      "published_at": "2027-01-01T00:39:32+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNREYzN2JmWXZvTXpSV3FZckdRcUN4S1pMajYxOFlrTExmUnhhbngtS0paVmRRcnhSTWl4MUt6R1Z6MTlRSlgzcHpUaUhUSVVVTFl4SEYzSW04LVJFS3JScWJUYXBjS3VvMlpGbVF0cHJlc2c1TGVySkwtZVczelVyTVVRZHVOa0xCQlVMaF9n?oc=5",
+      "published_at": "2027-01-01T17:05:04+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-24",
-      "topic": "FAA says it landed ownership stake with AI startup Air Space Intelligence",
+      "topic": "Before Children Get AI, Ask Who It Was Tested On",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlI4TGpTcXYxdzc1UjhHaTFBX3p5MHVlSl9waDdOZWN4c3kzWkdwZkl0QTRNZ3ZWY2E1LWJzcGpmR1BzczFFd0lLeWZ0OUdab2JPa2pjLU44XzRmX0ExSEI4aUJoT2Q2SzNKOHFLOWtoWXhyTkphckVaeFFkNlV0V2dB0gGHAUFVX3lxTE15eF8tTUFKTmRZdVowOUh0a3EwRU1Dc2RhaENhQlZNVVBvZExBNDFrQi1PRmxSbVgzbHFoTl96RFVtVUNCVTJtd1prNTVkMFRMdlg5UlZham5aYWZBMkFiXzNlckpMSmNHTncxdmRTNFBIdTlpZmE2NXEzemtfdTAwaXcteGxVRQ?oc=5",
-      "published_at": "2027-01-01T00:20:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWEVjRm9TRVBCcmhKb1JyTmRsYjhVYjZSQ2JGYXd4QWljT1gxeXBoWlZiUHlGVXdVS1VGR3ptdmlDZUpsVUM0aVFpbUFGV2xDYW5WbEZ3Wk9OV1FRQ1p1VkFEd05hVmJqNG9LRHQ0MHNPZV9qUm0tejY3cDVmMl9oNzEwNVZqci1pNWJBVEt0V1B1eVA1SUFvZmxJSVI2M2JuMkxoUlFQYU9vN1EyY3pyRkNmVUIwQQ?oc=5",
+      "published_at": "2027-01-01T16:57:49+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-25",
-      "topic": "Artificial Intelligence Predicts Who Wins The 2027 Trinity League Championship",
+      "topic": "FAA Secures Option To Acquire Stake in Air Traffic AI Firm",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHhMNFpNUXhRM1BHY3d1VmJJTGJ0MXRBa2hjTW1SckZsZlhpZ2d0UjVkSGtGZEozZTYxWl93Y0xva3R3YUhVM0ZVbWlfcTB1aXpOU3hheDZzakhtQ3E5Wks2ajkwRktMcnZqbnBCVWtwZHRFdHlYOEtkVmRMMFVTVlgyUXVLN1RpR0dJS2FadTVUUGZEWTJYbkozbzhIcGI0VEhTLUtNcnFGcHlhT1VYd1FGLUFfZFluYndBc3VtQWtzVGlCUm10QzRUZ0JpQQ?oc=5",
-      "published_at": "2026-12-31T23:55:39+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkazNOa2lmN1pack81S3RQOHpmenFLdlZCMlBhQ1kwektDZGR3cEh1QkQwb0hRNXVOQmhzMGQ5V2pxX2ZTRl9URXlSd25vNW02ZklSOFhlMDN2YTNtcXNDbnR0SGhZT2RnX180UGhTdHNuQWk1dVlHeEt0TEU?oc=5",
+      "published_at": "2027-01-01T16:48:20+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-26",
-      "topic": "NSA issues rare public warning on AI's threat to digital security",
+      "topic": "OpenAI, Google And Meta Are Now On A 72",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE?oc=5",
-      "published_at": "2026-12-31T23:55:39+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BR0ZxVnVzQlhpY3k0TW9IcEVPZnc5aUJMUzFmeTN1cUFtMEZxaXM0WktoLTdTYnowNDdYbFFna09CQ0k2SzZsdERad1VKSEdaMzMySlVCZTd1bzRleFNabG9vOWNwT0hMaTY2WXNXZDFhNTU1cmtrSVFB?oc=5",
+      "published_at": "2027-01-01T16:46:47+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-27",
-      "topic": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence By Reuters",
+      "topic": "German Intelligence Agency Warns AI Enables Cyberattacks of Unprecedented Speed",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRlVseGNrUjhWcThSbWhQaG00NGtVUTc0N1dLbFpqa2tyRHZ2NFJlQ3lMN3lnRXJ3YVlIZVhObmhER2tmUTVrMVQybGJLNm5feFpUTFNjeHhqR1lBQUFDZnFmcy1GM25HX3ZPMzNxOWVGeGJjc0JlS1pENHBiUGZLY1BMRmpNNkpJV2VOX2pHMEM1SUJTRm9CMVY0UFBRSEw5b0dack4tamV6QVE1d2xMNWxtZU1jSEphcFduVm9zcldUVlI3OUNDVGlZSTRFbXk1REtCbmxva29HcDNzR0UtTA?oc=5",
-      "published_at": "2026-12-31T23:49:58+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1BuYWxBNnhPeWMwdjgwdlVxMFVDYUpSaW5zSVFoZnZfdHd6MUZGNTM4Z2VEQ3FyN0pZNWxZeFlMQ1B0RFhBMWVPdjNlQW9wQXNSbGFFWlppVm9XejFCRDkwV1ozVS0ta1hhNk00cFFMNWhyYXZ1NVlBRjRySTdQVGJXVTRPVTQ1eXBoRm5PaFpTejd6ZzFMMUtab044ZXduc3ZMMVJDRkZMaHA1Mk1DdXpR?oc=5",
+      "published_at": "2027-01-01T16:44:08+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-28",
-      "topic": "New study raises concerns about AI skin cancer screening apps",
+      "topic": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcFBjM1dEWDdya3puNHlPS0dpSEppZGE4NE54TVZmcUpJbThTTzhqczgweFBCYXUzd2xBWW9ETnZVQlpsNGxXZkJISGtiZUF0ZHY3YVZ5QUM3NG1TSl9zSm14TktuMVdpRWJvVlZJQXRZQnNQZXlTR25UMU10SlMxNFJpNllVQmlIX09zZDhhalNxbGFzUEdLQ3d5ZXhKeWViSDVMa2taT2hWVVR1bE5zZGctWFpjZHJJZmRxY3g5MTd4LXpSR2hvNUo2SkJVbGd0SkZLZHhZUURsa0ot?oc=5",
-      "published_at": "2026-12-31T23:47:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0hIcHhFd0dmYnFGOURnQndPN200YTc2c0ZrVFVSUXp2aW16N056WHpvQURwRE4yMUp6MDNRZnFpWXlCcGZtVTlKdW94TFEwd21MU3FCSEpBSDFTSWVWeThWaENIZHZiMFI1aEpGRUF4dVc0X2RRbjZVU3FIUUxNclRIeHMzWVlmeUJWSXQtdG9EYUxL?oc=5",
+      "published_at": "2027-01-01T16:07:44+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-29",
-      "topic": "Artificial Intelligence Predicts Who Wins The 2027 Mission League Championship",
+      "topic": "Del. Michael Feggans unveils 2027 artificial intelligence and cybersecurity legislative agenda",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR2stN1BqMVFyWkhkNFFsZ1JDOEtxSlFFTU80bjZPNGRNUzIwTHZLd1NvZUF4eEhuTlJhdHVIRnRYb3VtUXdWSU94OG1xS1dmSmRVZUZGMXlIWGRqUTZDZzluQkhlNzJqNzJIWUs2akFjck1rcXZ6Y1A5X3BPUTlQdDNUZFlac0FRdlBPQkJfYmVXeDB5cnRmTm5jZktWaUgxRHVEbHJES1pZQ2FwSDNv?oc=5",
-      "published_at": "2026-12-31T22:09:17+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkZKTHlMN1FrVERyZEhfY3JsSWZYMjVUSzNpbEdETmVqOEZsNEtfX3VTR0dhWGFLVHdHYk9FTWtmVGw1Y3dtZlRTeWJQYUs1c0ZCSFhHcGJzc0gtblpIeFU1N0V3N3pqSlM1NFREaFgxeHVKaWZWVTkzbFpTaW1mMS1hUmFNRnFmeW5zZEh3OEFEV3BmZ3k0?oc=5",
+      "published_at": "2027-01-01T15:59:48+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     },
     {
       "series_number": "TREND-30",
-      "topic": "Virginia becomes 5th state to declare cyber emergency as AI",
+      "topic": "The dark side of AI empathy",
       "source": "google_news_us",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN2tnZl9lSjdiYlJJVG9VQU5hd3RJQkZoSTEzMjJKalRIcTNIM3E0QXV5aXZzWU5yMXhjTmYtc3JGZ0xfUWlrbjREOGhiV0t0by1Cb3BxSlc3bmhqUTVBMm9xR2Iwc0JzdXFKTUdSZWhuMVFsTUJNMW9DN3lfVy1mZzRJXzRVeGhBOHhIOGhMRGNWb19BN2ZSOGlvdXpnS3V0ZUZVQUstTDJmZFAtWHgtejEtRjlWOXoxTHJ1SFVvYTdvN1E?oc=5",
-      "published_at": "2026-12-31T22:06:06+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iZHJkN0RHTmZMN0xYTUg4b3dqZmNGek5UN2FOdThRMmV5LUYtRlo0RDc1S3pxaFhpQlhFNjBhT2dSMW0wVS1rWHlJOEVoeWVqSEFCNnBNdFpNSmxE?oc=5",
+      "published_at": "2027-01-01T15:47:42+00:00",
       "trend_score": 5,
-      "fetched_at": "2027-01-01T08:00:42.166533+00:00"
+      "fetched_at": "2027-01-01T22:31:12.824490+00:00"
     }
   ],
   "source_errors": []

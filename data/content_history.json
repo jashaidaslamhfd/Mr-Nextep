@@ -5535,5 +5535,21 @@
     "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence",
     "body": "Phone paints doodle instantly Zero data training claim Detailed portrait appears instantly Uses frozen pretrained model Personal tweak fine-tunes output Guides model predictions subtly High-quality art from single sketch Learned without traditional training",
     "text": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence Phone paints doodle instantly Zero data training claim Detailed portrait appears instantly Uses frozen pretrained model Personal tweak fine-tunes output Guides model predictions subtly High-quality art from single sketch Learned without traditional training"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "787e21e390510a82175a9b6c069c70c3245d55ae7cbaa02491bbc5dc5a0c6e9d",
+    "title": "Used MacBook and iPhone Sales Jump as AI Memory Crunch Lifts New Prices",
+    "body": "Your MacBook sold in minutes AI devs craving extra RAM Training models devour gigabytes Apple's memory speeds up inference Buyers hunt cheap Apple devices Supply dries, prices skyrocket Used gear now fetches premiums Your old tech's value jumps",
+    "text": "Used MacBook and iPhone Sales Jump as AI Memory Crunch Lifts New Prices Your MacBook sold in minutes AI devs craving extra RAM Training models devour gigabytes Apple's memory speeds up inference Buyers hunt cheap Apple devices Supply dries, prices skyrocket Used gear now fetches premiums Your old tech's value jumps"
   }
 ]
