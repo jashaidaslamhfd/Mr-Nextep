@@ -25501,7 +25501,7 @@
   },
   {
     "created_at": "2027-01-01T22:34:06.894581+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Used MacBook and iPhone Sales Jump as AI Memory Crunch Lifts New Prices",
     "title": "Used MacBook and iPhone Sales Jump as AI Memory Crunch Lifts New Prices",
     "video_path": "output/mr_nextep_short.mp4",
@@ -25583,6 +25583,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "787e21e390510a82175a9b6c069c70c3245d55ae7cbaa02491bbc5dc5a0c6e9d",
     "body": "Your MacBook sold in minutes AI devs craving extra RAM Training models devour gigabytes Apple's memory speeds up inference Buyers hunt cheap Apple devices Supply dries, prices skyrocket Used gear now fetches premiums Your old tech's value jumps",
-    "text": "Used MacBook and iPhone Sales Jump as AI Memory Crunch Lifts New Prices Your MacBook sold in minutes AI devs craving extra RAM Training models devour gigabytes Apple's memory speeds up inference Buyers hunt cheap Apple devices Supply dries, prices skyrocket Used gear now fetches premiums Your old tech's value jumps"
+    "text": "Used MacBook and iPhone Sales Jump as AI Memory Crunch Lifts New Prices Your MacBook sold in minutes AI devs craving extra RAM Training models devour gigabytes Apple's memory speeds up inference Buyers hunt cheap Apple devices Supply dries, prices skyrocket Used gear now fetches premiums Your old tech's value jumps",
+    "youtube_video_id": "H4xPFu3v158",
+    "url": "https://youtu.be/H4xPFu3v158",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
