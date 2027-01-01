@@ -25301,7 +25301,7 @@
   },
   {
     "created_at": "2027-01-01T02:20:21.838846+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "Alaska and Hawaiian Expand AI as Chatbot Resolves Nearly Half of Passenger Inquiries",
     "title": "Alaska and Hawaiian Expand AI as Chatbot Resolves Nearly Half of Passenger Inquiries",
     "video_path": "output/mr_nextep_short.mp4",
@@ -25383,6 +25383,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "f6c7ccd9b7ce618602111254153d55de6a0dee2f20572239aaa2b9ae4b996b00",
     "body": "Airline chatbot sounds human—why? Alaska and Hawaiian add AI assistants Handles almost half of all tickets Passengers trust the confident tone Confidence bias tricks our judgment AI picks likely reply, not truth Pattern matching solves routine queries That’s why it feels human",
-    "text": "Alaska and Hawaiian Expand AI as Chatbot Resolves Nearly Half of Passenger Inquiries Airline chatbot sounds human—why? Alaska and Hawaiian add AI assistants Handles almost half of all tickets Passengers trust the confident tone Confidence bias tricks our judgment AI picks likely reply, not truth Pattern matching solves routine queries That’s why it feels human"
+    "text": "Alaska and Hawaiian Expand AI as Chatbot Resolves Nearly Half of Passenger Inquiries Airline chatbot sounds human—why? Alaska and Hawaiian add AI assistants Handles almost half of all tickets Passengers trust the confident tone Confidence bias tricks our judgment AI picks likely reply, not truth Pattern matching solves routine queries That’s why it feels human",
+    "youtube_video_id": "3TS4EN6mlzo",
+    "url": "https://youtu.be/3TS4EN6mlzo",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
