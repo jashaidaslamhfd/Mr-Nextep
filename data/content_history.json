@@ -5503,5 +5503,21 @@
     "title": "How do you feel about artificial intelligence?",
     "body": "AI isn’t as scary as you think People report positive feelings toward AI Chatbots can feel emotionally relatable Reading text activates auditory brain areas Confidence overrides accuracy in human judgment Models repeat familiar phrases with certainty Human‑like AI triggers comforting social response Friendly AI changes our emotional reaction",
     "text": "How do you feel about artificial intelligence? AI isn’t as scary as you think People report positive feelings toward AI Chatbots can feel emotionally relatable Reading text activates auditory brain areas Confidence overrides accuracy in human judgment Models repeat familiar phrases with certainty Human‑like AI triggers comforting social response Friendly AI changes our emotional reaction"
+  },
+  {
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "fingerprint": "f6c7ccd9b7ce618602111254153d55de6a0dee2f20572239aaa2b9ae4b996b00",
+    "title": "Alaska and Hawaiian Expand AI as Chatbot Resolves Nearly Half of Passenger Inquiries",
+    "body": "Airline chatbot sounds human—why? Alaska and Hawaiian add AI assistants Handles almost half of all tickets Passengers trust the confident tone Confidence bias tricks our judgment AI picks likely reply, not truth Pattern matching solves routine queries That’s why it feels human",
+    "text": "Alaska and Hawaiian Expand AI as Chatbot Resolves Nearly Half of Passenger Inquiries Airline chatbot sounds human—why? Alaska and Hawaiian add AI assistants Handles almost half of all tickets Passengers trust the confident tone Confidence bias tricks our judgment AI picks likely reply, not truth Pattern matching solves routine queries That’s why it feels human"
   }
 ]

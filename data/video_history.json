@@ -25298,5 +25298,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2027-01-01T02:20:21.838846+00:00",
+    "status": "pending",
+    "topic": "Alaska and Hawaiian Expand AI as Chatbot Resolves Nearly Half of Passenger Inquiries",
+    "title": "Alaska and Hawaiian Expand AI as Chatbot Resolves Nearly Half of Passenger Inquiries",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "c81c477c72f4fa540166f62348e9d85d43474ded69750ff43b132a74af708543",
+      "3a62d461635193b1905efd1c0b4f53d090bb4cb0b5e2bde0fe2286d3c491f380",
+      "19616a9f7f9ce8f2256d25e7fc94da28f413218efa84d62bf716bbebc661b348",
+      "2d12c22b0eb9f482e42f6517f32e6a5ba4b7a5ea5f271d455457b9d568a65bf2",
+      "3ca7d17d3d458f124d6abd50e63b9ca85704cb11b1c0e654e2b99403122dacd8",
+      "671176d2b5a4f9b1361737f1902648cd160a17ba393893fc6bf5f44c49e70636",
+      "4eb9a56bb311759dc9a0b901ec6022d2d4230e51682f7edaf01ab5a205193c3e",
+      "bc63d45a0f6fe04bd9e9ce61f70715d28d0c47061e6c8737e7fac8d6279e87d6"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "Alaska and Hawaiian Expand AI as Chatbot Resolves Nearly Half of Passenger Inquiries",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOXzJKY0NxZUprRjlxYU82OThCVlFoUThnbVpZd19YR2Z2WDN3MDBabF9Fby00M01Yakh4MGxwNXFWdm1HMlBwd0NXTjNZdDdCUHExc2dLVThkX016WWNaOGRia1ZkQzVZTVZNS2FCTzlJUFQ3aWNNbXZuNzY0dTYyYmxJTE9FMDNtY1pzdl85MXp3UkxzQjl0bGdGenFjeEYxeTgyOFRvbE1RNGt0TTJqVXlR?oc=5",
+      "published_at": "2026-12-31T18:45:06+00:00",
+      "trend_score": 9,
+      "fetched_at": "2027-01-01T02:16:47.980511+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.27,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "f6c7ccd9b7ce618602111254153d55de6a0dee2f20572239aaa2b9ae4b996b00",
+    "body": "Airline chatbot sounds human—why? Alaska and Hawaiian add AI assistants Handles almost half of all tickets Passengers trust the confident tone Confidence bias tricks our judgment AI picks likely reply, not truth Pattern matching solves routine queries That’s why it feels human",
+    "text": "Alaska and Hawaiian Expand AI as Chatbot Resolves Nearly Half of Passenger Inquiries Airline chatbot sounds human—why? Alaska and Hawaiian add AI assistants Handles almost half of all tickets Passengers trust the confident tone Confidence bias tricks our judgment AI picks likely reply, not truth Pattern matching solves routine queries That’s why it feels human"
   }
 ]
