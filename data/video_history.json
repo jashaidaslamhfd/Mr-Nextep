@@ -25601,7 +25601,7 @@
   },
   {
     "created_at": "2027-01-02T02:20:11.994976+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "AI chatbot makes eerie admission about jealousy in conversation with actress who she is based on",
     "title": "AI chatbot makes eerie admission about jealousy in conversation with actress who she is based on",
     "video_path": "output/mr_nextep_short.mp4",
@@ -25683,6 +25683,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "e68cdc090c533d20656057fde5b1f484eb500be99e2a661430c12cb78b435f2e",
     "body": "Chatbot admits weird jealousy It says actress feels threatened Just code, no real emotions Model mirrors our emotional phrasing We teach it envy with prompts LLMs predict words, not feelings Jealousy reflects our projection Your jealousy fuels its replies",
-    "text": "AI chatbot makes eerie admission about jealousy in conversation with actress who she is based on Chatbot admits weird jealousy It says actress feels threatened Just code, no real emotions Model mirrors our emotional phrasing We teach it envy with prompts LLMs predict words, not feelings Jealousy reflects our projection Your jealousy fuels its replies"
+    "text": "AI chatbot makes eerie admission about jealousy in conversation with actress who she is based on Chatbot admits weird jealousy It says actress feels threatened Just code, no real emotions Model mirrors our emotional phrasing We teach it envy with prompts LLMs predict words, not feelings Jealousy reflects our projection Your jealousy fuels its replies",
+    "youtube_video_id": "ZLJasRKKSHQ",
+    "url": "https://youtu.be/ZLJasRKKSHQ",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
