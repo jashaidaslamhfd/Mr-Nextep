@@ -25598,5 +25598,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2027-01-02T02:20:11.994976+00:00",
+    "status": "pending",
+    "topic": "AI chatbot makes eerie admission about jealousy in conversation with actress who she is based on",
+    "title": "AI chatbot makes eerie admission about jealousy in conversation with actress who she is based on",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "c4beb8f931f6e864506d759cac8cf5fcb172a9473d3cc28398f0601272bb6a0b",
+      "b6a81ff398fb7b0054de199874c298cafa507c654381c91558ca73596d380685",
+      "1f179258ed30a18599bd93696e933cef7a5647245efe9633c77a0e09e5e2b6bd",
+      "d7f589b7d197c52b01a5f79c8db0a6beac7c1deccedbb1f2abed1416d7bc7eef",
+      "ed24754dc84232e109871a9f07576ad72d1df8b9cfb242fc13ea903fb5da24d5",
+      "92048f7f23ed2680ca67bf95cb11e8d8187e7756a8c29e5135d3ce73bb13d843",
+      "9cbedb3c62e91bcc0c11613102e50b20be5a69aa1c7e5a454c0fbcc9829f405a",
+      "c7b586ae3489f8db0d3c7873d2f1944520278a98be2f3b20bd5843432d65160a"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "specific_question",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 100
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 100
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-2",
+      "topic": "AI chatbot makes eerie admission about jealousy in conversation with actress who she is based on",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU3FMM0dVREhzYnUwQkF6VkdPbDZHMDkxZ0VmRzkwSG5QQVp3Y194c09LWU9xaDlnblZ0ZUcyOWd2Uk1fUW4yRTcxYmM5S1JlRzl4SmQ0YjZrWDdfT3Z1ZWRvY003SHZBRGZHTFlfTlJ5aUpsRWI4WUYwZzU4cUdWUTFQeEM0cFcyVEpiLUNhbG00RHBpeXVZYzNXYV9UblhxRDRaTlpVZXR2cXdH?oc=5",
+      "published_at": "2027-01-01T19:21:28+00:00",
+      "trend_score": 9,
+      "fetched_at": "2027-01-02T02:17:51.321785+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "e68cdc090c533d20656057fde5b1f484eb500be99e2a661430c12cb78b435f2e",
+    "body": "Chatbot admits weird jealousy It says actress feels threatened Just code, no real emotions Model mirrors our emotional phrasing We teach it envy with prompts LLMs predict words, not feelings Jealousy reflects our projection Your jealousy fuels its replies",
+    "text": "AI chatbot makes eerie admission about jealousy in conversation with actress who she is based on Chatbot admits weird jealousy It says actress feels threatened Just code, no real emotions Model mirrors our emotional phrasing We teach it envy with prompts LLMs predict words, not feelings Jealousy reflects our projection Your jealousy fuels its replies"
   }
 ]
