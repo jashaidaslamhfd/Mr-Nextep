@@ -25698,5 +25698,91 @@
         "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
       }
     }
+  },
+  {
+    "created_at": "2027-01-02T07:41:49.437062+00:00",
+    "status": "pending",
+    "topic": "AI consciousness",
+    "title": "AI consciousness",
+    "video_path": "output/mr_nextep_short.mp4",
+    "presentation_assets": {
+      "youtube": "output/mr_nextep_thumb_youtube.jpg",
+      "instagram": "output/mr_nextep_thumb_instagram.jpg",
+      "facebook": "output/mr_nextep_thumb_facebook.jpg"
+    },
+    "clip_hashes": [
+      "bf77ec59c4b19b4ff777b442a9daec20cb28fe0eb37e59796e4b88c12bfc936f",
+      "89fdc706a57e523ce17f1b536c1dc31ca010c28221808b65942220a81d7fbda6",
+      "faef3cad112f8cf7d6353413bfcb6e8ed05d8037de86eae826ac3101568fe9ef",
+      "66aeb01c29d58b39b84f8ef8b86ce76c8dfc3097124fa688d3fd49c6eeae1ab5",
+      "ed0dec86fe79c0414ad709ea78f099e28f7d4f292588c6243879322b0ab91a4c",
+      "9aa967b5cc0dc32f7610a9fc07d679a451c3881845e12ab2f11ce8c30fc6ae37",
+      "263db77cb70be2c1085fd4a02aaf265aec5f725c10802261da9795c8b4b56e45",
+      "7456f8d31f4082803ccd2ced5de39d82067d53539688152425d46c349258e5f4"
+    ],
+    "retention_verdict": {
+      "grounded": true,
+      "passed": true,
+      "reason": "no similar past video; channel median retention is 38%",
+      "channel_median_retention": 0.37695,
+      "neighbour_median_retention": null,
+      "neighbours_considered": 0
+    },
+    "growth_experiment": {
+      "experiment_id": "hook-style-v1",
+      "variant": "counterintuitive",
+      "cluster": "ai_trust",
+      "candidate_styles": [
+        {
+          "style": "counterintuitive",
+          "hook_heuristic_score": 61
+        },
+        {
+          "style": "specific_question",
+          "hook_heuristic_score": 61
+        },
+        {
+          "style": "concrete_observation",
+          "hook_heuristic_score": 56
+        }
+      ]
+    },
+    "topic_growth_ranking": {
+      "series_number": "TREND-1",
+      "topic": "AI consciousness",
+      "source": "google_news_us",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZHdobDRYVWluWV9oa2hQak4wMXROSEJBck5YLVRlZ2FPOC13T3RQLVhUSkFvQUxsQ3FPbnNKUHBRZTBKOTQ0ZmxLSERIbnlsdWdydThwLTBjQmNQZTlVRE5yeHRrNVRSZlAxUHBBUzdiOGN3cElPUFozSVBibzJLT0dCSllnSHNFa1NzcnZoWFV5eENpelhj?oc=5",
+      "published_at": "2027-01-02T06:01:25+00:00",
+      "trend_score": 9,
+      "fetched_at": "2027-01-02T07:39:35.526719+00:00",
+      "growth_score": 41.55,
+      "score_type": "ranking_heuristic_not_virality_prediction",
+      "growth_reasons": [
+        "Trend/source score 9/100.",
+        "No similar measured videos; analytics score neutral.",
+        "Novelty score 100/100."
+      ]
+    },
+    "originality_verdict": {
+      "passed": true,
+      "reason": "No near-duplicate found."
+    },
+    "claim_source_verdict": {
+      "passed": true,
+      "reason": "No unsupported precision pattern detected.",
+      "source_count": 0,
+      "verified": false
+    },
+    "archetype": "NEUROLOGICAL_GLITCH",
+    "width": 1080,
+    "height": 1920,
+    "duration": 20.266016,
+    "audio": true,
+    "moving_clips": true,
+    "structural_conformance": 0.9,
+    "retention_proxy": 0.9,
+    "fingerprint": "4da22fd010b3481fd62dd57252b181e63cb563af4d1ef75f7086a89f45712cb3",
+    "body": "AI sounds robotic? Think again GPT-4 chats like a friend It mirrors feelings without feeling Our brain fills in meaning We project intent onto text Models predict next word only Consciousness is just an echo Your mind, not AI, fills gaps",
+    "text": "AI consciousness AI sounds robotic? Think again GPT-4 chats like a friend It mirrors feelings without feeling Our brain fills in meaning We project intent onto text Models predict next word only Consciousness is just an echo Your mind, not AI, fills gaps"
   }
 ]
