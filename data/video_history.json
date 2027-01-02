@@ -25701,7 +25701,7 @@
   },
   {
     "created_at": "2027-01-02T07:41:49.437062+00:00",
-    "status": "pending",
+    "status": "uploaded",
     "topic": "AI consciousness",
     "title": "AI consciousness",
     "video_path": "output/mr_nextep_short.mp4",
@@ -25783,6 +25783,20 @@
     "retention_proxy": 0.9,
     "fingerprint": "4da22fd010b3481fd62dd57252b181e63cb563af4d1ef75f7086a89f45712cb3",
     "body": "AI sounds robotic? Think again GPT-4 chats like a friend It mirrors feelings without feeling Our brain fills in meaning We project intent onto text Models predict next word only Consciousness is just an echo Your mind, not AI, fills gaps",
-    "text": "AI consciousness AI sounds robotic? Think again GPT-4 chats like a friend It mirrors feelings without feeling Our brain fills in meaning We project intent onto text Models predict next word only Consciousness is just an echo Your mind, not AI, fills gaps"
+    "text": "AI consciousness AI sounds robotic? Think again GPT-4 chats like a friend It mirrors feelings without feeling Our brain fills in meaning We project intent onto text Models predict next word only Consciousness is just an echo Your mind, not AI, fills gaps",
+    "youtube_video_id": "8PwNqw2hf8o",
+    "url": "https://youtu.be/8PwNqw2hf8o",
+    "thumbnail": "uploaded",
+    "caption_track": "uploaded",
+    "meta": {
+      "facebook": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/1122980080905302/videos?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      },
+      "instagram": {
+        "status": "error",
+        "reason": "400 Client Error: Bad Request for url: https://graph.facebook.com/v21.0/17841419734693464/media?access_token=EAAUxDfuevygBSF5uW6lCa5xmQLgqSNOtQzCavf8WBoCTA9wZBgfeD9Tsi3WE95U29WaZArYpwW1HtkpwGEad8kVuGr1tbdqSBjBlyWBh9QRBtrQIqqyCHFqzR2KPdxI1WAtWZA15roGZCh7mnDYV8nGew5LDBMZA7IK0g6fu8OjTIYdOZC27i04kFkE20OTWmFqMlA5BPi8PocZBXk0nLJxrkv4"
+      }
+    }
   }
 ]
